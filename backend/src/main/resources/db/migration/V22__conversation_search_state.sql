@@ -1,0 +1,2 @@
+ALTER TABLE conversations ADD COLUMN search_state TEXT NULL;
+ALTER TABLE conversations ADD COLUMN version BIGINT NOT NULL DEFAULT 0;

@@ -1,0 +1,348 @@
+.edit-room-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background: var(--hb-surface);
+    border: none;
+    border-radius: var(--hb-radius);
+    box-shadow: var(--hb-shadow);
+}
+
+.edit-room-container h2 {
+    color: var(--hb-ink);
+    font-size: 36px;
+    margin-bottom: 2rem;
+    text-align: left;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.edit-room-form {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: var(--hb-ink);
+    font-size: 0.95rem;
+    position: relative;
+    padding-left: 0;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color var(--hb-dur-fast) var(--hb-ease), box-shadow var(--hb-dur-fast) var(--hb-ease);
+    background-color: var(--hb-surface);
+    color: var(--hb-ink);
+}
+
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 1.2rem;
+    border: 1px dashed var(--hb-line);
+    border-radius: var(--hb-radius-xs);
+    font-size: 1rem;
+    transition: all var(--hb-dur-slow) var(--hb-ease);
+    background-color: var(--hb-paper);
+    cursor: pointer;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.form-group input[type="file"]:hover {
+    border-color: var(--hb-accent);
+    background-color: var(--hb-paper);
+}
+
+.form-group input[type="file"]::file-selector-button {
+    background: var(--hb-accent);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: var(--hb-radius-xs);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--hb-dur-slow) var(--hb-ease);
+    margin-right: 1rem;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+    background: var(--hb-accent-hover);
+    box-shadow: none;
+    transform: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--hb-accent);
+    box-shadow: 0 0 0 3px var(--hb-accent-soft);
+    outline: none;
+    transform: none;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder,
+.form-group select::placeholder {
+    color: var(--hb-muted);
+    font-size: 0.95rem;
+}
+
+.form-group input:focus::placeholder,
+.form-group textarea:focus::placeholder,
+.form-group select:focus::placeholder {
+    color: var(--hb-muted);
+}
+
+.room-photo-preview {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: var(--hb-radius-sm);
+    margin: 1rem 0;
+    box-shadow: none;
+}
+
+.room-photo-preview:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.error-message {
+    background: var(--hb-danger-soft);
+    color: var(--hb-danger);
+    border: 1px solid var(--hb-danger-line);
+    padding: 1rem 1.5rem;
+    border-radius: var(--hb-radius);
+    margin: 0;
+    text-align: center;
+    font-size: 0.95rem;
+    box-shadow: none;
+}
+
+.success-message {
+    background: var(--hb-success-soft);
+    color: var(--hb-success);
+    border: 1px solid var(--hb-success-line);
+    padding: 1rem 1.5rem;
+    border-radius: var(--hb-radius);
+    margin: 0;
+    text-align: center;
+    font-size: 0.95rem;
+    box-shadow: none;
+}
+
+.update-button {
+    background: var(--hb-accent);
+    color: var(--hb-on-accent);
+    padding: 0 1.5rem;
+    height: 48px;
+    border: none;
+    border-radius: var(--hb-radius);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--hb-dur-fast) var(--hb-ease);
+    width: 100%;
+    margin: 0;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.update-button:hover {
+    background: var(--hb-accent-hover);
+    transform: none;
+    box-shadow: none;
+}
+
+.update-button:active {
+    transform: none;
+}
+
+.searching-message {
+    color: var(--hb-muted);
+    font-size: 0.9rem;
+    margin: 0.8rem 1.5rem;
+    font-style: italic;
+    background: var(--hb-paper);
+    padding: 0.5rem 1rem;
+    border-radius: var(--hb-radius-xs);
+    display: inline-block;
+}
+
+/* Стили для карты */
+.form-group .leaflet-container {
+    height: 300px;
+    margin-top: 0.8rem;
+    border-radius: var(--hb-radius-xs);
+    border: 1px solid var(--hb-line);
+    box-shadow: none;
+    overflow: hidden;
+}
+
+/* Адаптивный дизайн */
+@media (max-width: 768px) {
+    .edit-room-container {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .edit-room-form {
+        padding: 1.5rem;
+        margin: 0 1rem;
+    }
+
+    .error-message,
+    .success-message {
+        margin: 1rem;
+    }
+
+    .update-button {
+        width: calc(100% - 2rem);
+        margin: 0 1rem;
+        padding: 0.9rem 1.8rem;
+    }
+
+    .searching-message {
+        margin: 0.8rem 1rem;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .edit-room-container,
+    .edit-room-form,
+    .update-button {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .edit-room-form {
+        padding: 1rem;
+    }
+
+    .form-group .leaflet-container {
+        height: 220px;
+    }
+}
+
+/* Дополнительные эффекты */
+.form-group select {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color var(--hb-dur-fast) var(--hb-ease), box-shadow var(--hb-dur-fast) var(--hb-ease);
+    background-color: var(--hb-surface);
+    color: var(--hb-ink);
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.form-group select:hover {
+    border-color: var(--hb-accent);
+    background-color: var(--hb-paper);
+}
+
+.form-group select:focus {
+    border-color: var(--hb-accent);
+    box-shadow: 0 0 0 3px var(--hb-accent-soft);
+    outline: none;
+}
+
+.form-group input[type="number"]::-webkit-inner-spin-button,
+.form-group input[type="number"]::-webkit-outer-spin-button {
+    opacity: 1;
+    height: 24px;
+    position: absolute;
+    right: 8px;
+    cursor: pointer;
+}
+
+/* Анимации для интерактивных элементов */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.error-message,
+.success-message {
+    animation: fadeIn var(--hb-dur-slow) var(--hb-ease);
+}
+
+/* Стили для поля нового типа комнаты */
+.form-group input[type="text"][name="roomType"] {
+    margin-top: 1rem;
+    border: 1px solid var(--hb-line);
+    background-color: var(--hb-paper);
+} 
+
+/* Стиль для поля только для чтения */
+.readonly-input {
+    background-color: var(--hb-paper) !important;
+    cursor: not-allowed;
+    color: var(--hb-muted);
+}
+
+.readonly-input::placeholder {
+    color: var(--hb-muted);
+}
+
+.searching-message {
+    color: var(--hb-muted);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+.ghost-link {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--hb-accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+} 

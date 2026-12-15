@@ -1,0 +1,171 @@
+/* Amenities (AMN): host picker, room page block, search chips, admin diff. Uses the theme tokens with fallbacks. */
+
+.amenity-picker {
+    border: 1px solid var(--hb-line, #e2e2e2);
+    border-radius: var(--hb-radius, 12px);
+    padding: var(--hb-space-4, 16px);
+    margin: var(--hb-space-4, 16px) 0;
+}
+
+.amenity-picker legend {
+    font-weight: 600;
+    padding: 0 6px;
+}
+
+.amenity-count,
+.amenity-hint {
+    color: var(--hb-muted, #666);
+    font-size: 0.9em;
+    font-weight: 400;
+}
+
+.amenity-search {
+    width: 100%;
+    max-width: 360px;
+    margin: 8px 0;
+}
+
+.amenity-popular,
+/* Side by side in even columns: as many as fit (about 2 on a phone, 4-6 on a computer). */
+.amenity-filter-chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+    align-items: stretch;
+    margin: 6px 0 10px;
+}
+
+.amenity-filter-chips .amenity-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 6px 12px;
+    text-align: left;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.amenity-filter-chips .amenity-more {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+
+.amenity-popular-title {
+    color: var(--hb-muted, #666);
+    font-size: 0.9em;
+}
+
+.amenity-chip {
+    border: 1px solid var(--hb-line, #d0d0d0);
+    background: var(--hb-surface, #fff);
+    color: var(--hb-ink, #222);
+    border-radius: var(--hb-radius-pill, 999px);
+    min-height: 40px;
+    padding: 4px 12px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.amenity-chip.on {
+    background: var(--hb-accent-soft, #e7f0ff);
+    border-color: var(--hb-accent, #2a62d6);
+    color: var(--hb-ink, #222);
+}
+
+.amenity-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px 24px;
+}
+
+.amenity-group h4 {
+    margin: 8px 0 4px;
+    font-size: 0.95em;
+}
+
+.amenity-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 30px;
+}
+
+.amenity-row label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.amenity-row i,
+.amenity-item i {
+    width: 18px;
+    text-align: center;
+    color: var(--hb-accent, #2a62d6);
+}
+
+.amenity-checked {
+    color: var(--hb-muted, #888);
+    font-size: 0.8em;
+}
+
+.amenity-detail {
+    max-width: 170px;
+    padding: 2px 6px;
+    font-size: 0.85em;
+}
+
+/* Room page */
+.amenities-block {
+    margin: var(--hb-space-5, 24px) 0;
+}
+
+.amenity-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px 20px;
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
+.amenity-item {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+}
+
+.amenity-item-detail {
+    color: var(--hb-muted, #666);
+    font-size: 0.9em;
+}
+
+.amenity-missing {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0;
+    color: var(--hb-muted, #666);
+}
+
+.amenity-missing li {
+    text-decoration: line-through;
+    text-decoration-color: var(--hb-line, #bbb);
+}
+
+.amenity-all h4 {
+    margin: 12px 0 4px;
+}
+
+/* Admin moderation diff */
+.amenity-changes {
+    border-left: 3px solid var(--hb-accent, #2a62d6);
+    padding: 6px 12px;
+    margin: 12px 0;
+}
+
+.amenity-changes .added { color: #1f7a3a; }
+.amenity-changes .removed { color: var(--hb-danger, #b3261e); }

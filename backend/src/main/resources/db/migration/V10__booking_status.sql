@@ -1,0 +1,10 @@
+ALTER TABLE bookings
+    ADD COLUMN status VARCHAR(32) NOT NULL DEFAULT 'CONFIRMED',
+    ADD COLUMN created_at DATETIME(6) NULL;
+
+UPDATE bookings
+SET created_at = CURRENT_TIMESTAMP(6)
+WHERE created_at IS NULL;
+
+ALTER TABLE bookings
+    MODIFY created_at DATETIME(6) NOT NULL;

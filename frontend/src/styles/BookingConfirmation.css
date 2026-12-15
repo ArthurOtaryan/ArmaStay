@@ -1,0 +1,290 @@
+.confirmation-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - var(--hb-header-h, 72px));
+    min-height: calc(100dvh - var(--hb-header-h, 72px));
+    background: transparent;
+    padding: 48px 24px 80px;
+    font-family:  var(--hb-body);
+    color: var(--hb-ink);
+}
+
+.confirmation-content {
+    background: var(--hb-surface);
+    padding: 40px;
+    border-radius: var(--hb-radius);
+    box-shadow: var(--hb-shadow);
+    text-align: center;
+    max-width: 480px;
+    width: 100%;
+    border: none;
+}
+
+.checkmark-container {
+    margin-bottom: 24px;
+}
+
+.checkmark {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: block;
+    stroke-width: 2;
+    stroke: var(--hb-accent);
+    stroke-miterlimit: 10;
+    margin: 0 auto;
+    box-shadow: none;
+    background: var(--hb-accent-soft);
+}
+
+.checkmark__circle {
+    stroke-width: 2;
+    stroke-miterlimit: 10;
+    stroke: var(--hb-accent);
+    fill: none;
+}
+
+.checkmark__check {
+    transform-origin: 50% 50%;
+}
+
+.confirmation-content h2 {
+    color: var(--hb-ink);
+    margin: 0 0 8px;
+    font-size: 34px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.confirmation-message {
+    color: var(--hb-muted);
+    margin: 0 0 24px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.booking-details {
+    background: var(--hb-paper);
+    padding: 20px;
+    border-radius: var(--hb-radius);
+    margin-bottom: 20px;
+    text-align: left;
+    box-shadow: none;
+    border: 1px solid var(--hb-line);
+    font-size: 14px;
+}
+
+.confirmation-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.confirmation-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: var(--hb-muted);
+}
+
+.confirmation-list strong {
+    color: var(--hb-ink);
+    font-weight: 500;
+}
+
+.confirmation-list .confirmation-value {
+    color: var(--hb-ink);
+    text-align: right;
+}
+
+.redirect-message {
+    color: var(--hb-muted);
+    font-size: 14px;
+    margin: 0;
+    font-style: normal;
+}
+
+/* ================================================================ redesign */
+
+.confirmation-container {
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.confirmation-container .checkout-steps {
+    width: 100%;
+}
+
+.confirmation-content {
+    max-width: 560px;
+    padding: 40px 36px;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius-lg);
+    animation: confirm-rise 500ms var(--hb-ease, ease-out) both;
+}
+
+@keyframes confirm-rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
+}
+
+.confirmation-content h2 {
+    font-family: var(--hb-display);
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+.confirmation-code {
+    margin: 24px 0;
+    padding: 18px;
+    border: 1px dashed var(--hb-accent);
+    border-radius: var(--hb-radius);
+    background: var(--hb-accent-softer);
+}
+
+.confirmation-code-label {
+    color: var(--hb-accent-ink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.confirmation-code-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.confirmation-code-row strong {
+    font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+    font-size: 1.6rem;
+    letter-spacing: 0.08em;
+    color: var(--hb-ink);
+}
+
+html body .confirmation-copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--hb-line-strong);
+    border-radius: var(--hb-radius-pill);
+    background: var(--hb-surface-raised);
+    color: var(--hb-ink);
+    font: inherit;
+    font-size: var(--hb-text-xs);
+    font-weight: 600;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.confirmation-code p {
+    margin: 8px 0 0;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-xs);
+}
+
+.confirmation-ticket {
+    overflow: hidden;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+    background: var(--hb-surface-raised);
+    text-align: left;
+}
+
+.confirmation-ticket img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.confirmation-ticket-body {
+    padding: 16px 18px;
+}
+
+.confirmation-ticket-body h3 {
+    margin: 0;
+    font-family: var(--hb-display);
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.confirmation-place {
+    margin: 4px 0 12px;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-sm);
+}
+
+.confirmation-ticket .confirmation-list {
+    margin: 0;
+    padding: 0;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.confirmation-primary,
+html body .confirmation-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 52px;
+    border-radius: var(--hb-radius-pill);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.confirmation-primary {
+    background: var(--hb-accent);
+    color: var(--hb-on-accent) !important;
+    box-shadow: 0 10px 24px var(--hb-accent-ring);
+}
+
+.confirmation-primary:hover {
+    background: var(--hb-accent-hover);
+}
+
+html body .confirmation-secondary {
+    border: 1px solid var(--hb-line-strong);
+    background: var(--hb-surface-raised);
+    color: var(--hb-ink);
+    box-shadow: none;
+}
+
+html body .confirmation-secondary:hover {
+    border-color: var(--hb-accent);
+    color: var(--hb-accent-ink);
+    transform: none;
+}
+
+.confirmation-link {
+    color: var(--hb-muted);
+    font-size: var(--hb-text-sm);
+}
+
+@media (max-width: 600px) {
+    .confirmation-content { padding: 28px 20px; }
+    .confirmation-code-row strong { font-size: 1.3rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .confirmation-content { animation: none; }
+}

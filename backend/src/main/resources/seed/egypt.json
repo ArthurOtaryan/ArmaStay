@@ -1,0 +1,208 @@
+[
+ {
+  "name": "Nurelia Bay Resort",
+  "replaces": "Rehana Resorts",
+  "city": "Sharm El Sheikh",
+  "lat": 28.0195,
+  "lon": 34.4319,
+  "price": 95,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehana%20hotel%20in%20Sharm%20Ash%20Sheikh%20-%20panoramio%20%285%29.jpg?width=1200",
+    "author": "Andrej Kuźniečyk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rehana_hotel_in_Sharm_Ash_Sheikh_-_panoramio_%285%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehana%20hotel%20in%20Sharm%20Ash%20Sheikh%20-%20panoramio%20%282%29.jpg?width=1200",
+    "author": "Andrej Kuźniečyk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rehana_hotel_in_Sharm_Ash_Sheikh_-_panoramio_%282%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehana%20hotel%20in%20Sharm%20Ash%20Sheikh%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "Andrej Kuźniečyk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rehana_hotel_in_Sharm_Ash_Sheikh_-_panoramio_%281%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehana%20hotel%20beach%20in%20Sharm%20Ash%20Sheikh%20-%20panoramio.jpg?width=1200",
+    "author": "Andrej Kuźniečyk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rehana_hotel_beach_in_Sharm_Ash_Sheikh_-_panoramio.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Azmira Gardens Resort",
+  "replaces": "Sultan Gardens Resort",
+  "city": "Sharm El Sheikh",
+  "lat": 27.95,
+  "lon": 34.366,
+  "price": 120,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharm%20el%20Sheikh%2C%20Sultan%20Gardens%20Resort%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharm_el_Sheikh,_Sultan_Gardens_Resort_-_panoramio_%281%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharm%20el%20Sheikh%2C%20Sultan%20Gardens%20Resort%20-%20panoramio%20%282%29.jpg?width=1200",
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharm_el_Sheikh,_Sultan_Gardens_Resort_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Velora Reef Resort",
+  "replaces": "Pyramisa Sharm El Sheikh Resort",
+  "city": "Sharm El Sheikh",
+  "lat": 27.9483,
+  "lon": 34.3741,
+  "price": 88,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramisa%20-%20panoramio.jpg?width=1200",
+    "author": "Toronto_guy",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramisa_-_panoramio.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A8%D0%B0%D1%80%D0%BC-%D1%8D%D0%BB%D1%8C-%D0%A8%D0%B5%D0%B9%D1%85.%20%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%20Pyramisa%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "Рустам Абдрахимов",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%80%D0%BC-%D1%8D%D0%BB%D1%8C-%D0%A8%D0%B5%D0%B9%D1%85._%D0%9E%D1%82%D0%B5%D0%BB%D1%8C_Pyramisa_-_panoramio_%281%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramisa%20windows1%20-%20panoramio.jpg?width=1200",
+    "author": "Toronto_guy",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramisa_windows1_-_panoramio.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Samarine Cove Resort",
+  "replaces": "Jaz Fanara Resort",
+  "city": "Sharm El Sheikh",
+  "lat": 27.862,
+  "lon": 34.3127,
+  "price": 110,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iberotel%20Club%20Fanara%20-%20panoramio.jpg?width=1200",
+    "author": "Ralf Houven",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iberotel_Club_Fanara_-_panoramio.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iberotel%20Club%20Fanara%20-%20Sharm%20El%20Sheikh%20-%20panoramio.jpg?width=1200",
+    "author": "rado78",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iberotel_Club_Fanara_-_Sharm_El_Sheikh_-_panoramio.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Levantara Beach Resort",
+  "replaces": "Titanic Beach Resort",
+  "city": "Hurghada",
+  "lat": 27.0844,
+  "lon": 33.8445,
+  "price": 115,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20-%20Titanic%20Beach%20-%20panoramio%20%2814%29.jpg?width=1200",
+    "author": "Marcin Drozd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Titanic_Beach_-_panoramio_%2814%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20-%20Titanic%20Beach%20-%20panoramio%20%284%29.jpg?width=1200",
+    "author": "Marcin Drozd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Titanic_Beach_-_panoramio_%284%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20-%20Titanic%20Beach%20-%20panoramio%20%2813%29.jpg?width=1200",
+    "author": "Marcin Drozd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Titanic_Beach_-_panoramio_%2813%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20-%20Titanic%20Beach%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "Marcin Drozd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Titanic_Beach_-_panoramio_%281%29.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Solmira Palms Resort",
+  "replaces": "The Grand Resort Hurghada",
+  "city": "Hurghada",
+  "lat": 27.1748,
+  "lon": 33.8159,
+  "price": 98,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20The%20Grand%20Resort%206.jpg?width=1200",
+    "author": "Szombat78",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_The_Grand_Resort_6.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada%20The%20Grand%20Resort%203.jpg?width=1200",
+    "author": "Szombat78",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurghada_The_Grand_Resort_3.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Orvela Lagoon Resort",
+  "replaces": "Arabella Azur Resort",
+  "city": "Hurghada",
+  "lat": 27.2408,
+  "lon": 33.8392,
+  "price": 82,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabella%20Azur%20Resort%20-%20panoramio%20%284%29.jpg?width=1200",
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabella_Azur_Resort_-_panoramio_%284%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabella%20Azur%20Resort%20-%20panoramio%20%288%29.jpg?width=1200",
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabella_Azur_Resort_-_panoramio_%288%29.jpg"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabella%20Azur%20Resort%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabella_Azur_Resort_-_panoramio_%281%29.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Zafirelle Plaza Hotel",
+  "replaces": "Hilton Hurghada Plaza",
+  "city": "Hurghada",
+  "lat": 27.257,
+  "lon": 33.8215,
+  "price": 130,
+  "photos": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hill%20side%2C%20Hilton%20Hurghada%20Plaza%2C%20New%20Year%2C%202010-2011%20-%20panoramio%20%281%29.jpg?width=1200",
+    "author": "anagh",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hill_side,_Hilton_Hurghada_Plaza,_New_Year,_2010-2011_-_panoramio_%281%29.jpg"
+   }
+  ]
+ }
+]

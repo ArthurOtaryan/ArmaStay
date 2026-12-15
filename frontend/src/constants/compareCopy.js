@@ -1,0 +1,41 @@
+export const COMPARE_COPY = {
+    add: { en: 'Compare', ru: 'Сравнить', hy: 'Համեմատել' },
+    added: { en: 'In comparison', ru: 'В сравнении', hy: 'Համեմատության մեջ' },
+    full: { en: 'You can compare up to 3 places', ru: 'Можно сравнить до 3 вариантов', hy: 'Կարելի է համեմատել մինչև 3 տարբերակ' },
+    bar: { en: (n) => `Compare (${n})`, ru: (n) => `Сравнить (${n})`, hy: (n) => `Համեմատել (${n})` },
+    clear: { en: 'Clear', ru: 'Очистить', hy: 'Մաքրել' },
+    title: { en: 'Side-by-side comparison', ru: 'Сравнение вариантов', hy: 'Տարբերակների համեմատություն' },
+    hint: {
+        en: 'Green marks the best value in each row. Ratings and honesty come from real guest reviews.',
+        ru: 'Зелёным отмечено лучшее значение в каждой строке. Рейтинг и честность — из отзывов настоящих гостей.',
+        hy: 'Կանաչով նշված է յուրաքանչյուր տողի լավագույն արժեքը։ Գնահատականը և ազնվությունը՝ իրական հյուրերի կարծիքներից։'
+    },
+    empty: {
+        en: 'Nothing to compare yet. Tap “Compare” on two or three places in the search.',
+        ru: 'Пока нечего сравнивать. Нажмите «Сравнить» у двух-трёх вариантов в поиске.',
+        hy: 'Դեռ համեմատելու բան չկա։ Որոնման մեջ սեղմեք «Համեմատել» երկու-երեք տարբերակի վրա։'
+    },
+    toSearch: { en: 'Go to search', ru: 'Перейти к поиску', hy: 'Անցնել որոնմանը' },
+    remove: { en: 'Remove', ru: 'Убрать', hy: 'Հեռացնել' },
+    loading: { en: 'Loading…', ru: 'Загрузка…', hy: 'Բեռնվում է…' },
+    failed: { en: 'Could not load this place', ru: 'Не удалось загрузить вариант', hy: 'Չհաջողվեց բեռնել' },
+    winner: { en: 'Best overall', ru: 'Лучший в целом', hy: 'Լավագույնը ընդհանուր' },
+    price: { en: 'Price per night', ru: 'Цена за ночь', hy: 'Գինը մեկ գիշերվա համար' },
+    rating: { en: 'Guest rating', ru: 'Оценка гостей', hy: 'Հյուրերի գնահատական' },
+    reviews: { en: (n) => `${n} reviews`, ru: (n) => `отзывов: ${n}`, hy: (n) => `${n} կարծիք` },
+    noReviews: { en: 'No reviews yet', ru: 'Пока без отзывов', hy: 'Դեռ կարծիքներ չկան' },
+    honesty: { en: 'Honesty index', ru: 'Индекс честности', hy: 'Ազնվության ինդեքս' },
+    promises: { en: 'Promises: confirmed · contradicted', ru: 'Обещания: подтверждены · опровергнуты', hy: 'Խոստումներ՝ հաստատված · հերքված' },
+    honestyNone: { en: 'Not enough reviews', ru: 'Мало отзывов', hy: 'Քիչ կարծիքներ' },
+    place: { en: 'Location', ru: 'Где', hy: 'Որտեղ' },
+    guests: { en: 'Guests', ru: 'Гостей', hy: 'Հյուրեր' },
+    policy: { en: 'Cancellation', ru: 'Отмена', hy: 'Չեղարկում' },
+    deposit: { en: 'Security deposit', ru: 'Залог', hy: 'Գրավ' },
+    none: { en: 'None', ru: 'Нет', hy: 'Չկա' },
+    minNights: { en: 'Minimum stay', ru: 'Минимум ночей', hy: 'Նվազագույն գիշերներ' },
+    amenities: { en: 'Amenities', ru: 'Удобства', hy: 'Հարմարություններ' },
+    protection: { en: 'Event protection', ru: 'Защита от отмены события', hy: 'Միջոցառման պաշտպանություն' },
+    yes: { en: 'Yes', ru: 'Да', hy: 'Այո' },
+    no: { en: 'No', ru: 'Нет', hy: 'Ոչ' },
+    open: { en: 'Open', ru: 'Открыть', hy: 'Բացել' }
+};

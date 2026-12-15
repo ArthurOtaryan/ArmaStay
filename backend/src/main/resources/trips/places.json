@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "note": "Hand-written for ArmaStay (task 07d, SUG-1). Every description has reviewed=false until a person checks it. stayTown is a town of CityGeoCatalog that has listings in the seed catalog; places without listings sleep in the nearest such town. Seasons: WINTER Dec-Feb, SPRING Mar-May, SUMMER Jun-Aug, AUTUMN Sep-Nov.",
+  "places": [
+    {
+      "id": "yerevan",
+      "name": {"en": "Yerevan", "ru": "Ереван", "hy": "Երևան"},
+      "lat": 40.1792, "lon": 44.4991, "stayTown": "Yerevan",
+      "tags": ["CITY", "HISTORY", "FOOD"], "minNights": 1, "maxNights": 3,
+      "bestSeasons": ["WINTER", "SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "The capital of pink tuff: the Cascade, the Matenadaran manuscript museum and evening cafés.",
+        "ru": "Столица из розового туфа: Каскад, Матенадаран с древними рукописями и вечерние кафе.",
+        "hy": "Վարդագույն տուֆի մայրաքաղաքը՝ Կասկադը, Մատենադարանը հին ձեռագրերով և երեկոյան սրճարանները։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "garni_geghard",
+      "name": {"en": "Garni and Geghard", "ru": "Гарни и Гегард", "hy": "Գառնի և Գեղարդ"},
+      "lat": 40.1124, "lon": 44.7303, "stayTown": "Yerevan",
+      "tags": ["HISTORY", "MONASTERY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "A first-century pagan temple above the Azat gorge and Geghard, a monastery carved into the rock.",
+        "ru": "Языческий храм I века над ущельем Азата и Гегард — монастырь, высеченный в скале.",
+        "hy": "Մ.թ. I դարի հեթանոսական տաճարը Ազատի կիրճի վրա և ժայռի մեջ փորված Գեղարդավանքը։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "echmiadzin",
+      "name": {"en": "Etchmiadzin", "ru": "Эчмиадзин", "hy": "Էջմիածին"},
+      "lat": 40.1617, "lon": 44.2910, "stayTown": "Yerevan",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["WINTER", "SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "The mother cathedral of the Armenian Apostolic Church, one of the oldest cathedrals in the world.",
+        "ru": "Кафедральный собор Армянской апостольской церкви — один из древнейших соборов мира.",
+        "hy": "Հայ Առաքելական եկեղեցու Մայր տաճարը՝ աշխարհի ամենահին տաճարներից մեկը։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "khor_virap",
+      "name": {"en": "Khor Virap", "ru": "Хор Вирап", "hy": "Խոր Վիրապ"},
+      "lat": 39.8783, "lon": 44.5761, "stayTown": "Yerevan",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A monastery at the foot of Mount Ararat, where Gregory the Illuminator was held in a pit.",
+        "ru": "Монастырь у подножия Арарата, где в яме держали Григория Просветителя.",
+        "hy": "Վանք Արարատի ստորոտում, որտեղ խոր վիրապում պահել են Գրիգոր Լուսավորչին։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "saghmosavank",
+      "name": {"en": "Saghmosavank and Hovhannavank", "ru": "Сагмосаванк и Ованаванк", "hy": "Սաղմոսավանք և Հովհաննավանք"},
+      "lat": 40.3781, "lon": 44.3967, "stayTown": "Ashtarak",
+      "tags": ["MONASTERY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "Two medieval monasteries on the very edge of the Kasakh gorge.",
+        "ru": "Два средневековых монастыря на самом краю ущелья реки Касах.",
+        "hy": "Երկու միջնադարյան վանք Քասախի կիրճի հենց եզրին։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "amberd_aragats",
+      "name": {"en": "Amberd and Mount Aragats", "ru": "Амберд и гора Арагац", "hy": "Ամբերդ և Արագած"},
+      "lat": 40.3881, "lon": 44.2258, "stayTown": "Ashtarak",
+      "tags": ["MOUNTAINS", "NATURE", "HISTORY"], "minNights": 1, "maxNights": 2,
+      "bestSeasons": ["SUMMER", "AUTUMN"], "closedSeasons": ["WINTER"], "interest": 5,
+      "description": {
+        "en": "A medieval fortress high on the slope of Aragats, the highest mountain of Armenia; the high road is snowed in in winter.",
+        "ru": "Средневековая крепость высоко на склоне Арагаца, самой высокой горы Армении; зимой верхняя дорога под снегом.",
+        "hy": "Միջնադարյան ամրոց Հայաստանի ամենաբարձր լեռան՝ Արագածի լանջին․ ձմռանը վերին ճանապարհը ձյան տակ է։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "sevanavank",
+      "name": {"en": "Sevanavank", "ru": "Севанаванк", "hy": "Սևանավանք"},
+      "lat": 40.5647, "lon": 45.0122, "stayTown": "Sevan",
+      "tags": ["MONASTERY", "LAKE", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "Ninth-century churches on a peninsula high above the blue water of Lake Sevan.",
+        "ru": "Церкви IX века на полуострове высоко над синей водой Севана.",
+        "hy": "IX դարի եկեղեցիներ թերակղզու վրա՝ Սևանի կապույտ ջրի վերևում։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "sevan_shore",
+      "name": {"en": "Lake Sevan shore", "ru": "Берег Севана", "hy": "Սևանա լճի ափ"},
+      "lat": 40.5740, "lon": 44.9890, "stayTown": "Sevan",
+      "tags": ["LAKE", "NATURE", "FOOD"], "minNights": 1, "maxNights": 3,
+      "bestSeasons": ["SUMMER"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A large high-mountain lake: beaches and swimming in summer, fresh fish in the shore restaurants.",
+        "ru": "Большое высокогорное озеро: летом пляжи и купание, на берегу — рестораны со свежей рыбой.",
+        "hy": "Մեծ բարձրլեռնային լիճ՝ ամռանը լողափեր, ափին՝ թարմ ձկով ռեստորաններ։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "noratus",
+      "name": {"en": "Noratus", "ru": "Норатус", "hy": "Նորատուս"},
+      "lat": 40.3757, "lon": 45.1786, "stayTown": "Gavar",
+      "tags": ["HISTORY", "MONASTERY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "An old cemetery by Lake Sevan with hundreds of medieval khachkars, the carved cross-stones of Armenia.",
+        "ru": "Старое кладбище у Севана с сотнями средневековых хачкаров — резных армянских крест-камней.",
+        "hy": "Հին գերեզմանոց Սևանի մոտ՝ հարյուրավոր միջնադարյան խաչքարերով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "dilijan",
+      "name": {"en": "Dilijan", "ru": "Дилижан", "hy": "Դիլիջան"},
+      "lat": 40.7408, "lon": 44.8631, "stayTown": "Dilijan",
+      "tags": ["NATURE", "MOUNTAINS", "CITY"], "minNights": 1, "maxNights": 3,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "A forest resort town in Dilijan National Park, with walking trails and an old street of craft workshops.",
+        "ru": "Курортный городок в лесах национального парка «Дилижан»: тропы и старая улица ремесленных мастерских.",
+        "hy": "Անտառային առողջարան Դիլիջանի ազգային պարկում՝ արահետներով և արհեստանոցների հին փողոցով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "haghartsin",
+      "name": {"en": "Haghartsin", "ru": "Агарцин", "hy": "Հաղարծին"},
+      "lat": 40.8017, "lon": 44.8906, "stayTown": "Dilijan",
+      "tags": ["MONASTERY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A medieval monastery hidden in the forest above Dilijan.",
+        "ru": "Средневековый монастырь, спрятанный в лесу над Дилижаном.",
+        "hy": "Միջնադարյան վանք՝ թաքնված Դիլիջանի վերևի անտառում։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "goshavank",
+      "name": {"en": "Goshavank", "ru": "Гошаванк", "hy": "Գոշավանք"},
+      "lat": 40.7290, "lon": 44.9977, "stayTown": "Dilijan",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A twelfth-century monastery founded by the scholar Mkhitar Gosh, known for its lace-like khachkar.",
+        "ru": "Монастырь XII века, основанный учёным Мхитаром Гошем, известен кружевным хачкаром.",
+        "hy": "XII դարի վանք, որը հիմնել է Մխիթար Գոշը, հայտնի է իր ասեղնագործ խաչքարով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "lake_parz",
+      "name": {"en": "Lake Parz", "ru": "Озеро Парз", "hy": "Պարզ լիճ"},
+      "lat": 40.7536, "lon": 44.9614, "stayTown": "Dilijan",
+      "tags": ["LAKE", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A small lake in the forests of the national park, reached by a walking trail from Dilijan.",
+        "ru": "Небольшое озеро в лесах национального парка; к нему ведёт пешая тропа из Дилижана.",
+        "hy": "Փոքր լիճ ազգային պարկի անտառներում, որին Դիլիջանից հասնում է արահետը։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "ijevan",
+      "name": {"en": "Ijevan and the Tavush forests", "ru": "Иджеван и леса Тавуша", "hy": "Իջևան և Տավուշի անտառները"},
+      "lat": 40.8756, "lon": 45.1492, "stayTown": "Ijevan",
+      "tags": ["WINE", "NATURE", "FOOD"], "minNights": 1, "maxNights": 2,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A green town of the north-east with local wine and forested hills all around.",
+        "ru": "Зелёный город северо-востока: местное вино и лесистые холмы вокруг.",
+        "hy": "Հյուսիս-արևելքի կանաչ քաղաք՝ տեղական գինիով և շրջակա անտառապատ բլուրներով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "makaravank",
+      "name": {"en": "Makaravank", "ru": "Макараванк", "hy": "Մակարավանք"},
+      "lat": 40.9719, "lon": 45.1272, "stayTown": "Ijevan",
+      "tags": ["MONASTERY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A medieval monastery on a wooded slope with richly carved stone portals.",
+        "ru": "Средневековый монастырь на лесистом склоне с богато украшенными резными порталами.",
+        "hy": "Միջնադարյան վանք անտառապատ լանջին՝ հարուստ քանդակազարդ մուտքերով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "haghpat_sanahin",
+      "name": {"en": "Haghpat and Sanahin", "ru": "Ахпат и Санаин", "hy": "Հաղպատ և Սանահին"},
+      "lat": 41.0939, "lon": 44.7117, "stayTown": "Vanadzor",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "Two UNESCO-listed medieval monasteries above the Debed canyon.",
+        "ru": "Два средневековых монастыря из списка ЮНЕСКО над каньоном Дебеда.",
+        "hy": "ՅՈՒՆԵՍԿՕ-ի ցանկում ընդգրկված երկու միջնադարյան վանք Դեբեդի կիրճի վերևում։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "lori_berd",
+      "name": {"en": "Lori Berd", "ru": "Лори Берд", "hy": "Լոռի Բերդ"},
+      "lat": 40.9868, "lon": 44.4326, "stayTown": "Vanadzor",
+      "tags": ["HISTORY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "The ruins of a medieval fortress between two river gorges near Stepanavan.",
+        "ru": "Руины средневековой крепости между двумя речными ущельями у Степанавана.",
+        "hy": "Միջնադարյան ամրոցի ավերակներ երկու գետի կիրճերի միջև՝ Ստեփանավանի մոտ։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "gyumri",
+      "name": {"en": "Gyumri", "ru": "Гюмри", "hy": "Գյումրի"},
+      "lat": 40.7942, "lon": 43.8453, "stayTown": "Gyumri",
+      "tags": ["CITY", "HISTORY", "FOOD"], "minNights": 1, "maxNights": 2,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "The second city of Armenia: nineteenth-century houses of black tuff, crafts and hearty home cooking.",
+        "ru": "Второй город Армении: дома XIX века из чёрного туфа, ремёсла и сытная домашняя кухня.",
+        "hy": "Հայաստանի երկրորդ քաղաքը՝ XIX դարի սև տուֆից տներ, արհեստներ և առատ տնական խոհանոց։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "marmashen",
+      "name": {"en": "Marmashen", "ru": "Мармашен", "hy": "Մարմաշեն"},
+      "lat": 40.8556, "lon": 43.7833, "stayTown": "Gyumri",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A medieval monastery of red tuff in a quiet river valley near Gyumri.",
+        "ru": "Средневековый монастырь из красного туфа в тихой речной долине у Гюмри.",
+        "hy": "Կարմիր տուֆից միջնադարյան վանք Գյումրու մոտ՝ գետի հանդարտ հովտում։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tsaghkadzor",
+      "name": {"en": "Tsaghkadzor", "ru": "Цахкадзор", "hy": "Ծաղկաձոր"},
+      "lat": 40.5333, "lon": 44.7167, "stayTown": "Tsaghkadzor",
+      "tags": ["SKI", "MOUNTAINS", "NATURE"], "minNights": 1, "maxNights": 3,
+      "bestSeasons": ["WINTER", "SUMMER"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A ski resort in winter; in summer the ropeway takes walkers up to the mountain meadows.",
+        "ru": "Зимой горнолыжный курорт, летом канатная дорога поднимает к горным лугам.",
+        "hy": "Ձմռանը լեռնադահուկային հանգստավայր, ամռանը ճոպանուղին բարձրացնում է լեռնային մարգագետիններ։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "kecharis",
+      "name": {"en": "Kecharis", "ru": "Кечарис", "hy": "Կեչառիս"},
+      "lat": 40.5300, "lon": 44.7019, "stayTown": "Tsaghkadzor",
+      "tags": ["MONASTERY", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["WINTER", "SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A medieval monastery complex right in Tsaghkadzor, a short walk from the ropeway.",
+        "ru": "Средневековый монастырский комплекс прямо в Цахкадзоре, недалеко от канатной дороги.",
+        "hy": "Միջնադարյան վանական համալիր հենց Ծաղկաձորում՝ ճոպանուղուց ոչ հեռու։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "jermuk",
+      "name": {"en": "Jermuk", "ru": "Джермук", "hy": "Ջերմուկ"},
+      "lat": 39.8417, "lon": 45.6722, "stayTown": "Jermuk",
+      "tags": ["SPA", "NATURE", "MOUNTAINS"], "minNights": 1, "maxNights": 3,
+      "bestSeasons": ["WINTER", "SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A mountain spa town famous for its mineral water, with a waterfall and forest walks.",
+        "ru": "Горный курорт, известный минеральной водой; рядом водопад и лесные прогулки.",
+        "hy": "Լեռնային առողջարան, հայտնի իր հանքային ջրով, ջրվեժով և անտառային զբոսանքներով։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "noravank",
+      "name": {"en": "Noravank", "ru": "Нораванк", "hy": "Նորավանք"},
+      "lat": 39.6844, "lon": 45.2331, "stayTown": "Jermuk",
+      "tags": ["MONASTERY", "NATURE", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "A thirteenth-century monastery among the red cliffs of a narrow gorge.",
+        "ru": "Монастырь XIII века среди красных скал узкого ущелья.",
+        "hy": "XIII դարի վանք նեղ կիրճի կարմիր ժայռերի միջև։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "areni",
+      "name": {"en": "Areni", "ru": "Арени", "hy": "Արենի"},
+      "lat": 39.7206, "lon": 45.1847, "stayTown": "Jermuk",
+      "tags": ["WINE", "FOOD", "HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "A wine village of Vayots Dzor; in the nearby Areni-1 cave archaeologists found a very old winery.",
+        "ru": "Винная деревня Вайоц Дзора; в соседней пещере Арени-1 археологи нашли очень древнюю винодельню.",
+        "hy": "Վայոց ձորի գինու գյուղ․ մոտակա Արենի-1 քարանձավում հնագետները գտել են շատ հին գինեգործարան։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tatev",
+      "name": {"en": "Tatev", "ru": "Татев", "hy": "Տաթև"},
+      "lat": 39.3797, "lon": 46.2500, "stayTown": "Goris",
+      "tags": ["MONASTERY", "MOUNTAINS", "NATURE"], "minNights": 1, "maxNights": 2,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 5,
+      "description": {
+        "en": "A ninth-century monastery on the edge of a cliff, reached by a long cable car over the Vorotan gorge.",
+        "ru": "Монастырь IX века на краю обрыва; к нему ведёт длинная канатная дорога над ущельем Воротана.",
+        "hy": "IX դարի վանք ժայռի եզրին, որին հասնում է Որոտանի կիրճի վրայով ձգվող երկար ճոպանուղին։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "khndzoresk",
+      "name": {"en": "Khndzoresk", "ru": "Хндзореск", "hy": "Խնձորեսկ"},
+      "lat": 39.5050, "lon": 46.4367, "stayTown": "Goris",
+      "tags": ["HISTORY", "NATURE"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 4,
+      "description": {
+        "en": "An abandoned cave village in a gorge, crossed by a swinging footbridge.",
+        "ru": "Заброшенное пещерное село в ущелье, через которое перекинут подвесной мост.",
+        "hy": "Լքված քարանձավային գյուղ կիրճում, որի վրայով ձգված է ճոճվող կախովի կամուրջ։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "zorats_karer",
+      "name": {"en": "Zorats Karer", "ru": "Зорац Карер", "hy": "Զորաց Քարեր"},
+      "lat": 39.5511, "lon": 46.0286, "stayTown": "Goris",
+      "tags": ["HISTORY"], "minNights": 1, "maxNights": 1,
+      "bestSeasons": ["SPRING", "SUMMER", "AUTUMN"], "closedSeasons": [], "interest": 3,
+      "description": {
+        "en": "A field of prehistoric standing stones near Sisian, some with holes drilled through them.",
+        "ru": "Поле доисторических стоячих камней у Сисиана, у некоторых сквозные отверстия.",
+        "hy": "Նախապատմական կանգնած քարերի դաշտ Սիսիանի մոտ, որոշների վրա կան միջանցիկ անցքեր։"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "kapan_khustup",
+      "name": {"en": "Kapan and Mount Khustup", "ru": "Капан и гора Хуступ", "hy": "Կապան և Խուստուփ"},
+      "lat": 39.2075, "lon": 46.4058, "stayTown": "Kapan",
+      "tags": ["NATURE", "MOUNTAINS"], "minNights": 1, "maxNights": 2,
+      "bestSeasons": ["SUMMER", "AUTUMN"], "closedSeasons": ["WINTER"], "interest": 3,
+      "description": {
+        "en": "The southern town under Mount Khustup, with forested Syunik slopes for summer hikes.",
+        "ru": "Южный город под горой Хуступ; лесистые склоны Сюника для летних походов.",
+        "hy": "Հարավային քաղաք Խուստուփ լեռան ստորոտում՝ Սյունիքի անտառապատ լանջերով ամառային արշավների համար։"
+      },
+      "reviewed": false
+    }
+  ]
+}

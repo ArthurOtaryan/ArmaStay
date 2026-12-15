@@ -1,0 +1,2 @@
+ALTER TABLE rooms
+    ADD COLUMN property_kind VARCHAR(20) NOT NULL DEFAULT 'HOTEL';

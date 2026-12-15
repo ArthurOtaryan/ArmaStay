@@ -1,0 +1,6655 @@
+[
+{
+"type": "node",
+"id": 370158319,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "14",
+"addr:street": "Աբովյան փողոց",
+"name": "Grand Hotel Yerevan Royal Tulip",
+"stars": "4",
+"website": "https://www.grandhotelyerevan.com/"
+},
+"lat": 40.1813219,
+"lon": 44.5163057
+},
+{
+"type": "node",
+"id": 372617914,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "38",
+"addr:street": "Հանրապետության փողոց",
+"name": "Եվրոպա",
+"name:en": "Europe",
+"stars": "3",
+"website": "https://www.europehotel.am/"
+},
+"lat": 40.1762119,
+"lon": 44.5152228
+},
+{
+"type": "node",
+"id": 373178375,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "2/2",
+"addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+"name": "Մետրոպոլ",
+"name:en": "Metropol",
+"stars": "3",
+"website": "https://metropol.am/"
+},
+"lat": 40.174297,
+"lon": 44.5016529
+},
+{
+"type": "node",
+"id": 374197359,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "1",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Մարիոթ Արմենիա",
+"name:en": "\"Marriott Armenia\" Hotel",
+"stars": "5"
+},
+"lat": 40.1779141,
+"lon": 44.5113413
+},
+{
+"type": "node",
+"id": 374208966,
+"tags": {
+"name": "Շիրակ",
+"name:en": "Shirak",
+"stars": "3",
+"website": "http://shirakhotel.am/"
+},
+"lat": 40.1773188,
+"lon": 44.5079047
+},
+{
+"type": "node",
+"id": 1166890950,
+"tags": {
+"name": "Լաթար",
+"name:en": "Latar",
+"stars": "5",
+"website": "https://latar.am/"
+},
+"lat": 40.2171059,
+"lon": 44.4416152
+},
+{
+"type": "node",
+"id": 1296208895,
+"tags": {
+"name": "Երազանք",
+"name:en": "Erazanq"
+},
+"lat": 39.4825518,
+"lon": 46.3610268
+},
+{
+"type": "node",
+"id": 1328484963,
+"tags": {
+"name": "\"Dina\"",
+"name:en": "\"Dina\""
+},
+"lat": 39.5232511,
+"lon": 46.024647
+},
+{
+"type": "node",
+"id": 1422752972,
+"tags": {
+"name": "\"Araks\" Hotel",
+"website": "https://arakshotel.am/"
+},
+"lat": 40.7877511,
+"lon": 43.8404729
+},
+{
+"type": "node",
+"id": 1432874051,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "72",
+"addr:street": "Ձորափի փողոց",
+"name": "President",
+"name:en": "President",
+"website": "https://presidenthotel.am/"
+},
+"lat": 40.1852198,
+"lon": 44.5015689
+},
+{
+"type": "node",
+"id": 1456245311,
+"tags": {
+"name": "ArMa"
+},
+"lat": 40.1840599,
+"lon": 44.5313552
+},
+{
+"type": "node",
+"id": 1463784428,
+"tags": {
+"name": "Vayk Hotel & Tourism Information Center",
+"stars": "3"
+},
+"lat": 39.6897377,
+"lon": 45.471874
+},
+{
+"type": "node",
+"id": 1631227821,
+"tags": {
+"name": "Մարիա",
+"name:en": "Maria"
+},
+"lat": 39.6920855,
+"lon": 45.47251
+},
+{
+"type": "node",
+"id": 1639411766,
+"tags": {
+"name": "Basen",
+"website": "https://basenhotel.am/"
+},
+"lat": 39.523019,
+"lon": 46.0266373
+},
+{
+"type": "node",
+"id": 1908549061,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "121/7",
+"addr:street": "Արմենակ Արմենակյան փողոց",
+"name": "\"Նաիրի\"",
+"name:en": "\"Nairi \"Hotel",
+"stars": "4",
+"website": "https://hotelnairi.am/"
+},
+"lat": 40.1877047,
+"lon": 44.5344788
+},
+{
+"type": "node",
+"id": 1915405731,
+"tags": {
+"name": "Ավիատրանս",
+"name:en": "Aviatrans",
+"stars": "3",
+"website": "https://hotelaviatrans.am/"
+},
+"lat": 40.1800936,
+"lon": 44.5152285
+},
+{
+"type": "node",
+"id": 2028390395,
+"tags": {
+"name": "Մայիսյան Կամուրջ",
+"name:en": "Mayisyan Kamurdj Hotel",
+"website": "http://www.mkhotel.am/index.php?lang=en&page=0"
+},
+"lat": 40.9820441,
+"lon": 45.1876872
+},
+{
+"type": "node",
+"id": 2191652527,
+"tags": {
+"name": "Tsakhkadzor Sport Complex",
+"website": "http://sportcomplexhotel.com/"
+},
+"lat": 40.524534,
+"lon": 44.7084151
+},
+{
+"type": "node",
+"id": 2239582070,
+"tags": {
+"name": "Darist"
+},
+"lat": 39.2083472,
+"lon": 46.4044381
+},
+{
+"type": "node",
+"id": 2241986359,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "1",
+"addr:street": "Երևան-Մեղրի ավտոմայրուղի",
+"name": "Կոնտինենտալ",
+"name:en": "Continental"
+},
+"lat": 40.1066024,
+"lon": 44.4667512
+},
+{
+"type": "node",
+"id": 2245334243,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "53",
+"addr:street": "Մովսես խորենացի փողոց",
+"name": "Գորիս",
+"name:en": "Goris"
+},
+"lat": 39.5051405,
+"lon": 46.3397927
+},
+{
+"type": "node",
+"id": 2245334250,
+"tags": {
+"name": "Hotel Lara"
+},
+"lat": 39.4973851,
+"lon": 46.3445486
+},
+{
+"type": "node",
+"id": 2280775641,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "4/3",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Նացիոնալ",
+"name:en": "National",
+"stars": "4",
+"website": "https://hotelnational.am/"
+},
+"lat": 40.1792995,
+"lon": 44.5104131
+},
+{
+"type": "node",
+"id": 2290364865,
+"tags": {
+"name": "HYELANDZ ECO VILLAGE RESORT"
+},
+"lat": 40.1531412,
+"lon": 44.6502772
+},
+{
+"type": "node",
+"id": 2300185506,
+"tags": {
+"name": "Hotel Panossian",
+"website": "panossianhotel.am"
+},
+"lat": 40.175448,
+"lon": 44.5390834
+},
+{
+"type": "node",
+"id": 2300185507,
+"tags": {
+"name": "\"Regineh\" Hotel",
+"name:en": "\"Regineh\" Hotel",
+"website": "http://www.hotelregineh.am/"
+},
+"lat": 40.1846036,
+"lon": 44.5329207
+},
+{
+"type": "node",
+"id": 2320358691,
+"tags": {
+"name": "\"Areg\"",
+"name:en": "\"Areg\""
+},
+"lat": 40.1594984,
+"lon": 44.5090805
+},
+{
+"type": "node",
+"id": 2323306174,
+"tags": {
+"int_name": "Sochut pansionat",
+"name": "\"Սոճուտ\" հանգստյան տուն",
+"name:en": "''Sochut'' pansionat",
+"website": "https://www.sochut.am/"
+},
+"lat": 40.9387721,
+"lon": 44.4790553
+},
+{
+"type": "node",
+"id": 2333643720,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "48",
+"addr:street": "Հանրապետության փողոց",
+"name": "Թուֆենկյան",
+"name:en": "Tufenkian",
+"website": "https://historic-yerevan.tufenkianheritage.com/"
+},
+"lat": 40.1766746,
+"lon": 44.5163532
+},
+{
+"type": "node",
+"id": 2377623916,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "22",
+"addr:street": "Տանձաղբյուր փողոց",
+"name": "Edem"
+},
+"lat": 40.5341335,
+"lon": 44.7078291
+},
+{
+"type": "node",
+"id": 2379810450,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "13",
+"addr:street": "Ջեյմս Բրայսի փողոց",
+"name": "Villa Rosa"
+},
+"lat": 40.1923198,
+"lon": 44.4986467
+},
+{
+"type": "node",
+"id": 2384776464,
+"tags": {
+"addr:city": "Գյումրի",
+"name": "Гостиница Воскеблюр"
+},
+"lat": 40.7844679,
+"lon": 43.8289691
+},
+{
+"type": "node",
+"id": 2407256926,
+"tags": {
+"name": "Garun"
+},
+"lat": 40.8160843,
+"lon": 43.8273074
+},
+{
+"type": "node",
+"id": 2464321381,
+"tags": {
+"name": "\"Best Western Aghveran\"",
+"name:en": "\"Best Western Aghveran\"",
+"website": "https://www.aghveranhotel.am/"
+},
+"lat": 40.4756787,
+"lon": 44.5984197
+},
+{
+"type": "node",
+"id": 2497378810,
+"tags": {
+"addr:city": "Մասիս",
+"addr:housenumber": "4",
+"addr:street": "Արարատյան փողոց",
+"name": "Մոթել"
+},
+"lat": 40.061995,
+"lon": 44.4462329
+},
+{
+"type": "node",
+"id": 2788521507,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "59",
+"addr:street": "Մյասնիկյանի պողոտա",
+"name": "\"Hotel Park\""
+},
+"lat": 40.2045867,
+"lon": 44.556568
+},
+{
+"type": "node",
+"id": 3015809110,
+"tags": {
+"name": "Նոյ Լանդ",
+"name:en": "Noy Land"
+},
+"lat": 40.5106011,
+"lon": 45.0013613
+},
+{
+"type": "node",
+"id": 3059711276,
+"tags": {
+"name": "Ակադեմիական հանգստի տուն",
+"name:en": "Academy rest house"
+},
+"lat": 40.4983681,
+"lon": 44.5901501
+},
+{
+"type": "node",
+"id": 3152816205,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"name": "Ripa",
+"website": "http://www.ripa.am"
+},
+"lat": 40.533034,
+"lon": 44.7162438
+},
+{
+"type": "node",
+"id": 3192655473,
+"tags": {
+"addr:housenumber": "1",
+"addr:street": "Անտառային փողոց",
+"name": "«Անահիտ» Ստեփանավանի Հանգստյան Տուն",
+"name:en": "Anahit"
+},
+"lat": 40.9920427,
+"lon": 44.3813114
+},
+{
+"type": "node",
+"id": 3254756802,
+"tags": {
+"name": "Siro Kenac"
+},
+"lat": 40.1481387,
+"lon": 45.2985399
+},
+{
+"type": "node",
+"id": 3337378804,
+"tags": {
+"name": "Ալպիական Մանուշակ",
+"name:en": "\"Alpiakan Manushak\"",
+"website": "http://www.rest-house.am"
+},
+"lat": 40.4898123,
+"lon": 44.5909431
+},
+{
+"type": "node",
+"id": 3337378805,
+"tags": {
+"name": "Արթուրս Աղվերան Ռեզորթ",
+"name:en": "Arthurs Aghveran Resort",
+"website": "https://www.arthurs-hotel.am/"
+},
+"lat": 40.5180075,
+"lon": 44.5627621
+},
+{
+"type": "node",
+"id": 3337378806,
+"tags": {
+"name": "Karin"
+},
+"lat": 40.4757447,
+"lon": 44.6036988
+},
+{
+"type": "node",
+"id": 3337378808,
+"tags": {
+"name": "Ոսկե գետակ",
+"name:en": "\"Voske Getak\"",
+"website": "http://aghveran.am"
+},
+"lat": 40.498878,
+"lon": 44.6084296
+},
+{
+"type": "node",
+"id": 3337378809,
+"tags": {
+"name": "Երեքնուկ",
+"name:en": "\"Yereqnuk\""
+},
+"lat": 40.4946516,
+"lon": 44.604409
+},
+{
+"type": "node",
+"id": 3338617163,
+"tags": {
+"name": "Կրիստալ Ռեզորթ Աղվերան",
+"name:en": "Crystal Resort Aghveran",
+"stars": "4"
+},
+"lat": 40.5145681,
+"lon": 44.5615189
+},
+{
+"type": "node",
+"id": 3338617164,
+"tags": {
+"name": "Guest House Aghveran"
+},
+"lat": 40.4962674,
+"lon": 44.5930894
+},
+{
+"type": "node",
+"id": 3370889932,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "10/1",
+"addr:street": "Հյուսիսային պողոտա",
+"name": "North Avenue",
+"stars": "4"
+},
+"lat": 40.1809835,
+"lon": 44.5147751
+},
+{
+"type": "node",
+"id": 3526589023,
+"tags": {
+"name": "Levon 2"
+},
+"lat": 41.181294,
+"lon": 44.9977074
+},
+{
+"type": "node",
+"id": 3587869950,
+"tags": {
+"addr:city": "Երևան",
+"name": "Պարկ հյուրանոց",
+"name:en": "Park Hotel"
+},
+"lat": 40.1815637,
+"lon": 44.5111137
+},
+{
+"type": "node",
+"id": 3645654415,
+"tags": {
+"name": "\"Orange\" Hotel",
+"name:en": "\"Orange\" Hotel"
+},
+"lat": 40.1829346,
+"lon": 44.4882024
+},
+{
+"type": "node",
+"id": 3647794452,
+"tags": {
+"name": "«ՆԱՐԵ» ՀՅՈՒՐԱՆՈՑ",
+"name:en": "\"Nare\" Hotel",
+"website": "http://www.narehotel.am"
+},
+"lat": 40.1775686,
+"lon": 44.5384215
+},
+{
+"type": "node",
+"id": 3648469842,
+"tags": {
+"name": "Ալաշկերտ",
+"name:en": "Alashkert"
+},
+"lat": 40.1417177,
+"lon": 45.3008887
+},
+{
+"type": "node",
+"id": 3654683218,
+"tags": {
+"name": "Byurakan 16/11 Boutique Art-Hotel"
+},
+"lat": 40.3392083,
+"lon": 44.2740023
+},
+{
+"type": "node",
+"id": 3687722564,
+"tags": {
+"name": "Ամբերդ Հյուրանոց",
+"name:en": "Amberd Hotel"
+},
+"lat": 40.3627446,
+"lon": 44.2707879
+},
+{
+"type": "node",
+"id": 3727177498,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "13",
+"addr:street": "Բակունց փողոց",
+"name": "Zanger",
+"website": "www.zanger.am"
+},
+"lat": 39.5135342,
+"lon": 46.3419693
+},
+{
+"type": "node",
+"id": 3734669853,
+"tags": {
+"addr:city": "Սևան",
+"addr:housenumber": "120",
+"addr:street": "Երևանյան փողոց",
+"name": "Best Western Bohemian Resort"
+},
+"lat": 40.5631185,
+"lon": 44.9953068
+},
+{
+"type": "node",
+"id": 3736154064,
+"tags": {
+"name": "Christy"
+},
+"lat": 39.507241,
+"lon": 46.3436985
+},
+{
+"type": "node",
+"id": 3772024058,
+"tags": {
+"name": "Grand Ton"
+},
+"lat": 40.8902958,
+"lon": 44.6053666
+},
+{
+"type": "node",
+"id": 3787365679,
+"tags": {
+"name": "Լոռի"
+},
+"lat": 41.0085512,
+"lon": 44.3845149
+},
+{
+"type": "node",
+"id": 3831124027,
+"tags": {
+"name": "Կովկաս Ռեստորանային Համալիր",
+"name:en": "\"Caucasus\" Hotel",
+"website": "https://caucasus.am/"
+},
+"lat": 40.2340062,
+"lon": 44.4386613
+},
+{
+"type": "node",
+"id": 3847650749,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "116",
+"addr:street": "Սևանի փողոց",
+"name": "Արցախ հյուրանոց",
+"name:en": "\"Artsakh\" Hotel",
+"website": "https://www.hotelartsakh.am/"
+},
+"lat": 40.1517866,
+"lon": 44.5036338
+},
+{
+"type": "node",
+"id": 3859547257,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "10",
+"addr:street": "Իսահակյան փողոց",
+"name": "Nur",
+"website": "nurhotel.com"
+},
+"lat": 40.5306591,
+"lon": 44.7269548
+},
+{
+"type": "node",
+"id": 3931863686,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "4/6",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "14th floor",
+"website": "https://www.14hotel.com/"
+},
+"lat": 40.180221,
+"lon": 44.510489
+},
+{
+"type": "node",
+"id": 4042776991,
+"tags": {
+"addr:housenumber": "34/1",
+"name": "Eighty Eight deluxe hotel & SPA",
+"stars": "5"
+},
+"lat": 40.5298265,
+"lon": 44.696215
+},
+{
+"type": "node",
+"id": 4110068992,
+"tags": {
+"addr:city": "Երևան",
+"name": "Թերջյան հյուրանոց",
+"name:en": "\"Terjyan\" Hotel"
+},
+"lat": 40.2154128,
+"lon": 44.4388764
+},
+{
+"type": "node",
+"id": 4112041294,
+"tags": {
+"int_name": "City Centre Hotel",
+"name": "ՍԻԹԻ ՍԵՆԹՐ ՀՈԹԵԼ",
+"name:en": "City Centre Hotel",
+"website": "http://www.citycentre.am"
+},
+"lat": 40.1806529,
+"lon": 44.5100023
+},
+{
+"type": "node",
+"id": 4131034590,
+"tags": {
+"name": "Հարսնաձոր",
+"name:en": "Harsnadzor",
+"website": "https://www.booking.com/app_link/hotel/am/harsnadzor.html"
+},
+"lat": 39.3932311,
+"lon": 46.278514
+},
+{
+"type": "node",
+"id": 4140146173,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "1/5",
+"addr:street": "Գարեգին Նժդեհի պողոտա",
+"name": "Nane Hotel",
+"website": "https://gcc.am/"
+},
+"lat": 40.8028737,
+"lon": 43.8484838
+},
+{
+"type": "node",
+"id": 4165341089,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "27/7",
+"addr:street": "Թբիլիսյան խճուղի",
+"name": "«ԷՐԶՐՈՒՄ»",
+"name:en": "\"Erzrum\""
+},
+"lat": 40.2308264,
+"lon": 44.5439487
+},
+{
+"type": "node",
+"id": 4172439490,
+"tags": {
+"name": "Սիրո Կենաց"
+},
+"lat": 40.148545,
+"lon": 45.3009395
+},
+{
+"type": "node",
+"id": 4178675988,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "8",
+"addr:street": "Մհեր Մկրտչյան փողոց",
+"name": "Minotel Barsam Suites",
+"website": "https://barsamsuites.com/"
+},
+"lat": 40.1747634,
+"lon": 44.5119794
+},
+{
+"type": "node",
+"id": 4198267795,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "40",
+"addr:street": "Տանձաղբյուր փողոց",
+"name": "Best Western Alva Hotel & SPA",
+"website": "https://www.hotelalva.am/"
+},
+"lat": 40.5371463,
+"lon": 44.6951505
+},
+{
+"type": "node",
+"id": 4199292747,
+"tags": {
+"name": "NarVar"
+},
+"lat": 39.5062565,
+"lon": 46.3456074
+},
+{
+"type": "node",
+"id": 4204988693,
+"tags": {
+"name": "\"Khaldi\" Hotel"
+},
+"lat": 40.3509481,
+"lon": 45.1278245
+},
+{
+"type": "node",
+"id": 4207951622,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "33",
+"addr:street": "Ռուբինյանց փողոց",
+"name": "ՍՎԱ Հյուրանոց",
+"name:en": "SVA Hotel"
+},
+"lat": 40.204649,
+"lon": 44.5549866
+},
+{
+"type": "node",
+"id": 4208927890,
+"tags": {
+"name": "Ոսկե Կապան",
+"name:en": "Golden Kapan"
+},
+"lat": 39.2069454,
+"lon": 46.4009358
+},
+{
+"type": "node",
+"id": 4210719291,
+"tags": {
+"name": "Թեժ Լեռ",
+"name:en": "Tezh Ler Resort",
+"website": "https://www.tezhler.am/"
+},
+"lat": 40.7699089,
+"lon": 44.5936838
+},
+{
+"type": "node",
+"id": 4219916695,
+"tags": {
+"name": "кристалл"
+},
+"lat": 40.5410459,
+"lon": 44.7711851
+},
+{
+"type": "node",
+"id": 4225177390,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "3",
+"addr:street": "Շահումյան փողոց",
+"name": "Հյուրանոց <<Ֆորտե>>",
+"name:en": "Guest House \"Forte\""
+},
+"lat": 39.8353066,
+"lon": 45.6651542
+},
+{
+"type": "node",
+"id": 4232347394,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "3",
+"addr:street": "Ռաֆայել Լեմկինի փողոց",
+"name": "Օպերա Սուիթ հյուրանոց",
+"name:en": "Opera Suite Hotel",
+"stars": "4",
+"website": "https://www.operasuitehotel.com/"
+},
+"lat": 40.1893416,
+"lon": 44.5124047
+},
+{
+"type": "node",
+"id": 4237303992,
+"tags": {
+"name": "Ֆորում",
+"name:en": "Forum",
+"stars": "4",
+"website": "https://hotelforum.am/"
+},
+"lat": 40.1823064,
+"lon": 44.4985875
+},
+{
+"type": "node",
+"id": 4250075026,
+"tags": {
+"name": "Noy Land Resort"
+},
+"lat": 40.5099886,
+"lon": 44.9872567
+},
+{
+"type": "node",
+"id": 4253482289,
+"tags": {
+"addr:city": "Վարդենիս",
+"addr:street": "Romani",
+"name": "Golden Hotel",
+"website": "https://grighall.do.am/"
+},
+"lat": 40.1844826,
+"lon": 45.7307209
+},
+{
+"type": "node",
+"id": 4257825489,
+"tags": {
+"addr:housenumber": "Սեվան Լճափ 1",
+"addr:street": "M-4",
+"name": "Բեղլու",
+"name:en": "Bexlu"
+},
+"lat": 40.5537621,
+"lon": 44.9874967
+},
+{
+"type": "node",
+"id": 4258665192,
+"tags": {
+"name": "Elya"
+},
+"lat": 38.8586009,
+"lon": 46.2097726
+},
+{
+"type": "node",
+"id": 4258696690,
+"tags": {
+"name": "Hotel Rio"
+},
+"lat": 38.8652563,
+"lon": 46.1958408
+},
+{
+"type": "node",
+"id": 4259037589,
+"tags": {
+"name": "Benefice Mini-Hotel"
+},
+"lat": 40.1543478,
+"lon": 44.520213
+},
+{
+"type": "node",
+"id": 4259037689,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "16/4",
+"addr:street": "Մխիթար Հերացի փողոց",
+"name": "\"Comfort House\" Hotel"
+},
+"lat": 40.1896777,
+"lon": 44.5294972
+},
+{
+"type": "node",
+"id": 4303707096,
+"tags": {
+"name": "Burger"
+},
+"lat": 40.5097719,
+"lon": 44.9798617
+},
+{
+"type": "node",
+"id": 4310497692,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "22/1",
+"addr:street": "Գարեգին Նժդեհ փողոց",
+"name": "Kyores"
+},
+"lat": 39.5114762,
+"lon": 46.3443319
+},
+{
+"type": "node",
+"id": 4317847391,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "155",
+"addr:street": "Սեբաստիայի փողոց",
+"name": "Armenia De Luxe",
+"stars": "3"
+},
+"lat": 40.1643042,
+"lon": 44.4645587
+},
+{
+"type": "node",
+"id": 4318737691,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "3/2",
+"addr:street": "Արշակունյաց պողոտա",
+"name": "\"SEM\" Hotel"
+},
+"lat": 40.1694546,
+"lon": 44.5083813
+},
+{
+"type": "node",
+"id": 4331347599,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "2",
+"addr:street": "Նար-Դոսի փողոց",
+"name": "\"Sil Plaza\" Hotel"
+},
+"lat": 40.1658202,
+"lon": 44.5100925
+},
+{
+"type": "node",
+"id": 4332654502,
+"tags": {
+"name": "Մակաո հյուրանոց",
+"name:en": "Macao"
+},
+"lat": 40.1964568,
+"lon": 44.5852382
+},
+{
+"type": "node",
+"id": 4336593091,
+"tags": {
+"addr:housenumber": "55",
+"addr:street": "Antarayin",
+"name": "Վահագն Ռեզորթ",
+"name:en": "Vahagn Resort"
+},
+"lat": 40.9907365,
+"lon": 44.3815698
+},
+{
+"type": "node",
+"id": 4342096991,
+"tags": {
+"name": "Hotel Halidzor"
+},
+"lat": 39.4129944,
+"lon": 46.2985231
+},
+{
+"type": "node",
+"id": 4352505703,
+"tags": {
+"name": "Paloma"
+},
+"lat": 40.2002702,
+"lon": 44.5302896
+},
+{
+"type": "node",
+"id": 4373270162,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "86",
+"addr:street": "Մաշտոցի փողոց",
+"name": "Mtnadzor"
+},
+"lat": 39.5129045,
+"lon": 46.3399894
+},
+{
+"type": "node",
+"id": 4377075293,
+"tags": {
+"name": "Հաղպատ"
+},
+"lat": 41.0933438,
+"lon": 44.7107694
+},
+{
+"type": "node",
+"id": 4414803092,
+"tags": {
+"name": "Haer B&B"
+},
+"lat": 38.9092168,
+"lon": 46.2394518
+},
+{
+"type": "node",
+"id": 4430774289,
+"tags": {
+"name": "Երևան Փլեյս",
+"name:en": "Yerevan Place",
+"stars": "4",
+"website": "https://yerevanplace.com/"
+},
+"lat": 40.1761317,
+"lon": 44.5128376
+},
+{
+"type": "node",
+"id": 4434410397,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "4/6",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Փարիզ",
+"name:en": "Paris",
+"stars": "4",
+"website": "https://parishotel.am/"
+},
+"lat": 40.1797712,
+"lon": 44.5104734
+},
+{
+"type": "node",
+"id": 4469659590,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "54",
+"addr:street": "Մհեր Մկրտչյան փողոց",
+"name": "Արարատ Ռեզորտ (Ծաղկա‎ձոր)",
+"name:en": "\"Ararat Resort\" (Tsakhkadzor)",
+"website": "https://araratresort.com/"
+},
+"lat": 40.5334252,
+"lon": 44.7497831
+},
+{
+"type": "node",
+"id": 4520847196,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"name": "Multi Rest House",
+"name:en": "Multi Rest House",
+"website": "https://mrh.am/"
+},
+"lat": 40.5289027,
+"lon": 44.7168043
+},
+{
+"type": "node",
+"id": 4520942664,
+"tags": {
+"name": "Թագուհի",
+"name:en": "\"Taguhi\""
+},
+"lat": 39.6918858,
+"lon": 45.5412951
+},
+{
+"type": "node",
+"id": 4543673089,
+"tags": {
+"name": "Սոչի Պալաս",
+"name:en": "Sochi palace",
+"website": "https://www.sochipalace.am"
+},
+"lat": 40.1901011,
+"lon": 44.5974076
+},
+{
+"type": "node",
+"id": 4577004589,
+"tags": {
+"addr:city": "Կապան",
+"addr:housenumber": "6",
+"addr:street": "Շինարարների փողոց",
+"name": "Grand House",
+"name:en": "Grand House"
+},
+"lat": 39.2043852,
+"lon": 46.3964612
+},
+{
+"type": "node",
+"id": 4624135943,
+"tags": {
+"name": "\"Vaspurakan\""
+},
+"lat": 40.1880043,
+"lon": 44.6064065
+},
+{
+"type": "node",
+"id": 4679986224,
+"tags": {
+"name": "Arevik"
+},
+"lat": 40.1981162,
+"lon": 44.5212623
+},
+{
+"type": "node",
+"id": 4691055836,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "40",
+"addr:street": "Մյասնիկյանի պողոտա",
+"name": "Վալենսիա",
+"name:en": "Valensia"
+},
+"lat": 40.2064042,
+"lon": 44.5611413
+},
+{
+"type": "node",
+"id": 4719070360,
+"tags": {
+"name": "«ՊԱՆՈՐԱՄԱ ԵՐԵՎԱՆ ՌԵԶՈՐԹ» ՀՅՈՒՐԱՆՈՑ",
+"name:en": "Panorama Yerevan Resort Hotel",
+"website": "https://www.panoramayerevan.com/"
+},
+"lat": 40.175309,
+"lon": 44.5343406
+},
+{
+"type": "node",
+"id": 4724479956,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "29/14",
+"addr:street": "Ռուբինյանց փողոց նրբ",
+"name": "\"Հռոմ\" Հյուրանոց",
+"name:en": "\"Roma\" Hotel",
+"website": "http://hotelroma.am"
+},
+"lat": 40.2103041,
+"lon": 44.5515769
+},
+{
+"type": "node",
+"id": 4728198844,
+"tags": {
+"addr:city": "Երևան",
+"addr:street": "Արմենակ Արմենակյան",
+"name": "\"Վարդերի վիլլա\" հյուրանոց",
+"name:en": "\"Villa des Roses\" Hotel"
+},
+"lat": 40.1868851,
+"lon": 44.5342363
+},
+{
+"type": "node",
+"id": 4735875576,
+"tags": {
+"name": "Dok",
+"name:en": "Dok"
+},
+"lat": 40.8744692,
+"lon": 45.143533
+},
+{
+"type": "node",
+"id": 4735875577,
+"tags": {
+"name": "Օթևան",
+"name:en": "Othevan"
+},
+"lat": 40.8681321,
+"lon": 45.1380208
+},
+{
+"type": "node",
+"id": 4746683083,
+"tags": {
+"name": "\"Granada\"",
+"name:en": "\"Granada\""
+},
+"lat": 40.2056172,
+"lon": 44.5231837
+},
+{
+"type": "node",
+"id": 4772289119,
+"tags": {
+"name": "\"Royal Classic House\""
+},
+"lat": 40.1771462,
+"lon": 44.515672
+},
+{
+"type": "node",
+"id": 4802110688,
+"tags": {
+"name": "Best Hotel Erevan"
+},
+"lat": 40.1943642,
+"lon": 44.5422926
+},
+{
+"type": "node",
+"id": 4802239276,
+"tags": {
+"name": "\"IBIZA\" Hotel Sauna",
+"name:en": "\"IBIZA\" Hotel Sauna",
+"website": "http://www.ibiza-hotel.am"
+},
+"lat": 40.1950787,
+"lon": 44.5465651
+},
+{
+"type": "node",
+"id": 4814082537,
+"tags": {
+"name": "Բելաջիո հյուրանոց",
+"name:en": "\"Bellagio\" Hotel",
+"stars": "5",
+"website": "https://www.bellagio.am/"
+},
+"lat": 40.1922454,
+"lon": 44.5327203
+},
+{
+"type": "node",
+"id": 4816006195,
+"tags": {
+"name": "Galaxy Global Hotel",
+"name:en": "Galaxy Global Hotel"
+},
+"lat": 40.2026017,
+"lon": 44.5319941
+},
+{
+"type": "node",
+"id": 4816006330,
+"tags": {
+"name": "New Regence Hotel",
+"name:en": "New Regence Hotel"
+},
+"lat": 40.2027134,
+"lon": 44.5318118
+},
+{
+"type": "node",
+"id": 4817862496,
+"tags": {
+"name": "Park-Hotel Khoren's Lake"
+},
+"lat": 39.7318186,
+"lon": 45.2142178
+},
+{
+"type": "node",
+"id": 4817862503,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "65",
+"addr:street": "Սյունիք փողոց",
+"name": "Vivas",
+"website": "https://www.vivas.am/"
+},
+"lat": 39.5095766,
+"lon": 46.3387427
+},
+{
+"type": "node",
+"id": 4817862855,
+"tags": {
+"name": "Hotel Gladzor"
+},
+"lat": 39.7609012,
+"lon": 45.3311932
+},
+{
+"type": "node",
+"id": 4817862859,
+"tags": {
+"addr:housenumber": "2",
+"addr:street": "Nalbandyan St.",
+"name": "B&B Kamar"
+},
+"lat": 40.8867466,
+"lon": 45.1469342
+},
+{
+"type": "node",
+"id": 4817863222,
+"tags": {
+"name": "\"Mosh\" Hotel"
+},
+"lat": 40.8806898,
+"lon": 45.1450291
+},
+{
+"type": "node",
+"id": 4818408774,
+"tags": {
+"addr:city": "Մեղրի",
+"addr:housenumber": "7",
+"addr:street": "Adelyan St.",
+"name": "Hotel Family"
+},
+"lat": 38.9022615,
+"lon": 46.2424178
+},
+{
+"type": "node",
+"id": 4854251740,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "19",
+"addr:street": "Սայաթ-Նովայի պողոտա",
+"name": "Անի Պլազա",
+"name:en": "Ani Plaza",
+"stars": "4",
+"website": "https://anihotel.com/"
+},
+"lat": 40.1833538,
+"lon": 44.5196305
+},
+{
+"type": "node",
+"id": 4877349311,
+"tags": {
+"name": "Azoyan Holiday Resort",
+"name:en": "Azoyan Holiday Resort"
+},
+"lat": 39.5576335,
+"lon": 46.007636
+},
+{
+"type": "node",
+"id": 4892324563,
+"tags": {
+"name": "\"Միրաժ\" հյուրանոց",
+"name:en": "\"Mirage\" Hotel"
+},
+"lat": 40.208961,
+"lon": 44.5623835
+},
+{
+"type": "node",
+"id": 4897232108,
+"tags": {
+"name": "Bella"
+},
+"lat": 40.1702759,
+"lon": 44.5166532
+},
+{
+"type": "node",
+"id": 4905443134,
+"tags": {
+"name": "\"Pharaon Complex\"",
+"name:en": "\"Pharaon Complex\"",
+"stars": "4",
+"website": "https://pharaon.am/"
+},
+"lat": 40.2538252,
+"lon": 44.5924102
+},
+{
+"type": "node",
+"id": 4909300036,
+"tags": {
+"name": "\"Arzni Resort\"",
+"website": "https://www.arzniresort.am/"
+},
+"lat": 40.3144628,
+"lon": 44.5850129
+},
+{
+"type": "node",
+"id": 4918020522,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "25",
+"addr:street": "Հաղթանակի պողոտա",
+"name": "Բեռլին Արտ Հոտել",
+"name:en": "\"Berlin Art\" Hotel",
+"website": "https://www.berlinarthotel.am/"
+},
+"lat": 40.7834904,
+"lon": 43.8458314
+},
+{
+"type": "node",
+"id": 4975689540,
+"tags": {
+"name": "Որսկան",
+"name:en": "Vorskan"
+},
+"lat": 39.68854,
+"lon": 45.5203612
+},
+{
+"type": "node",
+"id": 5009949574,
+"tags": {
+"name": "Tufenkian Avan Marak Tsapatagh Hotel"
+},
+"lat": 40.4113983,
+"lon": 45.470543
+},
+{
+"type": "node",
+"id": 5009954894,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "25",
+"addr:street": "Երևանյան խճուղի",
+"name": "Avagyan's hotel restaurant",
+"name:en": "Avagyan's hotel restaurant",
+"website": "https://hotelzoracaghbyur.voodoo.pro"
+},
+"lat": 39.5019961,
+"lon": 46.3316418
+},
+{
+"type": "node",
+"id": 5017543177,
+"tags": {
+"name": "Valem Plaza"
+},
+"lat": 40.1910516,
+"lon": 44.471544
+},
+{
+"type": "node",
+"id": 5017543178,
+"tags": {
+"name": "Versal-Europe"
+},
+"lat": 40.1910183,
+"lon": 44.4711915
+},
+{
+"type": "node",
+"id": 5017653070,
+"tags": {
+"addr:housenumber": "23/11",
+"addr:street": "Լենինգրադյան փողոց",
+"name": "Նուռ",
+"name:en": "Nur"
+},
+"lat": 40.1900676,
+"lon": 44.468687
+},
+{
+"type": "node",
+"id": 5018122406,
+"tags": {
+"name": "Cherry"
+},
+"lat": 40.1911354,
+"lon": 44.4722903
+},
+{
+"type": "node",
+"id": 5026926588,
+"tags": {
+"name": "Ambassador"
+},
+"lat": 40.5438536,
+"lon": 44.970992
+},
+{
+"type": "node",
+"id": 5026926590,
+"tags": {
+"name": "Օրսետո",
+"name:en": "Orsetto"
+},
+"lat": 40.5370628,
+"lon": 44.9634549
+},
+{
+"type": "node",
+"id": 5030220997,
+"tags": {
+"name": "Aragats hotel"
+},
+"lat": 40.4819631,
+"lon": 44.3574299
+},
+{
+"type": "node",
+"id": 5036058657,
+"tags": {
+"name": "Princ Plaza"
+},
+"lat": 40.2117887,
+"lon": 44.4848081
+},
+{
+"type": "node",
+"id": 5109830411,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "5/1",
+"addr:street": "Հյուսիսային պողոտա",
+"name": "Ibis Yerevan Center",
+"stars": "3",
+"website": "https://www.accorhotels.com/gb/hotel-7309-ibis-yerevan-center/index.shtml"
+},
+"lat": 40.1813034,
+"lon": 44.5152842
+},
+{
+"type": "node",
+"id": 5119238574,
+"tags": {
+"name": "Popock Baghramyan"
+},
+"lat": 40.1935303,
+"lon": 44.4974756
+},
+{
+"type": "node",
+"id": 5126546323,
+"tags": {
+"name": "\"Մաշտոց\"",
+"name:en": "Mashtots Hotel"
+},
+"lat": 40.1837348,
+"lon": 44.5123536
+},
+{
+"type": "node",
+"id": 5153401044,
+"tags": {
+"name": "Quarunj"
+},
+"lat": 39.5588728,
+"lon": 46.0363664
+},
+{
+"type": "node",
+"id": 5175850021,
+"tags": {
+"name": "Ani Resort",
+"name:en": "Ani Resort"
+},
+"lat": 40.6196308,
+"lon": 44.5556814
+},
+{
+"type": "node",
+"id": 5178783071,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "26/4",
+"addr:street": "Վազգեն Սարգսյանի փողոց",
+"name": "Էրեբունի հյուրանոց",
+"name:en": "\"Erebuni\" Hotel",
+"stars": "3",
+"website": "https://erebunihotel.am/en"
+},
+"lat": 40.1764947,
+"lon": 44.512498
+},
+{
+"type": "node",
+"id": 5217887268,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "84/7",
+"addr:street": "Գորկու փողոց",
+"name": "\"Golden Apricot\" Hotel"
+},
+"lat": 40.7864352,
+"lon": 43.8545868
+},
+{
+"type": "node",
+"id": 5237834010,
+"tags": {
+"name": "Hotel Lernagorts"
+},
+"lat": 39.2070535,
+"lon": 46.4067015
+},
+{
+"type": "node",
+"id": 5300375920,
+"tags": {
+"name": "Կամա",
+"name:en": "\"Kama\" Hotel"
+},
+"lat": 40.8042318,
+"lon": 43.8485472
+},
+{
+"type": "node",
+"id": 5302911222,
+"tags": {
+"name": "\"Sanahin Bridge\" Lounge Hotel",
+"name:en": "\"Sanahin Bridge\" Lounge Hotel"
+},
+"lat": 41.0917586,
+"lon": 44.6564784
+},
+{
+"type": "node",
+"id": 5305285990,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "70",
+"addr:street": "Գորկու փողոց",
+"name": "Վանատուր",
+"name:en": "\"Vanatur\" Hotel"
+},
+"lat": 40.7868169,
+"lon": 43.8497319
+},
+{
+"type": "node",
+"id": 5351493423,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "31",
+"addr:street": "Հայկ Հովսեփյան փողոց",
+"name": "4Guest Hotel",
+"name:en": "4Guest Hotel",
+"website": "https://4guesthotel.com/"
+},
+"lat": 40.1477676,
+"lon": 44.4813337
+},
+{
+"type": "node",
+"id": 5431056858,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "42",
+"addr:street": "Պռոշյան փողոց",
+"name": "Իսրայել Օրի",
+"name:en": "\"Israel Ori\" Hotel",
+"website": "https://israelori.am/"
+},
+"lat": 40.1877328,
+"lon": 44.5042992
+},
+{
+"type": "node",
+"id": 5440946297,
+"tags": {
+"name": "Բիթլիս Հյուրանոց",
+"name:en": "\"Bitlis\" Hotel"
+},
+"lat": 40.2282069,
+"lon": 44.5387743
+},
+{
+"type": "node",
+"id": 5453626801,
+"tags": {
+"addr:housenumber": "26/2",
+"addr:street": "Սարյանի փողոց",
+"name": "Սարյան",
+"name:en": "Saryan"
+},
+"lat": 40.1830826,
+"lon": 44.5044931
+},
+{
+"type": "node",
+"id": 5457595930,
+"tags": {
+"name": "Գյումրի",
+"name:en": "YAN",
+"website": "http://gyumri-hotel.am"
+},
+"lat": 40.1774372,
+"lon": 44.494887
+},
+{
+"type": "node",
+"id": 5483145435,
+"tags": {
+"name": "\"Arsan\""
+},
+"lat": 40.5308186,
+"lon": 44.7231826
+},
+{
+"type": "node",
+"id": 5483386588,
+"tags": {
+"name": "\"Աղվերան Արարատ ռեզորտ\"",
+"name:en": "\"Aghveran Ararat Resort\"",
+"website": "https://araratresort.am/"
+},
+"lat": 40.4897217,
+"lon": 44.5944865
+},
+{
+"type": "node",
+"id": 5522790683,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "5",
+"addr:street": "Երևան-Աբովյան մայրուղի",
+"name": "Multi Grand Hotel",
+"stars": "4",
+"website": "https://pharaon.am/"
+},
+"lat": 40.2549579,
+"lon": 44.594862
+},
+{
+"type": "node",
+"id": 5567441401,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "3/4",
+"addr:street": "Աբովյան փողոց",
+"name": "The Alexander",
+"stars": "5",
+"website": "https://marriott.com/evnlc"
+},
+"lat": 40.1807517,
+"lon": 44.5150894
+},
+{
+"type": "node",
+"id": 5614803423,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "24/3",
+"addr:street": "Անկախության փողոց",
+"name": "Mira"
+},
+"lat": 39.5084272,
+"lon": 46.3415539
+},
+{
+"type": "node",
+"id": 5615035674,
+"tags": {
+"name": "Diana"
+},
+"lat": 39.5220637,
+"lon": 46.340179
+},
+{
+"type": "node",
+"id": 5661888607,
+"tags": {
+"name": "Խրճիթ",
+"name:en": "\"Khrchit\""
+},
+"lat": 40.1487844,
+"lon": 45.3043495
+},
+{
+"type": "node",
+"id": 5695354063,
+"tags": {
+"name": "\"Ossanna\" Hotel",
+"name:en": "\"Ossanna\" Hotel",
+"stars": "3",
+"website": "http://ossanna-hotel.com"
+},
+"lat": 40.2141742,
+"lon": 44.5048584
+},
+{
+"type": "node",
+"id": 5698890270,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "11",
+"addr:street": "Հյուսիսային պողոտա",
+"name": "Golden Palace Boutique Hotel",
+"stars": "5"
+},
+"lat": 40.1804542,
+"lon": 44.5146765
+},
+{
+"type": "node",
+"id": 5777223825,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "39a",
+"addr:street": "Միքայել Չայլախյան փողոց",
+"name": "Reset Lounge 84",
+"stars": "2"
+},
+"lat": 40.1833869,
+"lon": 44.5283406
+},
+{
+"type": "node",
+"id": 5784080254,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "38/2",
+"addr:street": "Ավետիք Իսահակյան փողոց",
+"name": "Այվորի Հաուս",
+"name:en": "Ivory House Hotel",
+"website": "http://yerevanivory.com"
+},
+"lat": 40.1900123,
+"lon": 44.5166114
+},
+{
+"type": "node",
+"id": 5959486879,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "27a",
+"addr:street": "Տիգրան Մեծի պողոտա",
+"name": "Mini Hotel Victoria",
+"name:en": "Mini Hotel Victoria"
+},
+"lat": 40.1697541,
+"lon": 44.5138517
+},
+{
+"type": "node",
+"id": 6009611650,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "27",
+"addr:street": "Լենինգրադյան փողոց",
+"name": "Ինգա հոթել Երևան",
+"name:en": "Inga Hotel Yerevan",
+"website": "https://ingahotelyerevan.business.site"
+},
+"lat": 40.1909573,
+"lon": 44.4708447
+},
+{
+"type": "node",
+"id": 6132043586,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "58",
+"addr:street": "Գորկու փողոց",
+"name": "Թոմուս",
+"name:en": "Tomu’s Hotel",
+"stars": "3",
+"website": "https://www.tomus-hotel.business.site/"
+},
+"lat": 40.7870021,
+"lon": 43.8471798
+},
+{
+"type": "node",
+"id": 6137993842,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "1",
+"addr:street": "Արցախյան խճուղի",
+"name": "Syunik"
+},
+"lat": 39.5228764,
+"lon": 46.3323071
+},
+{
+"type": "node",
+"id": 6159035617,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "97/2",
+"addr:street": "Կարեն Դեմիրճյանի փողոց",
+"int_name": "Holiday Inn Express Yerevan",
+"name": "Հոլիդեյ Ինն Էքսպրես Երևան",
+"name:en": "Holiday Inn Express Yerevan",
+"stars": "3",
+"website": "https://hiexpress.am/"
+},
+"lat": 40.1831927,
+"lon": 44.5068138
+},
+{
+"type": "node",
+"id": 6238059353,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "7/1",
+"addr:street": "Զաքյան փողոց",
+"name": "Ցենտրալ հյուրանոց",
+"name:en": "\"Central\" Hotel",
+"website": "https://centralhotel.am/"
+},
+"lat": 40.1777356,
+"lon": 44.5084619
+},
+{
+"type": "node",
+"id": 6252246885,
+"tags": {
+"name": "Apricot Hotel Erevan",
+"name:en": "Apricot Hotel Erevan"
+},
+"lat": 40.179785,
+"lon": 44.4997366
+},
+{
+"type": "node",
+"id": 6360047736,
+"tags": {
+"name": "Ջի-Հոթել",
+"name:en": "G-Hotel"
+},
+"lat": 40.1341326,
+"lon": 44.5198286
+},
+{
+"type": "node",
+"id": 6369340624,
+"tags": {
+"addr:housenumber": "23",
+"addr:street": "Կորյունի փողոց",
+"name": "Imperial Palace Hotel",
+"website": "http://hotelimperial.am/"
+},
+"lat": 40.1900566,
+"lon": 44.5201828
+},
+{
+"type": "node",
+"id": 6401969985,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "15/6",
+"addr:street": "Նազարբեկյան թաղամաս",
+"name": "ԳՈԼԴԵՆ ՍԵՔԸՆԴՍ",
+"name:en": "GOLDEN SECONDS",
+"website": "http://www.gshotel.am/"
+},
+"lat": 40.213522,
+"lon": 44.4609112
+},
+{
+"type": "node",
+"id": 6416581642,
+"tags": {
+"name": "olympic"
+},
+"lat": 40.7996444,
+"lon": 43.8446224
+},
+{
+"type": "node",
+"id": 6419248545,
+"tags": {
+"name": "Սպիտակ Տուն",
+"name:en": "Spitak Tun"
+},
+"lat": 40.138625,
+"lon": 44.5324956
+},
+{
+"type": "node",
+"id": 6423761667,
+"tags": {
+"addr:city": "Գյումրի",
+"name": "Plaza Viktoria"
+},
+"lat": 40.7857976,
+"lon": 43.8406625
+},
+{
+"type": "node",
+"id": 6441106079,
+"tags": {
+"name": "Garni HinYard",
+"website": "http://www.garnihinyard.am"
+},
+"lat": 40.1197598,
+"lon": 44.7154508
+},
+{
+"type": "node",
+"id": 6486007688,
+"tags": {
+"name": "Mina Passionis",
+"name:en": "Mina Passionis"
+},
+"lat": 40.1920957,
+"lon": 44.5022815
+},
+{
+"type": "node",
+"id": 6594529093,
+"tags": {
+"name": "Փարոս"
+},
+"lat": 40.2402557,
+"lon": 44.5069221
+},
+{
+"type": "node",
+"id": 6632695835,
+"tags": {
+"name": "New York Hotel"
+},
+"lat": 40.2016627,
+"lon": 44.5749215
+},
+{
+"type": "node",
+"id": 6653522985,
+"tags": {
+"addr:city": "Բջնի",
+"addr:housenumber": "194",
+"addr:street": "1-ին փողոց",
+"name": "Բջնի ռեզորթ",
+"name:en": "Bjni resort"
+},
+"lat": 40.4461594,
+"lon": 44.6412925
+},
+{
+"type": "node",
+"id": 6660881285,
+"tags": {
+"name": "Ֆլորա",
+"name:en": "Flora Hotel"
+},
+"lat": 39.5198805,
+"lon": 46.0421196
+},
+{
+"type": "node",
+"id": 6673296086,
+"tags": {
+"addr:housenumber": "30/1",
+"addr:street": "Վազգեն Սարգսյանի փողոց",
+"name": "Վալե",
+"name:en": "Vale"
+},
+"lat": 40.8143917,
+"lon": 43.8399254
+},
+{
+"type": "node",
+"id": 6789924102,
+"tags": {
+"name": "Imperial hotel",
+"name:en": "Imperial hotel"
+},
+"lat": 39.2075419,
+"lon": 46.3866913
+},
+{
+"type": "node",
+"id": 6817191659,
+"tags": {
+"name": "NNN Guesthouse"
+},
+"lat": 39.4969113,
+"lon": 46.3438813
+},
+{
+"type": "node",
+"id": 6830673965,
+"tags": {
+"addr:city": "Ստեփանավան",
+"addr:housenumber": "43/1",
+"addr:street": "Ավետիսյան",
+"name": "Նեկտար",
+"name:en": "Nectar",
+"website": "http://www.nectar-hotel.am/"
+},
+"lat": 40.9969638,
+"lon": 44.3816838
+},
+{
+"type": "node",
+"id": 7004401534,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "53B",
+"addr:street": "Այգեձորի փողոց 1-ին նրբանցք",
+"name": "Կապիտալ",
+"name:en": "Capital",
+"website": "https://capitalhotel.am/"
+},
+"lat": 40.1911249,
+"lon": 44.4974749
+},
+{
+"type": "node",
+"id": 7046945788,
+"tags": {
+"name": "Էդեմ",
+"name:en": "\"Edem\""
+},
+"lat": 40.2526934,
+"lon": 44.5897848
+},
+{
+"type": "node",
+"id": 7046945789,
+"tags": {
+"name": "Սանռայս",
+"name:en": "\"Sunrise\""
+},
+"lat": 40.2511979,
+"lon": 44.5881831
+},
+{
+"type": "node",
+"id": 7118743985,
+"tags": {
+"addr:housenumber": "61",
+"addr:street": "Երևանյան փողոց",
+"name": "Տիգրան Մեծ",
+"name:en": "Tigran Mets"
+},
+"lat": 40.1530742,
+"lon": 44.0164152
+},
+{
+"type": "node",
+"id": 7195175338,
+"tags": {
+"name": "Sofia Hotel",
+"name:en": "Sofia Hotel"
+},
+"lat": 40.1655771,
+"lon": 44.5163538
+},
+{
+"type": "node",
+"id": 7252174133,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "42",
+"addr:street": "Արցախյան խճուղի",
+"name": "Van",
+"name:en": "Van"
+},
+"lat": 39.5263117,
+"lon": 46.3269978
+},
+{
+"type": "node",
+"id": 7342978595,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "101",
+"addr:street": "Վարդանանց փողոց",
+"name": "MG Hotel",
+"name:en": "MG Hotel"
+},
+"lat": 40.1691109,
+"lon": 44.5221775
+},
+{
+"type": "node",
+"id": 7374924305,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "7",
+"addr:street": "Սասունցի Դավիթ փողոց",
+"name": "SD Hotel"
+},
+"lat": 40.1550921,
+"lon": 44.5135446
+},
+{
+"type": "node",
+"id": 7394324826,
+"tags": {
+"name": "Կորոնա",
+"name:en": "Corona"
+},
+"lat": 40.1999377,
+"lon": 44.4777204
+},
+{
+"type": "node",
+"id": 7470969758,
+"tags": {
+"name": "\"Աստորիա Հոթել\" ՓԲԸ",
+"name:en": "\"Asrotia Hotel\""
+},
+"lat": 40.166049,
+"lon": 44.5127768
+},
+{
+"type": "node",
+"id": 7526042562,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "9",
+"addr:street": "Տիգրան Մեծի պողոտա",
+"name": "Tigran Mets Hotel",
+"name:en": "Tigran Mets Hotel",
+"website": "https://tigranmets.am/en"
+},
+"lat": 40.174817,
+"lon": 44.514057
+},
+{
+"type": "node",
+"id": 7571962707,
+"tags": {
+"name": "Apart Hotel Alex"
+},
+"lat": 40.177529,
+"lon": 44.5248946
+},
+{
+"type": "node",
+"id": 7575482679,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "3",
+"addr:street": "Բագրատունյաց պողոտա",
+"name": "\"Miami International Suite\"",
+"name:en": "\"Miami International Suite\""
+},
+"lat": 40.1554011,
+"lon": 44.4776579
+},
+{
+"type": "node",
+"id": 7575611526,
+"tags": {
+"addr:housenumber": "29",
+"addr:street": "Մանանդյան փողոց",
+"name": "SV Hotel",
+"name:en": "SV Hotel"
+},
+"lat": 40.1493778,
+"lon": 44.4811732
+},
+{
+"type": "node",
+"id": 7600543685,
+"tags": {
+"addr:street": "M-4",
+"name": "Յասաման Սևան",
+"name:en": "Yasaman Sevan"
+},
+"lat": 40.5795949,
+"lon": 44.9917145
+},
+{
+"type": "node",
+"id": 7660150868,
+"tags": {
+"name": "Անի Գրանդ Հոտել",
+"name:en": "Ani Grand Hotel",
+"stars": "4",
+"website": "https://anigrandhotelyerevan.com/"
+},
+"lat": 40.177961,
+"lon": 44.5177671
+},
+{
+"type": "node",
+"id": 7812640834,
+"tags": {
+"name": "\"Ամրոց\" Հյուրանոց",
+"name:en": "Amrots Hotel",
+"website": "http://www.amrotshotel.am"
+},
+"lat": 39.6961583,
+"lon": 45.4617043
+},
+{
+"type": "node",
+"id": 7859190997,
+"tags": {
+"name": "Աշտարակ",
+"name:en": "Ashtarak"
+},
+"lat": 40.2935704,
+"lon": 44.358775
+},
+{
+"type": "node",
+"id": 7935284104,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "12/6",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Արմենի",
+"name:en": "Armeni"
+},
+"lat": 40.181041,
+"lon": 44.5087851
+},
+{
+"type": "node",
+"id": 7945504295,
+"tags": {
+"name": "\"Bastille\" Hotel",
+"name:en": "\"Bastille\" Hotel",
+"website": "http://bastille.am"
+},
+"lat": 40.2123972,
+"lon": 44.5070992
+},
+{
+"type": "node",
+"id": 8356878355,
+"tags": {
+"name": "\"333\" Հյուրանոց",
+"name:en": "\"333\" Hotel"
+},
+"lat": 40.1304309,
+"lon": 44.5405465
+},
+{
+"type": "node",
+"id": 8731906711,
+"tags": {
+"name": "Տոսկանա",
+"name:en": "Tosсana",
+"website": "https://www.toscana.am"
+},
+"lat": 40.1511462,
+"lon": 44.5028791
+},
+{
+"type": "node",
+"id": 8776271085,
+"tags": {
+"name": "\"Luxury Hotel\"",
+"name:en": "\"Luxury Hotel\""
+},
+"lat": 40.2215575,
+"lon": 44.5819802
+},
+{
+"type": "node",
+"id": 8780504517,
+"tags": {
+"addr:housenumber": "3601",
+"addr:street": "Yeghegis",
+"name": "Elegis Village Resort",
+"website": "https://facebook.com/pages/category/Hotel-Resort/Elegis-Village-Resort-102239015079485/"
+},
+"lat": 39.8707727,
+"lon": 45.3685055
+},
+{
+"type": "node",
+"id": 9198270918,
+"tags": {
+"addr:housenumber": "10/1",
+"addr:street": "Շահումյան փողոց",
+"name": "Լայֆ",
+"name:en": "Life",
+"website": "https://www.booking.com/hotel/am/life"
+},
+"lat": 39.8368668,
+"lon": 45.6658654
+},
+{
+"type": "node",
+"id": 9326166632,
+"tags": {
+"name": "Hayasa Hotel",
+"website": "https://hayasahotels.com"
+},
+"lat": 40.1799063,
+"lon": 44.5023814
+},
+{
+"type": "node",
+"id": 9545279252,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "2/1",
+"addr:street": "Ալեք Մանուկյան փողոց",
+"name": "Լայմ հյուրանոց",
+"name:en": "Lime hotel"
+},
+"lat": 40.7929401,
+"lon": 43.844582
+},
+{
+"type": "node",
+"id": 9635370350,
+"tags": {
+"name": "Mandarin",
+"website": "https://www.facebook.com/mandarinhotelyerevan/"
+},
+"lat": 40.1797514,
+"lon": 44.5198511
+},
+{
+"type": "node",
+"id": 9643118476,
+"tags": {
+"name": "\"Bergamo\" Hotel"
+},
+"lat": 40.1699655,
+"lon": 44.5082255
+},
+{
+"type": "node",
+"id": 9676407417,
+"tags": {
+"addr:housenumber": "4",
+"addr:street": "Մեսրոպ Մաշտոցի փողոց",
+"name": "Ռիչմայնդ",
+"name:en": "Richmind",
+"website": "https://richmind.am/"
+},
+"lat": 40.1632447,
+"lon": 44.2942274
+},
+{
+"type": "node",
+"id": 9677700243,
+"tags": {
+"name": "Regard Hotel"
+},
+"lat": 40.1693129,
+"lon": 44.5160596
+},
+{
+"type": "node",
+"id": 9703689828,
+"tags": {
+"name": "Apollon"
+},
+"lat": 40.1533026,
+"lon": 44.5040784
+},
+{
+"type": "node",
+"id": 9717582996,
+"tags": {
+"addr:housenumber": "12",
+"addr:street": "Երվանդ Քոչարի փողոց",
+"name": "Nacho Hotel Yerevan",
+"name:en": "Nacho Hotel Yerevan",
+"website": "https://nachohotelyerevan.am/"
+},
+"lat": 40.1715079,
+"lon": 44.5188207
+},
+{
+"type": "node",
+"id": 9724346579,
+"tags": {
+"name": "Bourbon",
+"name:en": "Bourbon"
+},
+"lat": 40.1856239,
+"lon": 44.5075968
+},
+{
+"type": "node",
+"id": 9727499503,
+"tags": {
+"name": "N1"
+},
+"lat": 40.1601934,
+"lon": 44.5035161
+},
+{
+"type": "node",
+"id": 9741546894,
+"tags": {
+"name": "Hovit"
+},
+"lat": 41.2300663,
+"lon": 44.8402453
+},
+{
+"type": "node",
+"id": 9743330431,
+"tags": {
+"name": "The Phoenix"
+},
+"lat": 40.1844546,
+"lon": 44.5094446
+},
+{
+"type": "node",
+"id": 9754907215,
+"tags": {
+"name": "Comfort",
+"name:en": "Comfort"
+},
+"lat": 40.1704337,
+"lon": 44.5128727
+},
+{
+"type": "node",
+"id": 9759537694,
+"tags": {
+"name": "[Á] Hotel Yerevan",
+"name:en": "[Á] Hotel Yerevan",
+"website": "http://ahotelyerevan.com/"
+},
+"lat": 40.1815875,
+"lon": 44.5128348
+},
+{
+"type": "node",
+"id": 9774976393,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "65/2",
+"addr:street": "Մարշալ Բաղրամյան պողոտա",
+"name": "Orbeli hotel",
+"name:en": "Orbeli hotel"
+},
+"lat": 40.1941851,
+"lon": 44.4963761
+},
+{
+"type": "node",
+"id": 9883625467,
+"tags": {
+"name": "Kaghni Hotel",
+"name:en": "Kaghni Hotel"
+},
+"lat": 40.9537513,
+"lon": 44.6433744
+},
+{
+"type": "node",
+"id": 9899454044,
+"tags": {
+"name": "Dzorak"
+},
+"lat": 39.4100958,
+"lon": 46.2908325
+},
+{
+"type": "node",
+"id": 9932060375,
+"tags": {
+"addr:housenumber": "5/1",
+"addr:street": "Սևանի փողոց",
+"name": "Nice Hotel",
+"website": "https://nicehotel.business.site"
+},
+"lat": 40.1589692,
+"lon": 44.5072554
+},
+{
+"type": "node",
+"id": 9978992855,
+"tags": {
+"name": "DDD hotel"
+},
+"lat": 40.2046532,
+"lon": 44.5161266
+},
+{
+"type": "node",
+"id": 9988959877,
+"tags": {
+"name": "Նոյ",
+"name:en": "Noy"
+},
+"lat": 39.5260834,
+"lon": 46.3266743
+},
+{
+"type": "node",
+"id": 9996729905,
+"tags": {
+"addr:housenumber": "67/3",
+"addr:street": "Սևանի փողոց",
+"name": "Imperia"
+},
+"lat": 40.1561757,
+"lon": 44.5067985
+},
+{
+"type": "node",
+"id": 9999508725,
+"tags": {
+"name": "Նիգատուն",
+"name:en": "Nigatun"
+},
+"lat": 40.1690475,
+"lon": 44.4891682
+},
+{
+"type": "node",
+"id": 10020947177,
+"tags": {
+"name": "AuRoom"
+},
+"lat": 40.8112991,
+"lon": 44.4993557
+},
+{
+"type": "node",
+"id": 10026523596,
+"tags": {
+"addr:housenumber": "247/10",
+"name": "Best View Hotel",
+"website": "https://best-view-hotel.business.site"
+},
+"lat": 40.1871253,
+"lon": 44.5338589
+},
+{
+"type": "node",
+"id": 10146693232,
+"tags": {
+"name": "Cartez"
+},
+"lat": 40.1775775,
+"lon": 44.5095604
+},
+{
+"type": "node",
+"id": 10169831917,
+"tags": {
+"name": "Rooftop Apart Hotel",
+"name:en": "Rooftop Apart Hotel",
+"website": "https://rooftopaparthotel.com/"
+},
+"lat": 40.1838772,
+"lon": 44.5058292
+},
+{
+"type": "node",
+"id": 10175220202,
+"tags": {
+"name": "No Problem"
+},
+"lat": 40.1604596,
+"lon": 44.5092229
+},
+{
+"type": "node",
+"id": 10180653860,
+"tags": {
+"name": "Anga"
+},
+"lat": 40.1690925,
+"lon": 44.5155856
+},
+{
+"type": "node",
+"id": 10251451559,
+"tags": {
+"addr:housenumber": "8",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Skyline"
+},
+"lat": 40.1798335,
+"lon": 44.5095987
+},
+{
+"type": "node",
+"id": 10295131057,
+"tags": {
+"name": "Partez"
+},
+"lat": 40.1651463,
+"lon": 44.5139804
+},
+{
+"type": "node",
+"id": 10308281323,
+"tags": {
+"addr:housenumber": "33",
+"addr:street": "Սայաթ-Նովայի պողոտա",
+"name": "Premium hotel",
+"name:en": "Premium hotel"
+},
+"lat": 40.1806746,
+"lon": 44.5229376
+},
+{
+"type": "node",
+"id": 10312792909,
+"tags": {
+"name": "Alba Hotel Yerevan"
+},
+"lat": 40.1900913,
+"lon": 44.5049306
+},
+{
+"type": "node",
+"id": 10542612455,
+"tags": {
+"name": "Mist"
+},
+"lat": 40.1742996,
+"lon": 44.5110455
+},
+{
+"type": "node",
+"id": 10556464415,
+"tags": {
+"name": "Old Kayaran"
+},
+"lat": 40.1559228,
+"lon": 44.5097942
+},
+{
+"type": "node",
+"id": 10574427681,
+"tags": {
+"name": "Voroncovk"
+},
+"lat": 41.1263724,
+"lon": 44.2955486
+},
+{
+"type": "node",
+"id": 10580833812,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "16",
+"addr:street": "Եզնիկ Կողբացու փողոց",
+"name": "Sweet Home apartments",
+"website": "https://sweethomeapartments.am/"
+},
+"lat": 40.1802992,
+"lon": 44.5097543
+},
+{
+"type": "node",
+"id": 10670014262,
+"tags": {
+"addr:housenumber": "30",
+"addr:street": "Սարյանի փողոց",
+"name": "Հոբբի",
+"name:en": "Hobby"
+},
+"lat": 40.1822415,
+"lon": 44.5045445
+},
+{
+"type": "node",
+"id": 10691389297,
+"tags": {
+"addr:housenumber": "9",
+"addr:street": "Կենտրոնական 3-րդ փողոց",
+"name": "Woolway Guesthouse",
+"website": "https://woolway.am/"
+},
+"lat": 40.155399,
+"lon": 44.4370244
+},
+{
+"type": "node",
+"id": 10739508457,
+"tags": {
+"name": "Royal Palace"
+},
+"lat": 40.8075809,
+"lon": 44.485664
+},
+{
+"type": "node",
+"id": 10753750763,
+"tags": {
+"name": "Manand"
+},
+"lat": 40.1796403,
+"lon": 44.500076
+},
+{
+"type": "node",
+"id": 10804506324,
+"tags": {
+"name": "MyHome"
+},
+"lat": 40.1628869,
+"lon": 44.4656852
+},
+{
+"type": "node",
+"id": 10816025257,
+"tags": {
+"name": "Ֆլյոր",
+"name:en": "Fleur",
+"website": "https://www.hotelfleur.com/"
+},
+"lat": 40.1766203,
+"lon": 44.5156294
+},
+{
+"type": "node",
+"id": 10819648063,
+"tags": {
+"name": "Nava"
+},
+"lat": 40.1547712,
+"lon": 44.5139069
+},
+{
+"type": "node",
+"id": 10839943065,
+"tags": {
+"name": "Asour",
+"name:en": "Asour"
+},
+"lat": 39.5165267,
+"lon": 46.3370363
+},
+{
+"type": "node",
+"id": 10870141808,
+"tags": {
+"addr:housenumber": "36/1",
+"addr:street": "Վարշավյան փողոց",
+"name": "Vertoni"
+},
+"lat": 40.2002959,
+"lon": 44.5249553
+},
+{
+"type": "node",
+"id": 10876266168,
+"tags": {
+"name": "Red roof house hotel"
+},
+"lat": 39.5192899,
+"lon": 46.3350564
+},
+{
+"type": "node",
+"id": 10914233710,
+"tags": {
+"name": "Ofuro"
+},
+"lat": 40.1832918,
+"lon": 44.5115832
+},
+{
+"type": "node",
+"id": 10914357685,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "2/2",
+"addr:street": "Գրիգոր Չուբարյան փողոց",
+"name": "Yerevan Boutique Hotel",
+"stars": "3"
+},
+"lat": 40.1780341,
+"lon": 44.5250626
+},
+{
+"type": "node",
+"id": 10959533317,
+"tags": {
+"name": "Nairi"
+},
+"lat": 39.8344525,
+"lon": 45.6667066
+},
+{
+"type": "node",
+"id": 10983994540,
+"tags": {
+"name": "Arm-Art Hotel"
+},
+"lat": 41.2301602,
+"lon": 44.8379107
+},
+{
+"type": "node",
+"id": 10995386577,
+"tags": {
+"name": "Median",
+"name:en": "Median"
+},
+"lat": 40.1835012,
+"lon": 44.5128368
+},
+{
+"type": "node",
+"id": 10995778133,
+"tags": {
+"addr:housenumber": "2/22",
+"addr:street": "Բագրատունյաց պողոտա",
+"name": "D&D"
+},
+"lat": 40.1555592,
+"lon": 44.4755316
+},
+{
+"type": "node",
+"id": 11040348909,
+"tags": {
+"name": "Ararat Gold"
+},
+"lat": 40.062491,
+"lon": 44.4423351
+},
+{
+"type": "node",
+"id": 11057484105,
+"tags": {
+"name": "Matevosyan's Rest House"
+},
+"lat": 40.7697519,
+"lon": 44.6131474
+},
+{
+"type": "node",
+"id": 11181240422,
+"tags": {
+"name": "Հյուրանոց"
+},
+"lat": 40.1899608,
+"lon": 44.5158593
+},
+{
+"type": "node",
+"id": 11197841931,
+"tags": {
+"name": "Պրահա",
+"name:en": "Praha"
+},
+"lat": 40.1815987,
+"lon": 44.5188607
+},
+{
+"type": "node",
+"id": 11216072768,
+"tags": {
+"name": "Holiday Inn Yerevan",
+"name:en": "Holiday Inn Yerevan",
+"website": "https://www.ihg.com/holidayinn/hotels/us/en/yerevan/evnyv/hoteldetail"
+},
+"lat": 40.1788272,
+"lon": 44.5111258
+},
+{
+"type": "node",
+"id": 11392673614,
+"tags": {
+"name": "River house boutique hotel"
+},
+"lat": 40.1700628,
+"lon": 44.5123939
+},
+{
+"type": "node",
+"id": 11406007798,
+"tags": {
+"name": "Անտտառուտ Տնակը"
+},
+"lat": 40.3765777,
+"lon": 44.2604719
+},
+{
+"type": "node",
+"id": 11497084269,
+"tags": {
+"addr:housenumber": "20",
+"addr:street": "Սայաթ Նովա փողոց",
+"name": "Гостиница LOUVRE hotel",
+"website": "https://www.instagram.com/louvrehomesevan"
+},
+"lat": 40.5437346,
+"lon": 44.957081
+},
+{
+"type": "node",
+"id": 11500849360,
+"tags": {
+"addr:housenumber": "4/3",
+"addr:street": "Մովսես Խորենացու փողոց",
+"name": "Daniel"
+},
+"lat": 40.1783554,
+"lon": 44.5061866
+},
+{
+"type": "node",
+"id": 11533947671,
+"tags": {
+"name": "Juliet"
+},
+"lat": 40.2034236,
+"lon": 44.5174346
+},
+{
+"type": "node",
+"id": 11696223202,
+"tags": {
+"name": "Քասախի ամրոց",
+"name:en": "Qasakhi Amrots"
+},
+"lat": 40.5936096,
+"lon": 44.3486697
+},
+{
+"type": "node",
+"id": 11769355960,
+"tags": {
+"name": "Opera Avenue"
+},
+"lat": 40.1850325,
+"lon": 44.5135377
+},
+{
+"type": "node",
+"id": 11773332967,
+"tags": {
+"name": "Dave"
+},
+"lat": 40.1907557,
+"lon": 44.5039113
+},
+{
+"type": "node",
+"id": 11807541885,
+"tags": {
+"name": "Days Inn"
+},
+"lat": 40.1505375,
+"lon": 44.5191914
+},
+{
+"type": "node",
+"id": 11807541889,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "15/7",
+"addr:street": "Ռոստովյան փողոց",
+"name": "Viaggio"
+},
+"lat": 40.1506523,
+"lon": 44.5174969
+},
+{
+"type": "node",
+"id": 11862798351,
+"tags": {
+"name": "Օլիվ",
+"name:en": "Olive"
+},
+"lat": 40.180557,
+"lon": 44.5124475
+},
+{
+"type": "node",
+"id": 11889127994,
+"tags": {
+"addr:housenumber": "17",
+"addr:street": "Ազատամարտիկների պողոտա 2-րդ նրբանցք",
+"name": "Aresh"
+},
+"lat": 40.1384471,
+"lon": 44.5237858
+},
+{
+"type": "node",
+"id": 11892922721,
+"tags": {
+"name": "Holiday partez"
+},
+"lat": 40.1441205,
+"lon": 44.7866033
+},
+{
+"type": "node",
+"id": 11894011269,
+"tags": {
+"name": "Առեշ",
+"name:en": "Aresh"
+},
+"lat": 40.1383558,
+"lon": 44.5240897
+},
+{
+"type": "node",
+"id": 11899179446,
+"tags": {
+"name": "Ayva"
+},
+"lat": 41.0526098,
+"lon": 44.619078
+},
+{
+"type": "node",
+"id": 11916174436,
+"tags": {
+"addr:housenumber": "80",
+"addr:street": "Բուռնազյան փողոց",
+"name": "Areg",
+"website": "https://areghotel.com"
+},
+"lat": 40.1535521,
+"lon": 44.5141382
+},
+{
+"type": "node",
+"id": 11936956543,
+"tags": {
+"name": "Erebuni Plaza",
+"stars": "3"
+},
+"lat": 40.1429796,
+"lon": 44.5331366
+},
+{
+"type": "node",
+"id": 11945124969,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "61",
+"addr:street": "Հանրապետության փողոց",
+"name": "Rooms Apart Hotel by RED",
+"name:en": "Rooms Apart Hotel by RED",
+"website": "https://roomshotel.am/"
+},
+"lat": 40.1776734,
+"lon": 44.5173328
+},
+{
+"type": "node",
+"id": 12037338265,
+"tags": {
+"name": "My Land"
+},
+"lat": 40.5339668,
+"lon": 44.7460937
+},
+{
+"type": "node",
+"id": 12041298552,
+"tags": {
+"name": "Crown"
+},
+"lat": 40.5375853,
+"lon": 44.7189473
+},
+{
+"type": "node",
+"id": 12134277270,
+"tags": {
+"name": "Ռամադա",
+"name:en": "Ramada",
+"website": "https://www.wyndhamhotels.com/"
+},
+"lat": 40.1797422,
+"lon": 44.5117968
+},
+{
+"type": "node",
+"id": 12189523422,
+"tags": {
+"addr:street": "H29, Tsaghkunk 1511",
+"name": "Tsaghkunk Chef Hotel"
+},
+"lat": 40.5769972,
+"lon": 44.8838778
+},
+{
+"type": "node",
+"id": 12209047901,
+"tags": {
+"name": "Dream Hotel"
+},
+"lat": 41.0887733,
+"lon": 44.7073372
+},
+{
+"type": "node",
+"id": 12281372502,
+"tags": {
+"name": "Arami"
+},
+"lat": 40.1850388,
+"lon": 44.5061337
+},
+{
+"type": "node",
+"id": 12456027924,
+"tags": {
+"addr:housenumber": "15/1",
+"addr:street": "Գրիգոր Հասրաթյանի փողոց",
+"name": "Welcome Inn",
+"website": "https://welcomeinnhotel.am"
+},
+"lat": 40.1950759,
+"lon": 44.4625322
+},
+{
+"type": "node",
+"id": 12513253308,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "31",
+"addr:street": "Սայաթ-Նովայի պողոտա",
+"name": "Գուդ Հոթել",
+"name:en": "Good Hotel",
+"stars": "3"
+},
+"lat": 40.1816472,
+"lon": 44.5220372
+},
+{
+"type": "node",
+"id": 12547019582,
+"tags": {
+"name": "Vallex Garden",
+"website": "https://vallexgarden.am/"
+},
+"lat": 41.1008562,
+"lon": 44.6582483
+},
+{
+"type": "node",
+"id": 12549485591,
+"tags": {
+"name": "Colibri",
+"name:en": "Colibri",
+"website": "https://www.booking.com/Share-9O99iG"
+},
+"lat": 41.0943268,
+"lon": 44.7080047
+},
+{
+"type": "node",
+"id": 12794401593,
+"tags": {
+"name": "Mounthree",
+"website": "https://mounthree.com/"
+},
+"lat": 40.8261505,
+"lon": 44.5503759
+},
+{
+"type": "node",
+"id": 12860860586,
+"tags": {
+"addr:housenumber": "114/1",
+"addr:street": "Սևանի փողոց",
+"name": "Arba"
+},
+"lat": 40.1534312,
+"lon": 44.5048512
+},
+{
+"type": "node",
+"id": 12880158301,
+"tags": {
+"addr:housenumber": "96/12",
+"addr:street": "Movses Khorenatsi street 1st lane",
+"name": "Hayq Boutique Hotel"
+},
+"lat": 40.1684735,
+"lon": 44.511863
+},
+{
+"type": "node",
+"id": 12896794101,
+"tags": {
+"name": "21 Rooms"
+},
+"lat": 40.787313,
+"lon": 43.8429513
+},
+{
+"type": "node",
+"id": 12914052001,
+"tags": {
+"addr:housenumber": "23",
+"addr:street": "Sayat-Nova Avenue",
+"name": "Avenue 23 Boutique Hotel"
+},
+"lat": 40.1826584,
+"lon": 44.5204489
+},
+{
+"type": "node",
+"id": 12949078769,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "38",
+"addr:street": "Սայաթ-Նովայի պողոտա",
+"name": "Aspar Boutique Hotel",
+"website": "https://asparboutiquehotel.am/"
+},
+"lat": 40.1776497,
+"lon": 44.5259199
+},
+{
+"type": "node",
+"id": 13023001336,
+"tags": {
+"name": "LOFT"
+},
+"lat": 40.8787564,
+"lon": 45.1428863
+},
+{
+"type": "node",
+"id": 13040965614,
+"tags": {
+"addr:city": "Վանաձոր",
+"addr:housenumber": "14",
+"addr:street": "Սայաթ-Նովա փողոց",
+"name": "Sayat-Nova"
+},
+"lat": 40.7965925,
+"lon": 44.5001617
+},
+{
+"type": "node",
+"id": 13099747001,
+"tags": {
+"name": "Hyuga"
+},
+"lat": 40.952871,
+"lon": 44.6377688
+},
+{
+"type": "node",
+"id": 13180755630,
+"tags": {
+"name": "Byurakan Guesthouse & Cottage"
+},
+"lat": 40.3517755,
+"lon": 44.2650567
+},
+{
+"type": "node",
+"id": 13194227511,
+"tags": {
+"name": "Red Hotel"
+},
+"lat": 40.1722263,
+"lon": 44.527915
+},
+{
+"type": "node",
+"id": 13234644301,
+"tags": {
+"name": "HERBS & HONEY boutique hotel & restaurant",
+"website": "http://hotel.herbsandhoney.am/en"
+},
+"lat": 40.9737315,
+"lon": 43.9003304
+},
+{
+"type": "node",
+"id": 13300217911,
+"tags": {
+"name": "Amasia"
+},
+"lat": 40.9536591,
+"lon": 43.7863897
+},
+{
+"type": "node",
+"id": 13300645622,
+"tags": {
+"name": "Verinn Apart Hotel"
+},
+"lat": 40.7407237,
+"lon": 44.8394938
+},
+{
+"type": "node",
+"id": 13372981008,
+"tags": {
+"name": "Narek"
+},
+"lat": 40.3062643,
+"lon": 44.0751186
+},
+{
+"type": "node",
+"id": 13534275465,
+"tags": {
+"addr:city": "Երևան",
+"name": "Plaza Viktoria Yerevan",
+"name:en": "Plaza Viktoria Yerevan"
+},
+"lat": 40.1659264,
+"lon": 44.5105804
+},
+{
+"type": "node",
+"id": 13609204978,
+"tags": {
+"addr:city": "Գյումրի",
+"name": "White Hotel"
+},
+"lat": 40.7979623,
+"lon": 43.8551385
+},
+{
+"type": "node",
+"id": 13661213595,
+"tags": {
+"name": "Aparan.Q"
+},
+"lat": 40.5099353,
+"lon": 44.3904052
+},
+{
+"type": "node",
+"id": 13717146817,
+"tags": {
+"name": "California Boutique hotel"
+},
+"lat": 40.179509,
+"lon": 44.5118765
+},
+{
+"type": "node",
+"id": 13766083901,
+"tags": {
+"addr:housenumber": "18",
+"addr:street": "Սայաթ Նովա փողոց",
+"name": "Luxury Collection Hotel"
+},
+"lat": 40.5437908,
+"lon": 44.9572656
+},
+{
+"type": "node",
+"id": 13784839401,
+"tags": {
+"addr:housenumber": "4",
+"addr:street": "Երևանյան փողոց",
+"name": "Vell Grey Hotel"
+},
+"lat": 40.148574,
+"lon": 45.3021708
+},
+{
+"type": "node",
+"id": 13834699201,
+"tags": {
+"addr:housenumber": "8",
+"addr:street": "Ոսկերիչների փողոց",
+"name": "Red bridge Hotel",
+"website": "https://rby.am/"
+},
+"lat": 40.1721703,
+"lon": 44.4999475
+},
+{
+"type": "node",
+"id": 13920385401,
+"tags": {
+"addr:housenumber": "27/2",
+"addr:street": "Մանանդյան փողոց",
+"name": "METROMIR hotel"
+},
+"lat": 40.1493588,
+"lon": 44.4820175
+},
+{
+"type": "node",
+"id": 13968948401,
+"tags": {
+"addr:housenumber": "10/10",
+"addr:street": "Զարոբյան փողոց",
+"name": "Cascade"
+},
+"lat": 40.1908313,
+"lon": 44.5141945
+},
+{
+"type": "node",
+"id": 13977289330,
+"tags": {
+"addr:city": "Լծեն",
+"addr:housenumber": "Church street 3",
+"name": "LERNATUN by NOV",
+"website": "https://www.nov.am/"
+},
+"lat": 39.4486347,
+"lon": 46.1572638
+},
+{
+"type": "node",
+"id": 13988773301,
+"tags": {
+"addr:housenumber": "25Ա",
+"addr:street": "Nalbandyan street",
+"name": "Hotel Nova"
+},
+"lat": 40.1824993,
+"lon": 44.5194982
+},
+{
+"type": "node",
+"id": 13995362201,
+"tags": {
+"addr:housenumber": "3",
+"addr:street": "Գործարանային փողոց",
+"name": "Oasis Hotel"
+},
+"lat": 39.2007536,
+"lon": 46.428195
+},
+{
+"type": "node",
+"id": 14016965389,
+"tags": {
+"name": "Գրանդ հոթել Գյումրի",
+"name:en": "Grand Hotel Gyumri"
+},
+"lat": 40.7869221,
+"lon": 43.8410319
+},
+{
+"type": "node",
+"id": 14050263601,
+"tags": {
+"addr:housenumber": "7",
+"addr:street": "Արցախի պողոտա",
+"name": "Sphera by Stellar"
+},
+"lat": 40.1520032,
+"lon": 44.5104081
+},
+{
+"type": "node",
+"id": 14100314101,
+"tags": {
+"name": "JINJOTEL"
+},
+"lat": 40.7884679,
+"lon": 43.8439675
+},
+{
+"type": "node",
+"id": 14100641712,
+"tags": {
+"name": "Հերմես",
+"name:en": "Hermes"
+},
+"lat": 40.8116513,
+"lon": 44.4933549
+},
+{
+"type": "node",
+"id": 14102996302,
+"tags": {
+"addr:housenumber": "49",
+"addr:street": "Հանրապետության փողոց",
+"name": "Pallada Hotel"
+},
+"lat": 40.1765785,
+"lon": 44.5153689
+},
+{
+"type": "node",
+"id": 14105955435,
+"tags": {
+"name": "Մետաքսի ճանապարհ",
+"name:en": "Silk Road",
+"website": "https://srhotelarmenia.com/"
+},
+"lat": 40.1914378,
+"lon": 44.4977425
+},
+{
+"type": "node",
+"id": 14142012491,
+"tags": {
+"name": "Friendly"
+},
+"lat": 40.1696547,
+"lon": 44.5165809
+},
+{
+"type": "node",
+"id": 14189344851,
+"tags": {
+"addr:housenumber": "1",
+"addr:street": "Ագաթանգեղոսի փողոց",
+"name": "The Arte Hotel"
+},
+"lat": 40.1716915,
+"lon": 44.5094622
+},
+{
+"type": "node",
+"id": 14298521964,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "237/4",
+"addr:street": "Norki Ayginer",
+"name": "Canyon Hills Hotel",
+"name:en": "Canyon Hills Hotel",
+"website": "https://canyon-hills.hotelsofarmenia.com/en/"
+},
+"lat": 40.1844777,
+"lon": 44.5325198
+},
+{
+"type": "node",
+"id": 14378110283,
+"tags": {
+"name": "Sesil"
+},
+"lat": 40.7855568,
+"lon": 43.8445203
+},
+{
+"type": "node",
+"id": 14385259301,
+"tags": {
+"addr:housenumber": "1",
+"addr:street": "Գրիգոր Չուբարյան փողոց",
+"name": "Old Armenia"
+},
+"lat": 40.1773386,
+"lon": 44.5252748
+},
+{
+"type": "node",
+"id": 14385261301,
+"tags": {
+"addr:housenumber": "34/1",
+"addr:street": "Այգեձորի փողոց",
+"name": "Andor"
+},
+"lat": 40.1916631,
+"lon": 44.5008319
+},
+{
+"type": "node",
+"id": 14395016264,
+"tags": {
+"name": "Apartment 11",
+"name:en": "apartment 11"
+},
+"lat": 40.796798,
+"lon": 43.848072
+},
+{
+"type": "node",
+"id": 14395019534,
+"tags": {
+"name": "TexStyle guest house",
+"name:en": "teksstile guest huse"
+},
+"lat": 40.79757,
+"lon": 43.842972
+},
+{
+"type": "node",
+"id": 14395019535,
+"tags": {
+"name": "Loq House",
+"name:en": "lok huse"
+},
+"lat": 40.789137,
+"lon": 43.855168
+},
+{
+"type": "node",
+"id": 14395019536,
+"tags": {
+"name": "Дом в центре",
+"name:en": "dom v tsentre"
+},
+"lat": 40.790414,
+"lon": 43.866595
+},
+{
+"type": "node",
+"id": 14395020690,
+"tags": {
+"name": "Gisher Guest House",
+"name:en": "gisher guest huse"
+},
+"lat": 40.791397,
+"lon": 43.838332
+},
+{
+"type": "node",
+"id": 14395022456,
+"tags": {
+"name": "Sundukyan Guesthouse",
+"name:en": "sundukyan guesthuse"
+},
+"lat": 40.785985,
+"lon": 43.847327
+},
+{
+"type": "node",
+"id": 14395022457,
+"tags": {
+"name": "S-Nova Guest House",
+"name:en": "s-nova guest huse"
+},
+"lat": 40.788774,
+"lon": 43.846566
+},
+{
+"type": "node",
+"id": 14395030596,
+"tags": {
+"name": "Kapsi Dzor Resort",
+"name:en": "kapsi dzor resort"
+},
+"lat": 40.7923,
+"lon": 43.8432
+},
+{
+"type": "node",
+"id": 14395036911,
+"tags": {
+"name": "Gyumri Hyuratun 14",
+"name:en": "gyumri hyuratun 14"
+},
+"lat": 40.788695,
+"lon": 43.845229
+},
+{
+"type": "node",
+"id": 14395037117,
+"tags": {
+"name": "Парвана гостевой дом",
+"name:en": "parvana gostevoy dom"
+},
+"lat": 40.752887,
+"lon": 43.838321
+},
+{
+"type": "node",
+"id": 14395037118,
+"tags": {
+"name": "HeyTun",
+"name:en": "heitun"
+},
+"lat": 40.788386,
+"lon": 43.838424
+},
+{
+"type": "node",
+"id": 14395039534,
+"tags": {
+"name": "Gyumrvatoon Guesthouse",
+"name:en": "gyumrvatoon guesthuse"
+},
+"lat": 40.789452,
+"lon": 43.847139
+},
+{
+"type": "node",
+"id": 14395043732,
+"tags": {
+"name": "Lighthouse",
+"name:en": "lighthuse"
+},
+"lat": 40.780887,
+"lon": 43.848553
+},
+{
+"type": "node",
+"id": 14395044170,
+"tags": {
+"name": "Хаск",
+"name:en": "khask"
+},
+"lat": 40.791143,
+"lon": 43.840309
+},
+{
+"type": "node",
+"id": 14395044879,
+"tags": {
+"name": "Unoyan",
+"name:en": "unoyan"
+},
+"lat": 40.770248,
+"lon": 43.850833
+},
+{
+"type": "node",
+"id": 14395044914,
+"tags": {
+"name": "Hayasa",
+"name:en": "hayasa"
+},
+"lat": 40.764996,
+"lon": 43.851643
+},
+{
+"type": "node",
+"id": 14395046597,
+"tags": {
+"name": "Loft Hostel",
+"name:en": "loft hostel"
+},
+"lat": 40.792904,
+"lon": 43.846497
+},
+{
+"type": "node",
+"id": 14395056725,
+"tags": {
+"name": "Вананд",
+"name:en": "vanand"
+},
+"lat": 40.792841,
+"lon": 43.850194
+},
+{
+"type": "node",
+"id": 14395065369,
+"tags": {
+"name": "Tatents Toon Guest House",
+"name:en": "tatents toon guest huse"
+},
+"lat": 40.782384,
+"lon": 43.83756
+},
+{
+"type": "node",
+"id": 14395073366,
+"tags": {
+"name": "Нерс",
+"name:en": "ners"
+},
+"lat": 40.797391,
+"lon": 43.847362
+},
+{
+"type": "node",
+"id": 14395073367,
+"tags": {
+"name": "Albus house",
+"name:en": "albus huse"
+},
+"lat": 40.789845,
+"lon": 43.853101
+},
+{
+"type": "node",
+"id": 14395075311,
+"tags": {
+"name": "Hotel",
+"name:en": "hotel"
+},
+"lat": 40.804874,
+"lon": 43.866077
+},
+{
+"type": "node",
+"id": 14395079231,
+"tags": {
+"name": "Gyumresti Guest House",
+"name:en": "gyumresti guest huse"
+},
+"lat": 40.795821,
+"lon": 43.843616
+},
+{
+"type": "way",
+"id": 31621519,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "1",
+"addr:street": "Իտալիայի փողոց",
+"name": "Բեսթ Վեսթեռն Կոնգրես հյուրանոց",
+"name:en": "Best Western Congress Hotel",
+"stars": "4",
+"website": "https://congresshotelyerevan.com/"
+},
+"center": {
+"lat": 40.1753636,
+"lon": 44.5087911
+}
+},
+{
+"type": "way",
+"id": 31661139,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "7",
+"addr:street": "Գրիգոր Լուսավորչի փողոց",
+"name": "Արարատ",
+"name:en": "Ararat",
+"stars": "4",
+"website": "https://ararathotel.am/"
+},
+"center": {
+"lat": 40.1733067,
+"lon": 44.5062447
+}
+},
+{
+"type": "way",
+"id": 117953266,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "64",
+"addr:street": "Բարբյուսի փողոց",
+"name": "Օլիմպիա",
+"name:en": "Olympia",
+"website": "https://www.olympia.am/"
+},
+"center": {
+"lat": 40.1934576,
+"lon": 44.4826649
+}
+},
+{
+"type": "way",
+"id": 123570875,
+"tags": {
+"name": "Գլաձոր հոտել անդ սպա",
+"name:en": "Gladzor hotel and spa"
+},
+"center": {
+"lat": 39.8397574,
+"lon": 45.6755765
+}
+},
+{
+"type": "way",
+"id": 123570878,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "2",
+"addr:street": "Մյասնիկյանի փողոց",
+"name": "Moselle Armenia SPA"
+},
+"center": {
+"lat": 39.8393711,
+"lon": 45.6652915
+}
+},
+{
+"type": "way",
+"id": 123570879,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "16",
+"addr:street": "Շահումյան փողոց",
+"name": "Olympia Sanatorium",
+"name:en": "Olympia Sanatorium"
+},
+"center": {
+"lat": 39.8384377,
+"lon": 45.6682996
+}
+},
+{
+"type": "way",
+"id": 123570880,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "20",
+"addr:street": "Շահումյան փողոց",
+"name": "\"Jermuk Ashkharh\" Health Center"
+},
+"center": {
+"lat": 39.8403051,
+"lon": 45.6723103
+}
+},
+{
+"type": "way",
+"id": 123570881,
+"tags": {
+"name": "Եղնիկ հոտել",
+"name:en": "\"Yegnik spa\" Hotel"
+},
+"center": {
+"lat": 39.8417764,
+"lon": 45.6778786
+}
+},
+{
+"type": "way",
+"id": 123570894,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "18",
+"addr:street": "Շահումյան փողոց",
+"name": "Ararat Spa"
+},
+"center": {
+"lat": 39.8395217,
+"lon": 45.670085
+}
+},
+{
+"type": "way",
+"id": 123570919,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "2",
+"addr:street": "Վարդանյան փողոց",
+"name": "Անուշ",
+"name:en": "Anush"
+},
+"center": {
+"lat": 39.8366661,
+"lon": 45.6661923
+}
+},
+{
+"type": "way",
+"id": 123570928,
+"tags": {
+"name": "Hotel Verona"
+},
+"center": {
+"lat": 39.8411409,
+"lon": 45.6687651
+}
+},
+{
+"type": "way",
+"id": 123570958,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "12/3",
+"addr:street": "Շահումյան փողոց",
+"name": "Ցենտրալ հյուրանոց",
+"name:en": "Central Hotel"
+},
+"center": {
+"lat": 39.8372662,
+"lon": 45.6659212
+}
+},
+{
+"type": "way",
+"id": 151395366,
+"tags": {
+"addr:city": "Սիսիան",
+"addr:housenumber": "29",
+"addr:street": "Սիսական փողոց",
+"name": "Լալաներ",
+"name:en": "Lalaner",
+"website": "http://lalahotel.am"
+},
+"center": {
+"lat": 39.5239783,
+"lon": 46.0234728
+}
+},
+{
+"type": "way",
+"id": 178127739,
+"tags": {
+"addr:housenumber": "85",
+"addr:street": "1st Street",
+"name": "Hotel Odzun",
+"website": "https://www.odzunhotel.com/"
+},
+"center": {
+"lat": 41.0470363,
+"lon": 44.5905666
+}
+},
+{
+"type": "way",
+"id": 188444992,
+"tags": {
+"name": "Ամիրա պալաս",
+"name:en": "Amira Palace",
+"website": "https://amirapalace.am/"
+},
+"center": {
+"lat": 40.2036639,
+"lon": 44.5557345
+}
+},
+{
+"type": "way",
+"id": 190112247,
+"tags": {
+"addr:city": "Վանաձոր",
+"addr:housenumber": "20/1Ա",
+"addr:street": "Տիգրան Մեծի պողոտա",
+"name": "Գուգարք",
+"name:en": "Gugarq"
+},
+"center": {
+"lat": 40.8111093,
+"lon": 44.4841521
+}
+},
+{
+"type": "way",
+"id": 192915334,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "13",
+"addr:street": "Իսահակյան փողոց",
+"name": "Ալիք",
+"name:en": "Aliq"
+},
+"center": {
+"lat": 40.5290734,
+"lon": 44.7279137
+}
+},
+{
+"type": "way",
+"id": 208911964,
+"tags": {
+"name": "Noy"
+},
+"center": {
+"lat": 40.5299108,
+"lon": 44.7284922
+}
+},
+{
+"type": "way",
+"id": 208911966,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "17",
+"addr:street": "Չարենցի փողոց",
+"name": "\"Saya\" Hotel"
+},
+"center": {
+"lat": 40.5314473,
+"lon": 44.7190363
+}
+},
+{
+"type": "way",
+"id": 208911968,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "20",
+"addr:street": "Օրբելի եղբայրների փողոց",
+"name": "\"Kecharis\" Hotel",
+"website": "https://www.kecharis.am"
+},
+"center": {
+"lat": 40.5334391,
+"lon": 44.7206782
+}
+},
+{
+"type": "way",
+"id": 209246019,
+"tags": {
+"name": "Կեչի Հանգստյան տուն",
+"name:en": "Kechi",
+"website": "http://www.kechi.am/"
+},
+"center": {
+"lat": 40.5330862,
+"lon": 44.7176187
+}
+},
+{
+"type": "way",
+"id": 209246022,
+"tags": {
+"name": "Lavanda"
+},
+"center": {
+"lat": 40.5315491,
+"lon": 44.7286832
+}
+},
+{
+"type": "way",
+"id": 212040895,
+"tags": {
+"name": "Պարկ Ռեզորթ Աղվերան",
+"name:en": "Park Resort Aghveran"
+},
+"center": {
+"lat": 40.4896362,
+"lon": 44.600927
+}
+},
+{
+"type": "way",
+"id": 215102119,
+"tags": {
+"name": "Մինա հյուրանոց",
+"name:en": "Mina"
+},
+"center": {
+"lat": 39.5221472,
+"lon": 46.3328167
+}
+},
+{
+"type": "way",
+"id": 216528437,
+"tags": {
+"name": "ԲԱԼԻ ՀՅՈՒՐԱՆՈՑ",
+"name:en": "Hotel Bali"
+},
+"center": {
+"lat": 40.2585976,
+"lon": 44.6004575
+}
+},
+{
+"type": "way",
+"id": 217724411,
+"tags": {
+"addr:city": "Վանաձոր",
+"name": "Արգիշտի հյուրանոց",
+"name:en": "Argishti"
+},
+"center": {
+"lat": 40.8145464,
+"lon": 44.4813783
+}
+},
+{
+"type": "way",
+"id": 218703446,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "7/1",
+"addr:street": "Պապ Թագավորի փողոց",
+"name": "Ռեպուբլիկա",
+"name:en": "Republica",
+"stars": "4",
+"website": "http://www.republicahotel.am/"
+},
+"center": {
+"lat": 40.1793608,
+"lon": 44.5092651
+}
+},
+{
+"type": "way",
+"id": 223099255,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "20/2",
+"addr:street": "Տիգրան Մեծի պողոտա",
+"name": "Ani Central Inn",
+"website": "https://anicentralinnyerevan.com/"
+},
+"center": {
+"lat": 40.1689963,
+"lon": 44.5131054
+}
+},
+{
+"type": "way",
+"id": 254019369,
+"tags": {
+"name": "Փարավոն հյուրանոց և զվարճանքի կենտրոն",
+"name:en": "\"Pharaon\" Hotel and Entertainment centre"
+},
+"center": {
+"lat": 40.2541377,
+"lon": 44.5925967
+}
+},
+{
+"type": "way",
+"id": 281421517,
+"tags": {
+"name": "Ani resort hotel",
+"website": "http://www.aniresort.am"
+},
+"center": {
+"lat": 40.6196424,
+"lon": 44.5556929
+}
+},
+{
+"type": "way",
+"id": 281730943,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "26",
+"addr:street": "Շահումյան փողոց",
+"name": "Անի",
+"name:en": "Ani"
+},
+"center": {
+"lat": 39.8425091,
+"lon": 45.6747412
+}
+},
+{
+"type": "way",
+"id": 290497082,
+"tags": {
+"addr:city": "Գառնի",
+"addr:housenumber": "8",
+"addr:street": "Մարզպետունի փողոց",
+"name": "Գառնի տուն",
+"name:en": "Garni Toon",
+"website": "https://garnitoun.am/"
+},
+"center": {
+"lat": 40.1148249,
+"lon": 44.7304331
+}
+},
+{
+"type": "way",
+"id": 290501728,
+"tags": {
+"addr:city": "Գառնի",
+"addr:housenumber": "31",
+"addr:street": "Գեղարդի Խճուղի",
+"name": "Shez Yvette Garni"
+},
+"center": {
+"lat": 40.1234249,
+"lon": 44.7438384
+}
+},
+{
+"type": "way",
+"id": 290534322,
+"tags": {
+"name": "ԵՐՖԻ"
+},
+"center": {
+"lat": 40.6195167,
+"lon": 45.0285851
+}
+},
+{
+"type": "way",
+"id": 290534484,
+"tags": {
+"name": "Edem"
+},
+"center": {
+"lat": 40.6247595,
+"lon": 45.0096429
+}
+},
+{
+"type": "way",
+"id": 290534522,
+"tags": {
+"name": "Blue Sevan"
+},
+"center": {
+"lat": 40.6209986,
+"lon": 45.016561
+}
+},
+{
+"type": "way",
+"id": 290535478,
+"tags": {
+"name": "Gold Beach"
+},
+"center": {
+"lat": 40.5683955,
+"lon": 45.1475975
+}
+},
+{
+"type": "way",
+"id": 291091277,
+"tags": {
+"name": "Qefelyan Hotel",
+"name:en": "Kefilyan Family Hotel",
+"website": "https://www.qefohotel.com/"
+},
+"center": {
+"lat": 41.0925583,
+"lon": 44.7047204
+}
+},
+{
+"type": "way",
+"id": 291092302,
+"tags": {
+"name": "Karnel"
+},
+"center": {
+"lat": 41.0867819,
+"lon": 44.6675469
+}
+},
+{
+"type": "way",
+"id": 291093014,
+"tags": {
+"addr:city": "Ալավերդի",
+"addr:housenumber": "63",
+"addr:street": "Բաղրամյանի փողոց",
+"name": "Iris",
+"website": "http://iris-bb.com"
+},
+"center": {
+"lat": 41.0855946,
+"lon": 44.6211754
+}
+},
+{
+"type": "way",
+"id": 292240573,
+"tags": {
+"name": "Թուֆենկյան Ավան Ձորագետ Հյուրանոց",
+"name:en": "Tufenkian Avan Dzoraget Hotel"
+},
+"center": {
+"lat": 40.959935,
+"lon": 44.6345043
+}
+},
+{
+"type": "way",
+"id": 292263076,
+"tags": {
+"name": "Lori Resort",
+"website": "http://www.loriresort.am"
+},
+"center": {
+"lat": 40.8682462,
+"lon": 44.6104941
+}
+},
+{
+"type": "way",
+"id": 293300730,
+"tags": {
+"name": "Արևիկ ա"
+},
+"center": {
+"lat": 40.6118845,
+"lon": 45.0428919
+}
+},
+{
+"type": "way",
+"id": 293450225,
+"tags": {
+"addr:city": "Թեղուտ",
+"addr:housenumber": "11",
+"addr:street": "10-րդ փողոց",
+"name": "RestArt"
+},
+"center": {
+"lat": 40.7795297,
+"lon": 44.9267298
+}
+},
+{
+"type": "way",
+"id": 293457809,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "73",
+"addr:street": "Կամոյի փողոց",
+"name": "Koriz Garden"
+},
+"center": {
+"lat": 40.7226813,
+"lon": 44.857614
+}
+},
+{
+"type": "way",
+"id": 293458011,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "48",
+"addr:street": "Մյասնիկյան փողոց",
+"name": "Dilijan Old Center"
+},
+"center": {
+"lat": 40.7392893,
+"lon": 44.8694434
+}
+},
+{
+"type": "way",
+"id": 293458785,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "12/1",
+"addr:street": "Կալինինի 1-ին նրբանցք",
+"name": "Popock"
+},
+"center": {
+"lat": 40.7408302,
+"lon": 44.8574972
+}
+},
+{
+"type": "way",
+"id": 293461477,
+"tags": {
+"addr:housenumber": "80",
+"addr:street": "2-րդ փողոց",
+"name": "Վանատուն",
+"name:en": "Vanatun"
+},
+"center": {
+"lat": 40.8011972,
+"lon": 44.8886646
+}
+},
+{
+"type": "way",
+"id": 321205341,
+"tags": {
+"name": "Berd hotel"
+},
+"center": {
+"lat": 40.879858,
+"lon": 45.3928785
+}
+},
+{
+"type": "way",
+"id": 322332993,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "19",
+"addr:street": "Իսահակյան փողոց",
+"name": "Նաիրի",
+"name:en": "Nairi"
+},
+"center": {
+"lat": 40.5286462,
+"lon": 44.7245754
+}
+},
+{
+"type": "way",
+"id": 336948160,
+"tags": {
+"name": "Արթիկ",
+"name:en": "Artik"
+},
+"center": {
+"lat": 40.6219509,
+"lon": 43.9699242
+}
+},
+{
+"type": "way",
+"id": 344212628,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "7",
+"addr:street": "Երևանյան խճուղի",
+"name": "Yeghevnut",
+"stars": "2.5",
+"website": "https://hotelyeghevnut.com/"
+},
+"center": {
+"lat": 39.5230299,
+"lon": 46.3201244
+}
+},
+{
+"type": "way",
+"id": 356766662,
+"tags": {
+"name": "Լուսի տուր",
+"name:en": "Lusi tour"
+},
+"center": {
+"lat": 39.8801084,
+"lon": 45.4320269
+}
+},
+{
+"type": "way",
+"id": 361775257,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "75/5",
+"addr:street": "Եզնիկ Կողբացու փողոց",
+"name": "Elysium Gallery Hotel",
+"name:en": "Elysium Gallery Hotel",
+"website": "https://elysiumgalleryhotel.com/"
+},
+"center": {
+"lat": 40.1838033,
+"lon": 44.5129527
+}
+},
+{
+"type": "way",
+"id": 362292813,
+"tags": {
+"addr:city": "Ջերմուկ",
+"addr:housenumber": "7/5",
+"addr:street": "Շահումյան փողոց",
+"name": "Գրանդ Ռեզորթ Ջերմուկ",
+"name:en": "Grand Resort Jermuk",
+"website": "https://www.grandresortjermuk.com/"
+},
+"center": {
+"lat": 39.8392264,
+"lon": 45.666392
+}
+},
+{
+"type": "way",
+"id": 363710498,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "9",
+"addr:street": "Սարյանի փողոց",
+"name": "Ռոյալ Պլազա",
+"name:en": "Royal Plaza",
+"stars": "3",
+"website": "https://royalplaza.am/"
+},
+"center": {
+"lat": 40.1864943,
+"lon": 44.5087776
+}
+},
+{
+"type": "way",
+"id": 364734317,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "4",
+"addr:street": "Անկախության փողոց",
+"name": "Zangezur"
+},
+"center": {
+"lat": 39.506718,
+"lon": 46.3427731
+}
+},
+{
+"type": "way",
+"id": 364734330,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "28/1",
+"addr:street": "Գուսան Աշոտի փողոց",
+"name": "Royal"
+},
+"center": {
+"lat": 39.5060162,
+"lon": 46.3419862
+}
+},
+{
+"type": "way",
+"id": 366796797,
+"tags": {
+"name": "Ալեքսանդրապոլ Հյուրանոց",
+"name:en": "Hotel Alexandrapol"
+},
+"center": {
+"lat": 40.7820764,
+"lon": 43.8414942
+}
+},
+{
+"type": "way",
+"id": 372332451,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "39/8",
+"addr:street": "Հրաչյա Աճառյան փողոց",
+"name": "\"Avant-Garde\" Hotel"
+},
+"center": {
+"lat": 40.218858,
+"lon": 44.5607981
+}
+},
+{
+"type": "way",
+"id": 401868369,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "7",
+"addr:street": "Գրիգոր Մագիստրոսի փողոց",
+"name": "Ռոսիյա հյուրանոց",
+"name:en": "Hotel \"Russia\"",
+"stars": "3"
+},
+"center": {
+"lat": 40.5325424,
+"lon": 44.7185194
+}
+},
+{
+"type": "way",
+"id": 401868989,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "6",
+"addr:street": "Չարենցի նրբանցք",
+"name": "Գրողների միության տուն",
+"name:en": "Writers House"
+},
+"center": {
+"lat": 40.5296288,
+"lon": 44.7218197
+}
+},
+{
+"type": "way",
+"id": 401868990,
+"tags": {
+"name": "Բոգարտ",
+"name:en": "Bogart"
+},
+"center": {
+"lat": 40.5307681,
+"lon": 44.7197537
+}
+},
+{
+"type": "way",
+"id": 401868994,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "1",
+"addr:street": "Ծաղկի հրապարակ",
+"name": "Յուպիտեր",
+"name:en": "Jupiter"
+},
+"center": {
+"lat": 40.5308534,
+"lon": 44.7202025
+}
+},
+{
+"type": "way",
+"id": 403402396,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "23/1",
+"addr:street": "Գրիբոյեդով փողոց",
+"name": "Gold Hotel"
+},
+"center": {
+"lat": 40.2135167,
+"lon": 44.5145896
+}
+},
+{
+"type": "way",
+"id": 406388780,
+"tags": {
+"name": "\"Edem\" Hotel"
+},
+"center": {
+"lat": 39.7319577,
+"lon": 45.2036645
+}
+},
+{
+"type": "way",
+"id": 406731199,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "1/11",
+"addr:street": "Նորագավիթ 1-ին փողոց",
+"name": "AM Hotel",
+"name:en": "AM Hotel"
+},
+"center": {
+"lat": 40.1301684,
+"lon": 44.4839044
+}
+},
+{
+"type": "way",
+"id": 413866989,
+"tags": {
+"name": "Երազանք"
+},
+"center": {
+"lat": 40.8325983,
+"lon": 43.8335986
+}
+},
+{
+"type": "way",
+"id": 414093528,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "5/10",
+"addr:street": "Գարեգին Նժդեհի պողոտա",
+"name": "Գյումրի հյուրանոց",
+"name:en": "\"Gyumri\" Hotel",
+"stars": "3"
+},
+"center": {
+"lat": 40.801058,
+"lon": 43.8478846
+}
+},
+{
+"type": "way",
+"id": 419901909,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "56/1",
+"addr:street": "Մոլդովական փողոց",
+"name": "Nork Residence",
+"name:en": "Nork Residence"
+},
+"center": {
+"lat": 40.1958285,
+"lon": 44.5714505
+}
+},
+{
+"type": "way",
+"id": 424816775,
+"tags": {
+"addr:city": "Հաղպատ",
+"name": "Gayane Hotel",
+"website": "http://www.gayanehotel.am/"
+},
+"center": {
+"lat": 41.0917872,
+"lon": 44.7055668
+}
+},
+{
+"type": "way",
+"id": 425788047,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "30",
+"addr:street": "Արցախյան խճուղի",
+"name": "Diana",
+"name:en": "Diana"
+},
+"center": {
+"lat": 39.525456,
+"lon": 46.3281518
+}
+},
+{
+"type": "way",
+"id": 428017289,
+"tags": {
+"addr:city": "Գորիս",
+"addr:housenumber": "100",
+"addr:street": "Մաշտոցի փողոց",
+"name": "Միրհավ հյուրանոց",
+"name:en": "Mirhav"
+},
+"center": {
+"lat": 39.5143513,
+"lon": 46.339275
+}
+},
+{
+"type": "way",
+"id": 462173561,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "31",
+"addr:street": "Վանի 1915 թվականի հերոսամարտի փողոց",
+"name": "Ivy"
+},
+"center": {
+"lat": 40.1799948,
+"lon": 44.5307762
+}
+},
+{
+"type": "way",
+"id": 466041468,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "47/1",
+"addr:street": "Նալբանդյան փողոց",
+"name": "My Hotel Yerevan",
+"name:en": "My Hotel Yerevan"
+},
+"center": {
+"lat": 40.1852308,
+"lon": 44.5246364
+}
+},
+{
+"type": "way",
+"id": 472859563,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "30/1",
+"addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+"name": "Avenue 30"
+},
+"center": {
+"lat": 40.182811,
+"lon": 44.511054
+}
+},
+{
+"type": "way",
+"id": 473366209,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "86",
+"addr:street": "Արամի փողոց",
+"name": "Diamond House",
+"website": "https://diamondhousehotel.am/"
+},
+"center": {
+"lat": 40.1843959,
+"lon": 44.507354
+}
+},
+{
+"type": "way",
+"id": 473949100,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "58",
+"addr:street": "Կարապետ Ուլնեցու փողոց",
+"name": "Պրիմեր",
+"name:en": "Primer"
+},
+"center": {
+"lat": 40.2010435,
+"lon": 44.5319434
+}
+},
+{
+"type": "way",
+"id": 475433309,
+"tags": {
+"addr:city": "Երևան",
+"name": "DoubleTree by Hilton Yerevan City Centre",
+"name:en": "DoubleTree by Hilton Hotel Yerevan City Centre",
+"stars": "4",
+"website": "https://www.hilton.com/en/hotels/evnyedi-doubletree-yerevan-city-centre/"
+},
+"center": {
+"lat": 40.1720659,
+"lon": 44.5083561
+}
+},
+{
+"type": "way",
+"id": 478464735,
+"tags": {
+"name": "Առինջ",
+"name:en": "Aring"
+},
+"center": {
+"lat": 40.2237455,
+"lon": 44.5758333
+}
+},
+{
+"type": "way",
+"id": 489287277,
+"tags": {
+"name": "Լույս Աղբյուր",
+"name:en": "Luys Aghbyur"
+},
+"center": {
+"lat": 40.2087013,
+"lon": 44.531653
+}
+},
+{
+"type": "way",
+"id": 494369928,
+"tags": {
+"addr:street": "H-20",
+"name": "Yerevan State University baza"
+},
+"center": {
+"lat": 40.3705389,
+"lon": 44.2689147
+}
+},
+{
+"type": "way",
+"id": 496273899,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "105",
+"addr:street": "Շահումյան փողոց",
+"name": "Radisson Hotel & Spa",
+"name:en": "Radisson Hotel & Spa"
+},
+"center": {
+"lat": 40.7867371,
+"lon": 43.8428679
+}
+},
+{
+"type": "way",
+"id": 496944215,
+"tags": {
+"name": "Van"
+},
+"center": {
+"lat": 40.5352692,
+"lon": 44.9453965
+}
+},
+{
+"type": "way",
+"id": 498073151,
+"tags": {
+"name": "Շորժայի նկարիչների պանսիոնատ"
+},
+"center": {
+"lat": 40.4634939,
+"lon": 45.2713068
+}
+},
+{
+"type": "way",
+"id": 498264543,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "15/4",
+"addr:street": "Վարդանանց փողոց",
+"name": "«ՄԵՍՍԻԵՐ 53 ԵՐԵՎԱՆ ՀՅՈՒՐԱՆՈՑ»",
+"name:en": "\"Messier 53 Yerevan\" Hotel",
+"stars": "4",
+"website": "https://www.messier53.com/"
+},
+"center": {
+"lat": 40.1750904,
+"lon": 44.5211948
+}
+},
+{
+"type": "way",
+"id": 501351362,
+"tags": {
+"name": "Inturist",
+"name:en": "Intourist"
+},
+"center": {
+"lat": 40.3305027,
+"lon": 44.2652907
+}
+},
+{
+"type": "way",
+"id": 520510070,
+"tags": {
+"addr:city": "Գոշ",
+"addr:housenumber": "73",
+"addr:street": "Մխիթար Գոշի Փողոց",
+"name": "Մխիթար Գոշ",
+"name:en": "Mkhitar Gosh"
+},
+"center": {
+"lat": 40.7295196,
+"lon": 44.9967345
+}
+},
+{
+"type": "way",
+"id": 521664085,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "29",
+"addr:street": "Տանձաղբյուր փողոց",
+"name": "Համալսարան",
+"name:en": "University"
+},
+"center": {
+"lat": 40.5338756,
+"lon": 44.7038156
+}
+},
+{
+"type": "way",
+"id": 521664098,
+"tags": {
+"name": "Teghenis"
+},
+"center": {
+"lat": 40.534092,
+"lon": 44.7026326
+}
+},
+{
+"type": "way",
+"id": 521664115,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "11/26",
+"addr:street": "Վլադիմիր Հարությունյան փողոց",
+"name": "Վիարդո",
+"name:en": "Viardo"
+},
+"center": {
+"lat": 40.5325298,
+"lon": 44.7099452
+}
+},
+{
+"type": "way",
+"id": 521728331,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "7",
+"addr:street": "Չարենցի նրբանցք",
+"name": "Ալպինա",
+"name:en": "Alpina"
+},
+"center": {
+"lat": 40.5296242,
+"lon": 44.7195941
+}
+},
+{
+"type": "way",
+"id": 521734306,
+"tags": {
+"name": "Աշոտ Երկաթ",
+"name:en": "Ashot Erkat"
+},
+"center": {
+"lat": 40.5640011,
+"lon": 45.0092536
+}
+},
+{
+"type": "way",
+"id": 521734331,
+"tags": {
+"name": "Harsnaqar hotel",
+"name:en": "Harsnaqar hotel"
+},
+"center": {
+"lat": 40.5550985,
+"lon": 44.9876692
+}
+},
+{
+"type": "way",
+"id": 532076500,
+"tags": {
+"name": "Galaxy"
+},
+"center": {
+"lat": 40.2225491,
+"lon": 44.5759172
+}
+},
+{
+"type": "way",
+"id": 532546012,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "37",
+"addr:street": "Փավստոս Բուզանդի փողոց",
+"name": "Boulevard",
+"website": "http://boulevardhotel.am"
+},
+"center": {
+"lat": 40.1810142,
+"lon": 44.5100579
+}
+},
+{
+"type": "way",
+"id": 532546021,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "49/1",
+"addr:street": "Փավստոս Բուզանդի փողոց",
+"name": "Ընտանեկան",
+"name:en": "Family"
+},
+"center": {
+"lat": 40.1814102,
+"lon": 44.5093624
+}
+},
+{
+"type": "way",
+"id": 541648315,
+"tags": {
+"name": "Dian Hotel"
+},
+"center": {
+"lat": 39.2004881,
+"lon": 46.4264845
+}
+},
+{
+"type": "way",
+"id": 543322754,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "11",
+"addr:street": "Տանձաղբյուր փողոց",
+"name": "Էլեգանտ",
+"name:en": "Elegant"
+},
+"center": {
+"lat": 40.5346239,
+"lon": 44.7109516
+}
+},
+{
+"type": "way",
+"id": 543322768,
+"tags": {
+"name": "Վիլլաձոր հյուրատուն",
+"name:en": "Villadzor Apart Hotel"
+},
+"center": {
+"lat": 40.5336481,
+"lon": 44.7131886
+}
+},
+{
+"type": "way",
+"id": 545238470,
+"tags": {
+"addr:city": "Goris",
+"addr:housenumber": "24",
+"addr:street": "Tigran Mets",
+"name": "HarMar Hotel"
+},
+"center": {
+"lat": 39.5140157,
+"lon": 46.3365594
+}
+},
+{
+"type": "way",
+"id": 546404781,
+"tags": {
+"name": "Arts Hotel"
+},
+"center": {
+"lat": 40.1611226,
+"lon": 44.297382
+}
+},
+{
+"type": "way",
+"id": 549201288,
+"tags": {
+"addr:city": "Գյումրի",
+"addr:housenumber": "25/2",
+"addr:street": "Հաղթանակի պողոտա",
+"name": "Սպիտակ վարդեր"
+},
+"center": {
+"lat": 40.783435,
+"lon": 43.8454515
+}
+},
+{
+"type": "way",
+"id": 563908416,
+"tags": {
+"addr:housenumber": "10/1",
+"addr:street": "Թբիլիսյան խճուղի",
+"name": "Palazzo"
+},
+"center": {
+"lat": 40.2150257,
+"lon": 44.5316998
+}
+},
+{
+"type": "way",
+"id": 565535498,
+"tags": {
+"addr:city": "Պռոշյան",
+"name": "Caravan"
+},
+"center": {
+"lat": 40.2455403,
+"lon": 44.4268515
+}
+},
+{
+"type": "way",
+"id": 570326017,
+"tags": {
+"name": "Ուսուցիչների հանգստի տուն"
+},
+"center": {
+"lat": 40.5337259,
+"lon": 44.7305276
+}
+},
+{
+"type": "way",
+"id": 614214417,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "10/3",
+"addr:street": "Սեբաստիայի փողոց",
+"name": "Ալեպպո",
+"name:en": "Aleppo"
+},
+"center": {
+"lat": 40.1872154,
+"lon": 44.4613953
+}
+},
+{
+"type": "way",
+"id": 618884517,
+"tags": {
+"addr:city": "Ստեփանավան",
+"addr:housenumber": "1/1",
+"addr:street": "Անտառային փողոց",
+"name": "Լոռի հանգստյան տուն",
+"name:en": "Lori Resort"
+},
+"center": {
+"lat": 40.995871,
+"lon": 44.3839079
+}
+},
+{
+"type": "way",
+"id": 666254678,
+"tags": {
+"addr:housenumber": "8Դ",
+"addr:street": "Բանակի փողոց",
+"name": "Գրին հաուս",
+"name:en": "Green house"
+},
+"center": {
+"lat": 40.8035649,
+"lon": 44.4859623
+}
+},
+{
+"type": "way",
+"id": 676974030,
+"tags": {
+"name": "Utiq"
+},
+"center": {
+"lat": 40.8803578,
+"lon": 45.3929677
+}
+},
+{
+"type": "way",
+"id": 740637305,
+"tags": {
+"name": "Nairi"
+},
+"center": {
+"lat": 40.7931253,
+"lon": 44.5071947
+}
+},
+{
+"type": "way",
+"id": 789950846,
+"tags": {
+"name": "COAF Concept Hotel"
+},
+"center": {
+"lat": 40.9255424,
+"lon": 44.6409541
+}
+},
+{
+"type": "way",
+"id": 804592874,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "44",
+"addr:street": "Տիգրան Մեծի պողոտա 3-րդ նրբանցք",
+"name": "Riverside Guest House"
+},
+"center": {
+"lat": 40.1680542,
+"lon": 44.5115057
+}
+},
+{
+"type": "way",
+"id": 936902071,
+"tags": {
+"name": "ԱՆԳԱՐ ռեստորան"
+},
+"center": {
+"lat": 40.893726,
+"lon": 44.6124676
+}
+},
+{
+"type": "way",
+"id": 1011874383,
+"tags": {
+"name": "The Yard"
+},
+"center": {
+"lat": 40.1871143,
+"lon": 44.5102184
+}
+},
+{
+"type": "way",
+"id": 1024884141,
+"tags": {
+"name": "Պարկ Վիլիջ Ռեզորտ հոտել"
+},
+"center": {
+"lat": 40.5330055,
+"lon": 44.7297679
+}
+},
+{
+"type": "way",
+"id": 1024884145,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "2",
+"addr:street": "Սարալանջի 2-րդ փողոց",
+"name": "Ոսկու Աշխարհ հյուրատուն",
+"name:en": "Hotel World Of Gold"
+},
+"center": {
+"lat": 40.5404487,
+"lon": 44.7223923
+}
+},
+{
+"type": "way",
+"id": 1024884146,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"name": "Էդելվեյս հյուրատուն",
+"name:en": "Guest House Edelweis"
+},
+"center": {
+"lat": 40.539496,
+"lon": 44.7203959
+}
+},
+{
+"type": "way",
+"id": 1024884149,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "12",
+"addr:street": "Վլադիմիր Հարությունյան փողոց",
+"name": "Սպլենդոր",
+"name:en": "Splendor"
+},
+"center": {
+"lat": 40.5336293,
+"lon": 44.7098028
+}
+},
+{
+"type": "way",
+"id": 1072564568,
+"tags": {
+"addr:city": "Ծաղկաձոր",
+"addr:housenumber": "4/22",
+"addr:street": "Տանձաղբյուր փողոց",
+"name": "KareNo",
+"name:en": "KareNo"
+},
+"center": {
+"lat": 40.5357866,
+"lon": 44.7133241
+}
+},
+{
+"type": "way",
+"id": 1091889955,
+"tags": {
+"name": "Mermaid"
+},
+"center": {
+"lat": 40.5595785,
+"lon": 44.9923096
+}
+},
+{
+"type": "way",
+"id": 1117746280,
+"tags": {
+"name": "Shamb Hotel"
+},
+"center": {
+"lat": 39.4663918,
+"lon": 46.1501447
+}
+},
+{
+"type": "way",
+"id": 1138608144,
+"tags": {
+"name": "Աֆինա",
+"name:en": "Afina"
+},
+"center": {
+"lat": 40.2151439,
+"lon": 44.5317413
+}
+},
+{
+"type": "way",
+"id": 1192072234,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "51",
+"addr:street": "Աղյուսագործների փողոց",
+"name": "Maison hotel",
+"name:en": "Maison hotel"
+},
+"center": {
+"lat": 40.1654336,
+"lon": 44.5203439
+}
+},
+{
+"type": "way",
+"id": 1193227574,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "74",
+"addr:street": "Լեոյի փողոց",
+"name": "Old Yerevan",
+"website": "https://old-yerevan-hotel.business.site/"
+},
+"center": {
+"lat": 40.1796822,
+"lon": 44.5016389
+}
+},
+{
+"type": "way",
+"id": 1193622735,
+"tags": {
+"name": "Palermo"
+},
+"center": {
+"lat": 40.8224869,
+"lon": 44.4590836
+}
+},
+{
+"type": "way",
+"id": 1207477921,
+"tags": {
+"name": "Apex Rest House"
+},
+"center": {
+"lat": 40.0941145,
+"lon": 44.4955922
+}
+},
+{
+"type": "way",
+"id": 1244562564,
+"tags": {
+"name": "Goreyans garden",
+"name:en": "Goreyans garden"
+},
+"center": {
+"lat": 40.3443013,
+"lon": 44.3745989
+}
+},
+{
+"type": "way",
+"id": 1244563182,
+"tags": {
+"name": "Van Resort",
+"website": "https://vanresort.com/"
+},
+"center": {
+"lat": 40.7868682,
+"lon": 44.4855979
+}
+},
+{
+"type": "way",
+"id": 1252825891,
+"tags": {
+"addr:city": "Կապան",
+"addr:housenumber": "18/7",
+"addr:street": "Թումանյան փողոց",
+"name": "Three Ways Hotel",
+"name:en": "Three Ways Hotel"
+},
+"center": {
+"lat": 39.2067912,
+"lon": 46.3980028
+}
+},
+{
+"type": "way",
+"id": 1256039802,
+"tags": {
+"addr:city": "Վանաձոր",
+"addr:housenumber": "1",
+"addr:street": "Մաշտոցի փողոց",
+"name": "Կիրովական",
+"name:en": "Kirovakan",
+"website": "https://hotelkirovakan.com/"
+},
+"center": {
+"lat": 40.8047856,
+"lon": 44.5000963
+}
+},
+{
+"type": "way",
+"id": 1289266159,
+"tags": {
+"name": "Radisson Blu",
+"name:en": "Radisson Blu Hotel",
+"website": "https://www.radissonblu.com/en/hotel-yerevan"
+},
+"center": {
+"lat": 40.1970563,
+"lon": 44.5189112
+}
+},
+{
+"type": "way",
+"id": 1356866590,
+"tags": {
+"addr:city": "Երևան",
+"name": "Angel hostel",
+"name:en": "Angel hostel"
+},
+"center": {
+"lat": 40.222883,
+"lon": 44.4830805
+}
+},
+{
+"type": "way",
+"id": 1356877103,
+"tags": {
+"name": "Bard"
+},
+"center": {
+"lat": 40.1696654,
+"lon": 44.273034
+}
+},
+{
+"type": "way",
+"id": 1408617515,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "4",
+"addr:street": "Կամարինի փողոց",
+"name": "Տուն Արմենի",
+"name:en": "Toon Armeni"
+},
+"center": {
+"lat": 40.7426921,
+"lon": 44.8731962
+}
+},
+{
+"type": "way",
+"id": 1409770364,
+"tags": {
+"name": "Concept Hotel by COAF",
+"website": "https://concepthotel.am/"
+},
+"center": {
+"lat": 40.9252597,
+"lon": 44.6411112
+}
+},
+{
+"type": "way",
+"id": 1415885781,
+"tags": {
+"name": "Իջևան",
+"name:en": "Ijevan"
+},
+"center": {
+"lat": 40.8777533,
+"lon": 45.1419434
+}
+},
+{
+"type": "way",
+"id": 1419344892,
+"tags": {
+"name": "Altitude 1900"
+},
+"center": {
+"lat": 40.6055025,
+"lon": 45.0658452
+}
+},
+{
+"type": "way",
+"id": 1420340711,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "50",
+"addr:street": "Հովք փողոց",
+"name": "Էկոկայան Դիլիջան Ռեզորտ Հոթել",
+"name:en": "Ecokayan"
+},
+"center": {
+"lat": 40.7564962,
+"lon": 44.8514185
+}
+},
+{
+"type": "way",
+"id": 1422553589,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "36",
+"addr:street": "Օրջոնիկիձեի 4-րդ նրբանցք",
+"name": "Dilijani Tun"
+},
+"center": {
+"lat": 40.7435275,
+"lon": 44.8810578
+}
+},
+{
+"type": "way",
+"id": 1422902826,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "47",
+"addr:street": "Ուսանողական փողոց",
+"name": "Taniqinn Cottages"
+},
+"center": {
+"lat": 40.7528965,
+"lon": 44.8842858
+}
+},
+{
+"type": "way",
+"id": 1449633780,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "7/2",
+"addr:street": "Մոլդովական փողոց",
+"name": "Motives Inn"
+},
+"center": {
+"lat": 40.7440972,
+"lon": 44.8292458
+}
+},
+{
+"type": "way",
+"id": 1450139727,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "2/1",
+"addr:street": "Սարալանջի 2-րդ նրբանցք",
+"name": "Իքս",
+"name:en": "Hotel X"
+},
+"center": {
+"lat": 40.7470694,
+"lon": 44.8365838
+}
+},
+{
+"type": "way",
+"id": 1450739182,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "1",
+"addr:street": "Սարալանջ 4-ին նրբանցք",
+"name": "Cottage Chalet And Tours"
+},
+"center": {
+"lat": 40.7462616,
+"lon": 44.8370984
+}
+},
+{
+"type": "way",
+"id": 1450770822,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "2",
+"addr:street": "Տիգրան Պետրոսյանի 1-ին նրբանցք",
+"name": "Dili Dream Villa"
+},
+"center": {
+"lat": 40.7435637,
+"lon": 44.8490776
+}
+},
+{
+"type": "way",
+"id": 1451117145,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "3",
+"addr:street": "Աղբյուր Սերոբ փողոց",
+"name": "Alpine Castle"
+},
+"center": {
+"lat": 40.6977576,
+"lon": 44.8454087
+}
+},
+{
+"type": "way",
+"id": 1451410559,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "20",
+"addr:street": "Պարզ լիճ",
+"name": "Dilijan Park Resort & Villas"
+},
+"center": {
+"lat": 40.7598012,
+"lon": 44.9234444
+}
+},
+{
+"type": "way",
+"id": 1453352254,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "29/1",
+"addr:street": "Կամարինի փողոց",
+"name": "Tom's Houses"
+},
+"center": {
+"lat": 40.7417028,
+"lon": 44.8758502
+}
+},
+{
+"type": "way",
+"id": 1460124248,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "121",
+"addr:street": "Կամոյի փողոց",
+"name": "Հաղարծին",
+"name:en": "Haghartsin"
+},
+"center": {
+"lat": 40.6964849,
+"lon": 44.8527298
+}
+},
+{
+"type": "way",
+"id": 1472468721,
+"tags": {
+"name": "Laguna",
+"website": "https://laguna.am/"
+},
+"center": {
+"lat": 40.7923986,
+"lon": 44.5123063
+}
+},
+{
+"type": "way",
+"id": 1473376036,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:street": "Պարզ լիճ",
+"name": "Vak Resort"
+},
+"center": {
+"lat": 40.7608121,
+"lon": 44.9341212
+}
+},
+{
+"type": "way",
+"id": 1489576185,
+"tags": {
+"name": "DiliJazz"
+},
+"center": {
+"lat": 40.7780985,
+"lon": 44.9263962
+}
+},
+{
+"type": "way",
+"id": 1515001064,
+"tags": {
+"addr:city": "Երևան",
+"addr:housenumber": "77/1",
+"addr:street": "Հրազդանի կիրճ փողոց",
+"name": "Naberezhni"
+},
+"center": {
+"lat": 40.1895576,
+"lon": 44.4916458
+}
+},
+{
+"type": "way",
+"id": 1524954986,
+"tags": {
+"addr:city": "Վանաձոր",
+"addr:housenumber": "32/2",
+"addr:street": "Սասունցիների փողոց",
+"name": "Sky Nest"
+},
+"center": {
+"lat": 40.7826333,
+"lon": 44.522841
+}
+},
+{
+"type": "way",
+"id": 1529279285,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "158",
+"addr:street": "Վասիլևի փողոց",
+"name": "La Foresta"
+},
+"center": {
+"lat": 40.699466,
+"lon": 44.8479189
+}
+},
+{
+"type": "way",
+"id": 1529413186,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "126",
+"addr:street": "Կամոյի փողոց",
+"name": "Քոզի Հաուս",
+"name:en": "Cozy House"
+},
+"center": {
+"lat": 40.7115069,
+"lon": 44.8507055
+}
+},
+{
+"type": "way",
+"id": 1529413191,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "156",
+"addr:street": "Կամոյի փողոց",
+"name": "Best Western Paradise Hotel Dilijan"
+},
+"center": {
+"lat": 40.6980768,
+"lon": 44.8503109
+}
+},
+{
+"type": "way",
+"id": 1529683033,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "116/3",
+"addr:street": "Վասիլևի փողոց",
+"name": "Aleksberg Club"
+},
+"center": {
+"lat": 40.7014225,
+"lon": 44.8498677
+}
+},
+{
+"type": "way",
+"id": 1529689219,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "69",
+"addr:street": "Սայաթ-Նովայի փողոց",
+"name": "Diligence"
+},
+"center": {
+"lat": 40.7527848,
+"lon": 44.8787271
+}
+},
+{
+"type": "way",
+"id": 1531233379,
+"tags": {
+"addr:city": "Սևան",
+"addr:housenumber": "7",
+"addr:street": "Ձկնորսների փողոց",
+"name": "Գրողների հանգստյան տուն",
+"name:en": "Writres Rest House"
+},
+"center": {
+"lat": 40.5627635,
+"lon": 45.0123985
+}
+},
+{
+"type": "way",
+"id": 1531503921,
+"tags": {
+"name": "Kambuz"
+},
+"center": {
+"lat": 40.5633806,
+"lon": 45.0078826
+}
+},
+{
+"type": "way",
+"id": 1531503925,
+"tags": {
+"name": "Sevan 3"
+},
+"center": {
+"lat": 40.5640942,
+"lon": 45.0009493
+}
+},
+{
+"type": "way",
+"id": 1531503990,
+"tags": {
+"name": "Հակոբի մոտ",
+"name:en": "Hakobi Mot"
+},
+"center": {
+"lat": 40.5672653,
+"lon": 45.001479
+}
+},
+{
+"type": "way",
+"id": 1532969268,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "50",
+"addr:street": "Սայաթ-Նովայի փողոց",
+"name": "ԳրինՎուդ",
+"name:en": "GreenWood"
+},
+"center": {
+"lat": 40.7512623,
+"lon": 44.8780798
+}
+},
+{
+"type": "way",
+"id": 1532969270,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "63",
+"addr:street": "Սայաթ-Նովայի փողոց",
+"name": "Chalet Dilijan"
+},
+"center": {
+"lat": 40.7496545,
+"lon": 44.8757012
+}
+},
+{
+"type": "way",
+"id": 1533064747,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "38/2",
+"addr:street": "Թբիլիսյան խճուղի",
+"name": "Haleb",
+"name:en": "Haleb"
+},
+"center": {
+"lat": 40.7623157,
+"lon": 44.9148224
+}
+},
+{
+"type": "way",
+"id": 1533331225,
+"tags": {
+"name": "Տաք աղբյուր",
+"name:en": "Taq aghbyur"
+},
+"center": {
+"lat": 40.7764294,
+"lon": 45.0250899
+}
+},
+{
+"type": "way",
+"id": 1533331227,
+"tags": {
+"name": "Խաչմերուկ",
+"name:en": "Khachmeruk"
+},
+"center": {
+"lat": 40.7666511,
+"lon": 45.0184775
+}
+},
+{
+"type": "way",
+"id": 1533331228,
+"tags": {
+"name": "Sonat"
+},
+"center": {
+"lat": 40.7659568,
+"lon": 45.0200198
+}
+},
+{
+"type": "way",
+"id": 1536383345,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "42/2",
+"addr:street": "Շարամբերյան փողոց",
+"name": "Royal Rest"
+},
+"center": {
+"lat": 40.7402962,
+"lon": 44.8687168
+}
+},
+{
+"type": "way",
+"id": 1536782486,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "9",
+"addr:street": "Սարալանջի 3-ին նրբանցք",
+"name": "Dilijan Bellevue"
+},
+"center": {
+"lat": 40.7471439,
+"lon": 44.8380039
+}
+},
+{
+"type": "way",
+"id": 1536782489,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "104/1",
+"addr:street": "Օրջոնիկիդզեի փողոց",
+"name": "Dilijan Inn"
+},
+"center": {
+"lat": 40.7466792,
+"lon": 44.8872712
+}
+},
+{
+"type": "way",
+"id": 1537667633,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "17/1",
+"addr:street": "Աբովյան փողոց",
+"name": "Valley Park"
+},
+"center": {
+"lat": 40.7461651,
+"lon": 44.8196133
+}
+},
+{
+"type": "way",
+"id": 1537679144,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "5",
+"addr:street": "Աբովյան փողոց",
+"name": "Cron Hotels Armenia"
+},
+"center": {
+"lat": 40.7455296,
+"lon": 44.8219617
+}
+},
+{
+"type": "way",
+"id": 1537747650,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "250",
+"addr:street": "Միխայիլ Կալինինի փողոց",
+"name": "Միմինո",
+"name:en": "Mimino"
+},
+"center": {
+"lat": 40.7416285,
+"lon": 44.8376035
+}
+},
+{
+"type": "way",
+"id": 1537783057,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "33",
+"addr:street": "Կամոյի փողոց",
+"name": "Ariana Family"
+},
+"center": {
+"lat": 40.7240725,
+"lon": 44.8640297
+}
+},
+{
+"type": "way",
+"id": 1538458838,
+"tags": {
+"name": "Lost in Clouds"
+},
+"center": {
+"lat": 40.9141114,
+"lon": 45.0986032
+}
+},
+{
+"type": "way",
+"id": 1544737956,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "13",
+"addr:street": "Մաքսիմ Գորկու փողոց",
+"name": "Lake Side"
+},
+"center": {
+"lat": 40.7379986,
+"lon": 44.8634577
+}
+},
+{
+"type": "way",
+"id": 1546811802,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "16",
+"addr:street": "Պարզ լիճ",
+"name": "Տավուշ",
+"name:en": "Tavush"
+},
+"center": {
+"lat": 40.7653121,
+"lon": 44.9214422
+}
+},
+{
+"type": "way",
+"id": 1548352748,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "12/2",
+"addr:street": "Միխայիլ Կալինինի փողոց",
+"name": "Royal Forest"
+},
+"center": {
+"lat": 40.7410373,
+"lon": 44.8596759
+}
+},
+{
+"type": "way",
+"id": 1550103090,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "29/4",
+"addr:street": "Մաքսիմ Գորկու փողոց",
+"name": "Armenita"
+},
+"center": {
+"lat": 40.744904,
+"lon": 44.860573
+}
+},
+{
+"type": "way",
+"id": 1550132908,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "1",
+"addr:street": "Առնո Բաբաջանյան փողոց",
+"name": "Kompozitor Hotel"
+},
+"center": {
+"lat": 40.6910228,
+"lon": 44.8417953
+}
+},
+{
+"type": "way",
+"id": 1551625591,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "131",
+"addr:street": "Սայաթ-Նովայի փողոց",
+"name": "Sayat-Nova"
+},
+"center": {
+"lat": 40.7564804,
+"lon": 44.8933739
+}
+},
+{
+"type": "way",
+"id": 1551667947,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "1",
+"addr:street": "Անդրանիկի 3-րդ նրբանցք",
+"name": "Hover",
+"name:en": "Hover"
+},
+"center": {
+"lat": 40.7438993,
+"lon": 44.852858
+}
+},
+{
+"type": "way",
+"id": 1556656540,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:street": "Կամոյի փողոց",
+"name": "Հաղարծին",
+"name:en": "Hagartsin"
+},
+"center": {
+"lat": 40.6951173,
+"lon": 44.8529809
+}
+},
+{
+"type": "way",
+"id": 1560516553,
+"tags": {
+"name": "Lakeside Glamping"
+},
+"center": {
+"lat": 40.6301696,
+"lon": 44.9665766
+}
+},
+{
+"type": "way",
+"id": 1567470312,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "59",
+"addr:street": "Թբիլիսյան խճուղի",
+"name": "Nirvana"
+},
+"center": {
+"lat": 40.7560682,
+"lon": 44.8816781
+}
+},
+{
+"type": "way",
+"id": 1567471380,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "2/1",
+"addr:street": "Անդրանիկի 2-րդ նրբանցք",
+"name": "Arevatun"
+},
+"center": {
+"lat": 40.7423959,
+"lon": 44.8530057
+}
+},
+{
+"type": "way",
+"id": 1568976180,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "63",
+"addr:street": "Հովսեփյան փողոց",
+"name": "Casanova Inn"
+},
+"center": {
+"lat": 40.7526486,
+"lon": 44.8966069
+}
+},
+{
+"type": "way",
+"id": 1568976195,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "37",
+"addr:street": "26 Կոմիսարների փողոց",
+"name": "Dom Adoni's"
+},
+"center": {
+"lat": 40.743786,
+"lon": 44.8713267
+}
+},
+{
+"type": "way",
+"id": 1569075384,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "4",
+"addr:street": "Զորավար Անդրանիկի փողոց",
+"name": "Escapes"
+},
+"center": {
+"lat": 40.7428466,
+"lon": 44.8537018
+}
+},
+{
+"type": "way",
+"id": 1569075385,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "1",
+"addr:street": "Զորավար Անդրանիկի փողոց",
+"name": "Aurelia"
+},
+"center": {
+"lat": 40.7432405,
+"lon": 44.853308
+}
+},
+{
+"type": "way",
+"id": 1580305338,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "106/1",
+"addr:street": "Կամոյի փողոց",
+"name": "Գետիկ",
+"name:en": "Getik"
+},
+"center": {
+"lat": 40.7123112,
+"lon": 44.8513534
+}
+},
+{
+"type": "way",
+"id": 1580615355,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "21",
+"addr:street": "Կալինինի 4-րդ նրբանցք",
+"name": "Mountain Symphony"
+},
+"center": {
+"lat": 40.743846,
+"lon": 44.8358305
+}
+},
+{
+"type": "way",
+"id": 1582143897,
+"tags": {
+"addr:housenumber": "3.7 km",
+"addr:street": "Ծովագյուղ-Վարդենիս մայրուղի",
+"name": "Sevan Up Inn"
+},
+"center": {
+"lat": 40.6320421,
+"lon": 44.987078
+}
+},
+{
+"type": "way",
+"id": 1583110702,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "185",
+"addr:street": "Կամոյի փողոց",
+"name": "Ani Forest Hills"
+},
+"center": {
+"lat": 40.7136716,
+"lon": 44.8538108
+}
+},
+{
+"type": "way",
+"id": 1583275560,
+"tags": {
+"addr:city": "Դիլիջան",
+"addr:housenumber": "137",
+"addr:street": "Կամոյի փողոց",
+"name": "Hayq"
+},
+"center": {
+"lat": 40.7173253,
+"lon": 44.8542245
+}
+}
+]

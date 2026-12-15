@@ -1,0 +1,125 @@
+{
+  "_about": "Large event venues. Coordinates: OpenStreetMap (osm field, © OpenStreetMap contributors, ODbL). Capacity: Wikidata property P1083 or the OSM capacity tag (capacitySource field); null when no source gives one. Checked 2026-11-11.",
+  "venues": [
+    {
+      "name": "Karen Demirchyan Sports and Concert Complex",
+      "aliases": ["karen demirchyan", "demirchyan complex", "sport-concert complex", "sports and concert complex", "комплекс демирчяна", "спортивно-концертный комплекс", "скк", "դեմիրճյանի անվան", "մարզահամերգային համալիր"],
+      "city": "Yerevan",
+      "latitude": 40.1881503,
+      "longitude": 44.4833297,
+      "capacity": 8008,
+      "osm": "https://www.openstreetmap.org/way/33169374",
+      "capacitySource": "https://www.wikidata.org/wiki/Q1124949"
+    },
+    {
+      "name": "Aram Khachaturian Concert Hall",
+      "aliases": ["khachaturian concert hall", "khachaturian hall", "концертный зал хачатуряна", "зал хачатуряна", "խաչատրյանի անվան համերգասրահ", "խաչատրյան համերգասրահ"],
+      "city": "Yerevan",
+      "latitude": 40.1862685,
+      "longitude": 44.5151091,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/relation/19203228",
+      "capacitySource": null
+    },
+    {
+      "name": "Armenian National Opera and Ballet Theatre",
+      "aliases": ["opera and ballet theatre", "opera theatre", "yerevan opera", "оперный театр", "театр оперы и балета", "опера", "օպերայի և բալետի", "օպերա"],
+      "city": "Yerevan",
+      "latitude": 40.1857493,
+      "longitude": 44.5150633,
+      "capacity": 2600,
+      "osm": "https://www.openstreetmap.org/relation/19203229",
+      "capacitySource": "https://www.wikidata.org/wiki/Q2373326"
+    },
+    {
+      "name": "Vazgen Sargsyan Republican Stadium",
+      "aliases": ["republican stadium", "vazgen sargsyan stadium", "республиканский стадион", "стадион вазгена саргсяна", "հանրապետական մարզադաշտ", "վազգեն սարգսյանի անվան"],
+      "city": "Yerevan",
+      "latitude": 40.1720153,
+      "longitude": 44.5255451,
+      "capacity": 14403,
+      "osm": "https://www.openstreetmap.org/way/31620404",
+      "capacitySource": "https://www.wikidata.org/wiki/Q1459459"
+    },
+    {
+      "name": "Hrazdan Stadium",
+      "aliases": ["hrazdan stadium", "razdan stadium", "стадион раздан", "стадион hrazdan", "հրազդան մարզադաշտ"],
+      "city": "Yerevan",
+      "latitude": 40.1803671,
+      "longitude": 44.4946703,
+      "capacity": 54208,
+      "osm": "https://www.openstreetmap.org/way/31662997",
+      "capacitySource": "https://www.wikidata.org/wiki/Q683493"
+    },
+    {
+      "name": "Republic Square",
+      "aliases": ["republic square", "площадь республики", "հանրապետության հրապարակ"],
+      "city": "Yerevan",
+      "latitude": 40.1780258,
+      "longitude": 44.5128770,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/node/9740281135",
+      "capacitySource": null
+    },
+    {
+      "name": "Freedom Square",
+      "aliases": ["freedom square", "liberty square", "площадь свободы", "ազատության հրապարակ"],
+      "city": "Yerevan",
+      "latitude": 40.1853614,
+      "longitude": 44.5150485,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/relation/15968635",
+      "capacitySource": null
+    },
+    {
+      "name": "Cascade",
+      "aliases": ["cascade", "cafesjian center", "каскад", "կասկադ"],
+      "city": "Yerevan",
+      "latitude": 40.1902575,
+      "longitude": 44.5151557,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/node/4945335823",
+      "capacitySource": null
+    },
+    {
+      "name": "Swan Lake",
+      "aliases": ["swan lake", "лебединое озеро", "կարապի լիճ"],
+      "city": "Yerevan",
+      "latitude": 40.1845181,
+      "longitude": 44.5157856,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/relation/1267678",
+      "capacitySource": null
+    },
+    {
+      "name": "Garni Temple",
+      "aliases": ["garni temple", "храм гарни", "гарнийский храм", "գառնիի տաճար", "գառնու տաճար"],
+      "city": "Garni",
+      "latitude": 40.1123415,
+      "longitude": 44.7302188,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/way/108255791",
+      "capacitySource": null
+    },
+    {
+      "name": "Vardanants Square",
+      "aliases": ["vardanants square", "vartanants square", "площадь вардананц", "վարդանանց հրապարակ"],
+      "city": "Gyumri",
+      "latitude": 40.7852446,
+      "longitude": 43.8415769,
+      "capacity": null,
+      "osm": "https://www.openstreetmap.org/way/243044636",
+      "capacitySource": null
+    },
+    {
+      "name": "Gyumri City Stadium",
+      "aliases": ["gyumri city stadium", "городской стадион гюмри", "գյումրիի քաղաքային մարզադաշտ"],
+      "city": "Gyumri",
+      "latitude": 40.7858108,
+      "longitude": 43.8335214,
+      "capacity": 2761,
+      "osm": "https://www.openstreetmap.org/way/128890469",
+      "capacitySource": "https://www.wikidata.org/wiki/Q3499859"
+    }
+  ]
+}

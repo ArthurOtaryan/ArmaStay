@@ -1,0 +1,627 @@
+.payment-page {
+    --hb-field-h: 52px;
+
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--hb-header-h, 72px));
+    min-height: calc(100dvh - var(--hb-header-h, 72px));
+    padding: 48px 24px 80px;
+    background: transparent;
+    color: var(--hb-ink);
+    font-family:  var(--hb-body);
+}
+
+.payment-page *,
+.payment-page *::before,
+.payment-page *::after {
+    box-sizing: border-box;
+}
+
+.payment-container {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--hb-surface);
+    border: none;
+    border-radius: var(--hb-radius);
+    box-shadow: var(--hb-shadow);
+}
+
+.payment-header {
+    text-align: left;
+    margin: 0 0 28px;
+}
+
+.payment-container h2 {
+    color: var(--hb-ink);
+    font-size: 34px;
+    margin: 0 0 8px;
+    text-align: left;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.payment-lead {
+    margin: 0;
+    max-width: 360px;
+    text-align: left;
+    color: var(--hb-muted);
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.payment-container .booking-summary {
+    margin: 0 0 28px;
+    padding: 20px;
+    background: var(--hb-paper);
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+}
+
+.payment-container .booking-summary h3 {
+    margin: 0 0 16px;
+    color: var(--hb-ink);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.payment-container .summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payment-container .summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: var(--hb-muted);
+    font-size: 14px;
+}
+
+.payment-container .summary-item span:last-child {
+    color: var(--hb-ink);
+    text-align: right;
+}
+
+.payment-container .summary-item.total {
+    padding-top: 12px;
+    border-top: 1px solid var(--hb-line);
+    font-weight: 600;
+    color: var(--hb-ink);
+}
+
+.payment-container .summary-item.total span {
+    color: var(--hb-ink);
+    font-size: 16px;
+}
+
+.payment-container .summary-item.discount span:last-child {
+    color: var(--hb-accent);
+    font-weight: 600;
+}
+
+.payment-container .discount-note {
+    margin: 0;
+    padding: 12px 14px;
+    background: var(--hb-accent-soft);
+    border-radius: var(--hb-radius-xs);
+    color: var(--hb-ink);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.payment-container .form-group {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.payment-container .form-group label {
+    position: static;
+    display: block;
+    left: auto;
+    top: auto;
+    transform: none;
+    pointer-events: auto;
+    background: none;
+    padding: 0;
+    margin: 0;
+    font-weight: 500;
+    color: var(--hb-ink);
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.payment-container .form-group input:focus + label,
+.payment-container .form-group input:not(:placeholder-shown) + label,
+.payment-container .form-group input:focus ~ label,
+.payment-container .form-group input:not(:placeholder-shown) ~ label {
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
+    background: none;
+    color: var(--hb-ink);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.payment-container .form-group input {
+    width: 100%;
+    height: var(--hb-field-h);
+    padding: 0 16px;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--hb-ink);
+    background-color: var(--hb-surface);
+    box-shadow: none;
+    transform: none;
+    transition: border-color var(--hb-dur-fast) var(--hb-ease), box-shadow var(--hb-dur-fast) var(--hb-ease);
+}
+
+.payment-container .form-group input::placeholder {
+    color: var(--hb-faint);
+    opacity: 1;
+}
+
+.payment-container .form-group input:focus {
+    outline: none;
+    border-color: var(--hb-accent);
+    box-shadow: 0 0 0 3px var(--hb-accent-soft);
+    background-color: var(--hb-surface);
+    transform: none;
+}
+
+.payment-container .button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.pay-button,
+.cancel-button {
+    width: 100%;
+    height: var(--hb-field-h);
+    padding: 0 16px;
+    border-radius: var(--hb-radius);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    letter-spacing: 0;
+    text-transform: none;
+    transform: none;
+    box-shadow: none;
+    transition: background var(--hb-dur-fast) var(--hb-ease), color var(--hb-dur-fast) var(--hb-ease), border-color var(--hb-dur-fast) var(--hb-ease);
+}
+
+.pay-button {
+    background-color: var(--hb-accent);
+    color: var(--hb-on-accent);
+    border: none;
+}
+
+.cancel-button {
+    background: var(--hb-surface);
+    color: var(--hb-ink);
+    border: 1px solid var(--hb-line);
+}
+
+.cancel-button:hover {
+    background: var(--hb-paper);
+    color: var(--hb-ink);
+    transform: none;
+    box-shadow: none;
+}
+
+.pay-button:hover:not(:disabled) {
+    background-color: var(--hb-accent-hover);
+    transform: none;
+    box-shadow: none;
+}
+
+.pay-button:disabled {
+    background-color: var(--hb-line);
+    color: var(--hb-muted);
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.payment-container .error-message {
+    color: var(--hb-danger);
+    padding: 12px 16px;
+    background-color: var(--hb-danger-soft);
+    border-radius: var(--hb-radius);
+    margin: 0;
+    border: 1px solid var(--hb-danger-line);
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.StripeElement {
+    min-height: var(--hb-field-h);
+    padding: 16px;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius);
+    background-color: var(--hb-surface);
+    transition: border-color var(--hb-dur-fast) var(--hb-ease), box-shadow var(--hb-dur-fast) var(--hb-ease);
+}
+
+.StripeElement--focus {
+    border-color: var(--hb-accent);
+    box-shadow: 0 0 0 3px var(--hb-accent-soft);
+    background-color: var(--hb-surface);
+}
+
+.StripeElement--invalid {
+    border-color: var(--hb-danger);
+}
+
+.processing {
+    opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+    .payment-page {
+        padding: 32px 16px calc(64px + var(--hb-safe-bottom, 0px));
+    }
+
+    .payment-container {
+        padding: 24px;
+    }
+
+    .payment-container h2 {
+        font-size: 24px;
+    }
+}
+
+/* ================================================================ redesign: steps */
+
+.checkout-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    max-width: 520px;
+    margin: 0 auto 36px;
+    padding: 0;
+    list-style: none;
+}
+
+.checkout-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-sm);
+    font-weight: 600;
+}
+
+.checkout-step:not(:last-child)::after {
+    content: '';
+    flex: 1;
+    height: 2px;
+    margin: 0 12px;
+    border-radius: 2px;
+    background: var(--hb-line);
+}
+
+.checkout-step.is-done:not(:last-child)::after {
+    background: var(--hb-accent);
+}
+
+.checkout-step-dot {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 2px solid var(--hb-line-strong);
+    border-radius: 50%;
+    background: var(--hb-surface-raised);
+    font-size: var(--hb-text-xs);
+}
+
+.checkout-step.is-current {
+    color: var(--hb-ink);
+}
+
+.checkout-step.is-current .checkout-step-dot {
+    border-color: var(--hb-accent);
+    color: var(--hb-accent);
+    box-shadow: 0 0 0 4px var(--hb-accent-soft);
+}
+
+.checkout-step.is-done {
+    color: var(--hb-ink);
+}
+
+.checkout-step.is-done .checkout-step-dot {
+    border-color: var(--hb-accent);
+    background: var(--hb-accent);
+    color: var(--hb-on-accent);
+}
+
+/* ================================================================ redesign: two columns */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    align-items: start;
+    gap: 32px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.checkout-layout .payment-container {
+    max-width: none;
+    margin: 0;
+    border: 1px solid var(--hb-line);
+}
+
+.payment-container .form-group label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-brands {
+    display: inline-flex;
+    gap: 6px;
+    color: var(--hb-faint);
+    font-size: 22px;
+}
+
+.card-field .StripeElement {
+    padding: 17px 16px;
+    background: var(--hb-surface-raised);
+}
+
+.test-card-hint {
+    margin: 8px 0 0;
+    padding: 8px 12px;
+    border: 1px dashed var(--hb-warning-line);
+    border-radius: var(--hb-radius-sm);
+    background: var(--hb-warning-soft);
+    color: var(--hb-ink-soft);
+    font-size: var(--hb-text-xs);
+}
+
+.payment-container .pay-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 56px;
+    border-radius: var(--hb-radius-pill);
+    font-size: var(--hb-text-md);
+    box-shadow: 0 10px 24px var(--hb-accent-ring);
+}
+
+.payment-container .pay-button:disabled {
+    box-shadow: none;
+}
+
+.payment-container .cancel-button {
+    border: 0;
+    background: transparent;
+    color: var(--hb-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.payment-container .cancel-button:hover {
+    background: transparent;
+    color: var(--hb-ink);
+}
+
+.pay-spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: pay-spin 0.8s linear infinite;
+}
+
+@keyframes pay-spin {
+    to { transform: rotate(360deg); }
+}
+
+.payment-trust {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0 0;
+    padding: 16px 0 0;
+    border-top: 1px solid var(--hb-line);
+    list-style: none;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-xs);
+}
+
+.payment-trust li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.payment-trust i {
+    margin-top: 2px;
+    color: var(--hb-success);
+}
+
+/* ================================================================ redesign: order card */
+
+.checkout-summary {
+    position: sticky;
+    top: calc(var(--hb-header-h, 72px) + 24px);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+    border: 1px solid var(--hb-line);
+    border-radius: var(--hb-radius-lg);
+    background: var(--hb-surface-raised);
+    box-shadow: var(--hb-shadow);
+}
+
+.checkout-room {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.checkout-room img {
+    flex: none;
+    width: 96px;
+    height: 80px;
+    border-radius: var(--hb-radius);
+    object-fit: cover;
+}
+
+.checkout-kicker {
+    color: var(--hb-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.checkout-room h3 {
+    margin: 2px 0 0;
+    font-family: var(--hb-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.checkout-place {
+    margin: 4px 0 0;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-xs);
+}
+
+.checkout-dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid var(--hb-line-strong);
+    border-radius: var(--hb-radius);
+}
+
+.checkout-dates > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 14px;
+}
+
+.checkout-dates > div + div {
+    border-left: 1px solid var(--hb-line-strong);
+}
+
+.checkout-dates span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--hb-muted);
+}
+
+.checkout-dates strong {
+    font-weight: 600;
+}
+
+.checkout-summary .summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkout-summary .summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: var(--hb-text-sm);
+    color: var(--hb-ink-soft);
+}
+
+.checkout-summary .summary-item.discount span:last-child {
+    color: var(--hb-success);
+    font-weight: 600;
+}
+
+.checkout-summary .summary-item.total {
+    margin-top: 4px;
+    padding-top: 14px;
+    border-top: 1px solid var(--hb-line);
+    color: var(--hb-ink);
+    font-size: var(--hb-text-lg);
+    font-weight: 700;
+}
+
+.checkout-summary .discount-note {
+    margin: 0;
+    color: var(--hb-muted);
+    font-size: var(--hb-text-xs);
+}
+
+@media (max-width: 900px) {
+    .checkout-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* On a phone the order comes first: the guest sees what they pay for before the card form. */
+    .checkout-summary {
+        position: static;
+        order: -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .checkout-steps { margin-bottom: 24px; }
+    .checkout-step { font-size: var(--hb-text-xs); gap: 6px; }
+    .checkout-step:not(:last-child)::after { margin: 0 6px; }
+    .checkout-step-dot { width: 28px; height: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pay-spinner { animation-duration: 2s; }
+}
+
+/* The order card now lives beside the form (checkout-layout), so the old two-column grid inside the form card is off. */
+html body .checkout-layout .payment-container {
+    display: block;
+    max-width: none;
+    padding: 40px;
+}
+
+html body .checkout-layout .payment-container .button-group {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    html body .checkout-layout .payment-container { padding: 24px; }
+}

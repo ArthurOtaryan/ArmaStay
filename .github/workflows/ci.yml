@@ -1,0 +1,69 @@
+# Runs on every push and pull request once this folder ("Hotel Booking") is the root of a GitHub repository.
+# Backend: unit tests + MySQL integration tests (*DbTest) + JaCoCo coverage report.
+# Frontend: Jest tests + a production build that fails on ESLint warnings.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: ci-root
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-root"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=20
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      # Throwaway database; MySqlDbTestBase drops and recreates it.
+      IT_DB_URL: jdbc:mysql://127.0.0.1:3306/hotel_booking_it
+      IT_DB_USERNAME: root
+      IT_DB_PASSWORD: ci-root
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Tests (unit + MySQL) with coverage
+        run: |
+          chmod +x mvnw
+          ./mvnw -B test
+      - name: Coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jacoco-report
+          path: backend/target/site/jacoco
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - name: Tests with coverage
+        run: npm run test:coverage
+      - name: Production build (ESLint warnings fail the build)
+        env:
+          CI: 'true'
+        run: npm run build

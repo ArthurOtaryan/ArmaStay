@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Проверка объявления</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background-color: #c4622d; color: white; padding: 20px; text-align: center; border-radius: 5px; }
+        .content { padding: 20px; background-color: #f9f9f9; border-radius: 5px; margin-top: 20px; }
+        .flags { margin-top: 15px; padding: 15px; background-color: white; border-radius: 5px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Гости пишут иначе, чем в описании</h1>
+    </div>
+    <div class="content">
+        <p>Здравствуйте, <span th:text="${owner.firstName}">Host</span>!</p>
+        <p>В отзывах на объект <strong th:text="${room.hotelName != null ? room.hotelName : room.roomType}"></strong>
+            несколько гостей пишут иначе, чем обещает описание:</p>
+        <div class="flags">
+            <ul>
+                <li th:each="item : ${flags}" th:text="${item}">Тишина / шум</li>
+            </ul>
+        </div>
+        <p>Пока это видите только вы. Гости увидят предупреждение с цитатами из отзывов
+            <strong th:text="${#temporals.format(publishAfter, 'dd.MM.yyyy')}"></strong>.</p>
+        <p>До этой даты вы можете исправить описание (после модерации обещание пересчитается) или оставить короткий публичный ответ.
+            Отчёт — в разделе «Мои объявления → Проверка объявления».</p>
+        <p>С уважением, <span th:text="${brandName}">ArmaStay</span></p>
+    </div>
+</body>
+</html>

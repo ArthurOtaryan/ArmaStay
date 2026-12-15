@@ -1,0 +1,9 @@
+.login-container .login-card--wide {
+  max-width: 520px;
+}
+
+@media (max-width: 640px) {
+  .login-container .form-row {
+    grid-template-columns: 1fr;
+  }
+}

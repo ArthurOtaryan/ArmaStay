@@ -1,0 +1,41 @@
+.top-rated-rooms {
+    padding: 40px 20px;
+    background-color: var(--hb-surface-sunken);
+    margin: 40px 0;
+    border-radius: var(--hb-radius-xs);
+    box-shadow: 0 2px 4px rgba(43, 33, 24, 0.1);
+}
+
+.top-rated-rooms h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--hb-ink);
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.error-message {
+    color: var(--hb-danger);
+    text-align: center;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: var(--hb-danger-soft);
+    border-radius: 4px;
+}
+
+.loading-message {
+    text-align: center;
+    padding: 20px;
+    color: var(--hb-muted);
+    font-size: 16px;
+}
+
+.no-rooms-message {
+    text-align: center;
+    padding: 20px;
+    color: var(--hb-muted);
+    font-size: 16px;
+    background-color: var(--hb-surface-sunken);
+    border-radius: 4px;
+    margin: 20px 0;
+} 

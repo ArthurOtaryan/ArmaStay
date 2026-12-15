@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Новое бронирование</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background-color: #003580; color: white; padding: 20px; text-align: center; border-radius: 5px; }
+        .content { padding: 20px; background-color: #f9f9f9; border-radius: 5px; margin-top: 20px; }
+        .booking-details { margin-top: 20px; padding: 15px; background-color: white; border-radius: 5px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Ваш объект забронировали</h1>
+    </div>
+    <div class="content">
+        <p>Здравствуйте, <span th:text="${owner.firstName}">Host</span>!</p>
+        <p>Гость забронировал ваше жильё.</p>
+        <div class="booking-details">
+            <p><strong>Объект:</strong> <span th:text="${room.hotelName != null ? room.hotelName : room.roomType}"></span></p>
+            <p><strong>Адрес:</strong> <span th:text="${room.address}"></span>, <span th:text="${room.city}"></span></p>
+            <p><strong>Заезд:</strong> <span th:text="${#temporals.format(booking.checkInDate, 'dd-MM-yyyy')}"></span></p>
+            <p><strong>Выезд:</strong> <span th:text="${#temporals.format(booking.checkOutDate, 'dd-MM-yyyy')}"></span></p>
+            <p><strong>Гостей:</strong> <span th:text="${booking.totalNumOfGuest}"></span></p>
+            <p><strong>Код брони:</strong> <span th:text="${booking.bookingConfirmationCode}"></span></p>
+            <p><strong>Гость:</strong> <span th:text="${guest.firstName + ' ' + guest.lastName}"></span></p>
+            <p><strong>Email гостя:</strong> <span th:text="${guest.email}"></span></p>
+        </div>
+    </div>
+</body>
+</html>

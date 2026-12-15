@@ -1,0 +1,274 @@
+.room-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 0;
+}
+
+.room-list-item {
+    position: relative;
+    background: var(--hb-surface);
+    border: none;
+    border-radius: var(--hb-radius);
+    overflow: hidden;
+    box-shadow: var(--hb-shadow);
+    transition: box-shadow var(--hb-dur) var(--hb-ease);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.room-list-item:hover {
+    transform: none;
+    box-shadow: 0 18px 42px rgba(43, 33, 24, 0.12);
+}
+
+.room-image-container {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+}
+
+.room-list-item-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.room-list-item:hover .room-list-item-image {
+    transform: scale(1.04);
+}
+
+.room-price-line {
+    margin: 0;
+    color: var(--hb-ink);
+    font-family:  var(--hb-body);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.price-currency {
+    font-size: 13px;
+    vertical-align: top;
+}
+
+.price-amount {
+    font-size: 18px;
+    margin: 0 2px;
+}
+
+.price-period {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.room-details {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-grow: 1;
+}
+
+.room-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.room-type {
+    margin: 0;
+    font-size: 22px;
+    color: var(--hb-ink);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+}
+
+.hotel-name-container,
+.home-icon-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--hb-paper);
+    padding: 6px 10px;
+    border-radius: var(--hb-radius-xs);
+    width: fit-content;
+}
+
+.hotel-name-container i,
+.home-icon-container i,
+.capacity-item i {
+    color: var(--hb-accent);
+    font-size: 13px;
+    margin-right: 0;
+    vertical-align: middle;
+}
+
+.home-label,
+.hotel-name {
+    font-size: 13px;
+    color: var(--hb-muted);
+    font-weight: 500;
+}
+
+.room-description,
+.listing-meta {
+    color: var(--hb-muted);
+    line-height: 1.5;
+    margin: 0;
+    font-size: 14px;
+}
+
+.room-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.room-capacity {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+}
+
+.capacity-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: var(--hb-paper);
+    border-radius: var(--hb-radius-xs);
+    color: var(--hb-muted);
+    font-size: 13px;
+    transition: none;
+}
+
+.capacity-item:hover {
+    background: var(--hb-paper);
+    transform: none;
+}
+
+.room-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 6px 10px;
+    background: var(--hb-paper);
+    border-radius: var(--hb-radius-xs);
+    width: fit-content;
+}
+
+.room-rating .star-rating {
+    display: flex;
+    gap: 2px;
+}
+
+.room-rating .star {
+    color: var(--hb-line);
+    font-size: 14px;
+}
+
+.room-rating .star.active {
+    color: var(--hb-accent);
+}
+
+.rating-value {
+    font-size: 13px;
+    color: var(--hb-muted);
+    font-weight: 500;
+}
+
+.book-now-div {
+    margin-top: auto;
+    padding-top: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.room-list-item .edit-room-button,
+.room-list-item .occupancy-room-button,
+.room-list-item .book-now-button {
+    width: 100%;
+    max-width: none;
+    height: 48px;
+    padding: 0 16px;
+    margin: 0;
+    border: none;
+    border-radius: var(--hb-radius);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: none;
+    transform: none;
+    text-transform: none;
+    letter-spacing: 0;
+    background: var(--hb-accent);
+    color: var(--hb-on-accent);
+}
+
+.room-list-item .occupancy-room-button {
+    background: var(--hb-surface-raised);
+    color: var(--hb-ink);
+    border: 1px solid var(--hb-line);
+}
+
+.room-list-item .edit-room-button:hover,
+.room-list-item .book-now-button:hover {
+    background: var(--hb-accent-hover);
+    transform: none;
+    box-shadow: none;
+}
+
+.room-list-item .occupancy-room-button:hover {
+    background: var(--hb-surface-sunken);
+    border-color: var(--hb-line-strong);
+}
+
+@media (max-width: 768px) {
+    .room-results {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    .room-list-item .book-now-button,
+    .room-list-item .edit-room-button,
+    .room-list-item .occupancy-room-button {
+        min-height: 44px;
+    }
+
+    .room-image-container {
+        height: 200px;
+    }
+
+    .room-type {
+        font-size: 16px;
+    }
+}
+
+/* PRC-3: price traffic light on cards (icon + text, never colour alone) */
+.price-fairness-dot { display: inline-flex; align-items: center; gap: 3px; margin-left: 6px; font-size: 0.85rem; white-space: nowrap; }
+.price-fairness-dot .price-fairness-green { color: var(--hb-success); }
+.price-fairness-dot .price-fairness-yellow { color: var(--hb-warning); }
+.price-fairness-dot .price-fairness-red { color: var(--hb-danger); }
+.price-fairness-dot-text { font-weight: 600; }
+.price-fairness-dot-yellow .price-fairness-dot-text { color: var(--hb-warning); }
+.price-fairness-dot-red .price-fairness-dot-text { color: var(--hb-danger); }
+
+/* EVP-3: event protection badge on cards */
+.guest-checked-badge { align-self: flex-start; margin: 0; padding: 2px 10px; border-radius: var(--hb-radius-pill, 999px); background: var(--hb-success-soft, #e7f3ea); color: var(--hb-success); font-size: 0.82rem; font-weight: 600; }
+.new-listing { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 0.82rem; color: var(--hb-muted); }
+.new-listing-badge { padding: 2px 10px; border-radius: var(--hb-radius-pill, 999px); background: var(--hb-accent); color: var(--hb-on-accent); font-weight: 600; }
+.event-protection-badge { margin: 2px 0 0; font-size: 0.82rem; color: var(--hb-success); }

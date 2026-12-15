@@ -1,0 +1,56 @@
+.room-skeleton-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.room-skeleton-card {
+    overflow: hidden;
+    border: 1px solid var(--hb-line, #eadfd2);
+    border-radius: var(--hb-radius-lg, 24px);
+    background: var(--hb-surface-raised, #fff);
+}
+
+.room-skeleton-photo {
+    aspect-ratio: 4 / 3;
+    margin: 8px 8px 0;
+    border-radius: var(--hb-radius, 16px);
+}
+
+.room-skeleton-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px 20px 20px;
+}
+
+.room-skeleton-line {
+    height: 16px;
+    border-radius: 8px;
+}
+
+.room-skeleton-line--thin {
+    height: 10px;
+}
+
+.room-skeleton-button {
+    height: 44px;
+    margin-top: 6px;
+    border-radius: var(--hb-radius-pill, 999px);
+}
+
+.hb-shimmer {
+    background: linear-gradient(90deg, var(--hb-surface-sunken, #f7efe5) 0%, var(--hb-paper-deep, #f4ebdf) 40%,
+        var(--hb-surface-sunken, #f7efe5) 80%);
+    background-size: 200% 100%;
+    animation: hb-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes hb-shimmer {
+    from { background-position: 100% 0; }
+    to { background-position: -100% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hb-shimmer { animation: none; }
+}
